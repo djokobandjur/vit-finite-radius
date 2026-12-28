@@ -1,0 +1,25 @@
+{
+  "archive": "FR_missing_sources.tar.gz",
+  "archive_sha256": "c6fb0ef81534d989f5c2e3f41beb9669c08c5c3da13e741628776cb29d301ff5",
+  "files": [
+    {
+      "archive": "FR_missing_sources.tar.gz",
+      "member": "DECOUPLING_E5A_Preflight_v0.6/preflight.py",
+      "sha256": "b60389760c3188a577ad3a611956091e6efc65ff76d26441f46b087c8e00a7e6",
+      "destination": "DECOUPLING_E5A_Preflight_v0.6/preflight.py"
+    },
+    {
+      "archive": "FR_missing_sources.tar.gz",
+      "member": "DECOUPLING_E5A_Preflight_v0.6/runtime_manifest.json",
+      "sha256": "3a089bd69fd5638d639f1b1b70b05d99ac7af6f29425f4306fef7f18e98ae5d4",
+      "destination": "DECOUPLING_E5A_Preflight_v0.6/runtime_manifest.json"
+    },
+    {
+      "archive": "FR_missing_sources.tar.gz",
+      "member": "DECOUPLING_E5B_Full_Production_Preparation_v1.0_results/preparation.json",
+      "sha256": "c421cc106f01c8955006f753e1ce4538f55278ec147098c922ce2db170970aef",
+      "destination": "DECOUPLING_E5B_Full_Production_Preparation_v1.0_results/preparation.json"
+    }
+  ],
+  "note": "Private archive is external. Exact source bytes contain local path bindings; do not copy into the repository. Stage only in an isolated runtime workspace."
+}

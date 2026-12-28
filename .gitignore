@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+replay_output/
+local_workspace/
+external_archives/
+*.tar.gz
+*.zip
+*.pth
+*.ckpt
+
+# Reproduction output (keep outside the repository)
+derived/

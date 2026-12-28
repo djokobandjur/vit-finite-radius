@@ -1,0 +1,10 @@
+{
+  "E4_production_comparisons": 34816,
+  "E4_receipts_verified": 104448,
+  "E4_same_image_index": 1024,
+  "E4_vs_E2_E3_basename_overlap": 0,
+  "E5A_report_copied_members_sha256_verified": 508,
+  "E5A_report_copied_members_sha256_mismatches": 0,
+  "E5A_report_status": "SOURCE_COLLECTION_ONLY",
+  "E5A_production_results_present": false
+}

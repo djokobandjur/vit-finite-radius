@@ -1,0 +1,8 @@
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+matplotlib==3.10.8
+scikit-learn==1.8.0
+orjson==3.11.9
+# torch is needed only by calibration.py to load original tensor files.
+# Tested with torch 2.10.0+cpu; install the appropriate CPU build separately.

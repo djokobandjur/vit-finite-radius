@@ -1,0 +1,28 @@
+{
+  "exact_scalar_matches": 229,
+  "max_abs_error": 0.0,
+  "original_reference_files": 6,
+  "panels": {
+    "E4": {
+      "exact_scalar_matches": 153,
+      "max_abs_error": 0.0,
+      "scalar_comparisons": 153,
+      "status": "PASS",
+      "timm": "1.0.19"
+    },
+    "E6": {
+      "exact_scalar_matches": 76,
+      "max_abs_error": 0.0,
+      "scalar_comparisons": 76,
+      "status": "PASS",
+      "timm": "1.0.22"
+    }
+  },
+  "runner_sha256": "ea9b2f6fb13595c080e9b332fdf21e03ce02d685ce8883bcf7d96beed17c26e4",
+  "runtime_archive_independently_rehashed": true,
+  "runtime_archive_sha256": "3c4ccbb31cd78b25a9710553ef70527065b72712a57989012440c591cbbb1c3a",
+  "scalar_comparisons": 229,
+  "scope": "Stored relocated pilot evidence on the original H200 system; not a fresh GPU run or a test of all repository launchers.",
+  "status": "PASS",
+  "upload_sha256": "2a949db32075c8d5207c7e1df76e239cc8c1771f563db6efc924178029827192"
+}

@@ -1,0 +1,38 @@
+{
+  "exact_scalar_matches": 21127,
+  "full_gpu_reproduction": false,
+  "historical_reference_files": 556,
+  "historical_review": 5,
+  "jobs": 17,
+  "max_abs_error": 0.0,
+  "paired_cases": 139,
+  "pilot_included_in_main_cases": true,
+  "pilot_scalar_matches": 153,
+  "portable_gpu_execution_tested": false,
+  "reproduced_review": 5,
+  "review_cases": [
+    {
+      "case": "0166_centered",
+      "model": "beit_base_patch16_224.in22k_ft_in22k_in1k"
+    },
+    {
+      "case": "0049_raw",
+      "model": "beitv2_base_patch16_224.in1k_ft_in1k"
+    },
+    {
+      "case": "0109_raw",
+      "model": "vit_betwixt_patch16_reg4_gap_256.sbb_in1k"
+    },
+    {
+      "case": "1023_centered",
+      "model": "vit_large_patch16_224.augreg_in21k_ft_in1k"
+    },
+    {
+      "case": "1023_raw",
+      "model": "vit_large_patch16_224.augreg_in21k_ft_in1k"
+    }
+  ],
+  "runner_sha256": "46c33229b298f9552459f52bf7618dc34120f217d1ecb4571c3a149549aeb337",
+  "scalar_comparisons": 21127,
+  "source_upload_sha256": "f03c7460cc28e133a685d1b8857417651499b89c5d18b64a0c8d6ed10b390f5a"
+}

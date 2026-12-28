@@ -1,0 +1,46 @@
+{
+  "rows": {
+    "0.25": 98304,
+    "0.5": 98304,
+    "1.0": 98304
+  },
+  "ray_records": 72,
+  "calibrations": 288,
+  "max_calibration_error": 1.9886057730261752e-05,
+  "audit_counts": {
+    "0.25": {
+      "PASS": 2016,
+      "FAIL": 0
+    },
+    "0.5": {
+      "PASS": 2016,
+      "FAIL": 0
+    },
+    "1.0": {
+      "PASS": 2014,
+      "FAIL": 2
+    }
+  },
+  "audit_failures": [
+    {
+      "factor": 1.0,
+      "model": "beitv2_base",
+      "group": "mlp",
+      "calibration": "output",
+      "image_id": "ILSVRC2012_val_00041586",
+      "ray": "S1",
+      "status": "FAIL"
+    },
+    {
+      "factor": 1.0,
+      "model": "beitv2_base",
+      "group": "mlp",
+      "calibration": "layer",
+      "image_id": "ILSVRC2012_val_00005298",
+      "ray": "S1",
+      "status": "FAIL"
+    }
+  ],
+  "same_case_keys": true,
+  "same_recorded_vector_sha256": true
+}

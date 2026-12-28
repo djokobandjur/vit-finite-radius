@@ -1,0 +1,2 @@
+model,image_index,calibration,selection
+deit,120,raw,upper median of 58 by absolute endpoint contrast

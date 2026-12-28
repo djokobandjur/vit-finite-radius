@@ -1,0 +1,53 @@
+{
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "cuda_available": false,
+  "recovered_files": 103,
+  "byte_identical_files": 82,
+  "hash_checked_files": 103,
+  "checks_with_successful_exit": [
+    "E4 New6 original mock staged test",
+    "E4 Known11 original mock staged test",
+    "E3 archived numerical reference versus analytic integrals",
+    "E2 11 archived numerical reference versus analytic integrals",
+    "E2 six archived numerical reference versus analytic integrals",
+    "E4 New6 archived numerical reference versus analytic integrals",
+    "E4 Known11 archived numerical reference versus analytic integrals",
+    "E5-A local polynomial/scoring/manifest/audit-schedule tests",
+    "E6 full-production original CPU tests",
+    "E6 synthetic full spectral/PGD/calibration/derivative workflow",
+    "E6 pilot checkpoint/audit/export regression"
+  ],
+  "original_cpu_tests_followup_and_pilot": "PASS messages observed; combined invocation reached timeout before overall exit, so not counted among confirmed successful exits",
+  "combined_run_checks": "Timed out after nine individual checks exited successfully; synthetic full workflow and regression separately exited successfully. No uninterrupted complete run established.",
+  "e6_synthetic": {
+    "qkv": {
+      "ggn_dense_max_abs_error": 1.0408340855860843e-17,
+      "spectrum_residual": 0.0008768969594873935,
+      "spectral_iterations": 79,
+      "restarts": 5,
+      "pgd_updates": 600,
+      "calibration_max_abs_error": 1.777199170382472e-05,
+      "ray_audits_pass": 4,
+      "stage_boundary_checkpoints": 3,
+      "save_callbacks": 430
+    },
+    "mlp": {
+      "ggn_dense_max_abs_error": 8.673617379884035e-19,
+      "spectrum_residual": 0.00048548173556200904,
+      "spectral_iterations": 29,
+      "restarts": 5,
+      "pgd_updates": 600,
+      "calibration_max_abs_error": 1.9158946635075905e-05,
+      "ray_audits_pass": 4,
+      "stage_boundary_checkpoints": 3,
+      "save_callbacks": 390
+    }
+  },
+  "e5a_preflight_archive_extract": {
+    "models": 18,
+    "recorded_checks": 322,
+    "gpu_reexecuted": false
+  },
+  "actual_gpu_replay": false
+}

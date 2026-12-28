@@ -1,0 +1,15 @@
+{
+  "audit_outcomes": 2,
+  "classification_decisions": 12,
+  "exact_scalar_matches": 64,
+  "index": 0,
+  "max_abs_error": 0.0,
+  "model": "deit_P1",
+  "reference_sha256": "205c03c646eb39e305f4f7e253c25589657cc132b23095c31009b068a2bd6ccd",
+  "runtime_archive_independently_rehashed": true,
+  "runtime_sha256": "3c4ccbb31cd78b25a9710553ef70527065b72712a57989012440c591cbbb1c3a",
+  "scalar_comparisons": 64,
+  "scope": "Stored evidence from one relocated E5 pilot on original system; not a fresh GPU execution of the packaged adapter.",
+  "status": "PASS",
+  "upload_sha256": "40c81576a0192097a730739906e5c480ad1c1e2a57817dd50be8725025ae9030"
+}

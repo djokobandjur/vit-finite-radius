@@ -1,0 +1,49 @@
+{
+  "archives": {
+    "DECOUPLING_E5A_Complete_20261225T105959Z.tar.gz": {
+      "bytes": 16622694,
+      "sha256": "909c0ea1300d62805251cffda5f9dae4ade8d4960aec0bcedb795ecbe75a5e54"
+    },
+    "DECOUPLING_E5B_Production_v1.1.zip": {
+      "bytes": 253821,
+      "sha256": "aac3120a0f57eb4b18307137172ede128eba01f5da83edfee50d70a10cbd0888"
+    }
+  },
+  "original_E5A_source_manifest": {
+    "verified": 11,
+    "expected": 11,
+    "all_match": true
+  },
+  "original_E5B_source_manifest": {
+    "verified": 27,
+    "expected": 27,
+    "all_match": true
+  },
+  "original_E5B_analysis_sha256": "6daea320293544ec393c8aa41ecad0252e373ad2e38b4309f7e40e65363d55d6",
+  "original_E5A_analysis_sha256": "c52854a4e18563e3061b1a032d2d4c7bc8198bc150fbde0e9ef69b926aa27059",
+  "unique_E5_cases": 18432,
+  "unique_E5_images": 1024,
+  "comparison_image_path_overlap": {
+    "E2_6": {
+      "panel_unique_paths": 512,
+      "E5_overlap_paths": 0
+    },
+    "E2_11": {
+      "panel_unique_paths": 512,
+      "E5_overlap_paths": 0
+    },
+    "E3": {
+      "panel_unique_paths": 512,
+      "E5_overlap_paths": 0
+    },
+    "E4": {
+      "panel_unique_paths": 1024,
+      "E5_overlap_paths": 0
+    },
+    "E6": {
+      "panel_unique_paths": 1024,
+      "E5_overlap_paths": 0
+    }
+  },
+  "notes": "Path comparison only. Historical dataset audit retained REVIEW limitations; no model-training independence claimed. Model digests transcribed from archived production receipts, not rehashed model weights. Original cases, analysis code and image manifest are byte-preserved. Supplementary replay is independent."
+}

@@ -1,0 +1,48 @@
+{
+  "absolute_tolerance": 1e-09,
+  "historical_reference_files": 652,
+  "panels": {
+    "E5": {
+      "audit_outcomes_compared": 72,
+      "exact_scalar_matches": 4608,
+      "historical_audit_failures": 0,
+      "jobs": 18,
+      "max_abs_error": 0.0,
+      "max_error_over_tolerance": 0.0,
+      "paired_cases": 144,
+      "scalar_comparisons": 4608
+    },
+    "E6": {
+      "audit_outcomes_compared": 584,
+      "exact_scalar_matches": 22040,
+      "historical_audit_failures": 2,
+      "jobs": 24,
+      "max_abs_error": 0.0,
+      "max_error_over_tolerance": 0.0,
+      "paired_cases": 580,
+      "scalar_comparisons": 22040
+    }
+  },
+  "relative_tolerance": 1e-06,
+  "reproduced_audit_failures": [
+    {
+      "calibration": "output",
+      "factor": 1.0,
+      "group": "mlp",
+      "image_id": "ILSVRC2012_val_00041586",
+      "index": 400,
+      "model": "beitv2_base",
+      "ray": "S1"
+    },
+    {
+      "calibration": "layer",
+      "factor": 1.0,
+      "group": "mlp",
+      "image_id": "ILSVRC2012_val_00005298",
+      "index": 500,
+      "model": "beitv2_base",
+      "ray": "S1"
+    }
+  ],
+  "status": "PASS"
+}

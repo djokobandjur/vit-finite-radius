@@ -1,0 +1,698 @@
+{
+  "FR_E6_augreg_vit_small_mlp.tar.gz": {
+    "archive_bytes": 327578745,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/augreg_vit_small/mlp/q.pt",
+          "sha256": "ceebadff901b8c14a719acdd9d12502faccb9dd7df0d89b2f6fb5a70e9f7f640",
+          "bytes": 113247551
+        },
+        {
+          "q_raw_sha256": "812f00af3a12bb4c3e7ec6917f54a023b33cb5c5329cafe04d5568b6069fac97",
+          "state_sha256": "d13136bb99c8bc6d305ca00500ac4c2c38f1e2bdf732ca2acf31a74cc17881d0",
+          "state_generation": 185,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/augreg_vit_small/mlp/S1.pt",
+          "sha256": "f186e80452762a8f43b33ff9f98a5ea80b784fd938de94290b13efccc0d20687",
+          "bytes": 113247785
+        },
+        {
+          "file": "weight_rays/augreg_vit_small/mlp/Full.pt",
+          "sha256": "764cb80d73410eb50dd35bcf822cc62454b42039995892c37e70ce17d4ce7fd6",
+          "bytes": 113247785
+        }
+      ]
+    }
+  },
+  "FR_E6_augreg_vit_small_qkv.tar.gz": {
+    "archive_bytes": 123196035,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/augreg_vit_small/qkv/q.pt",
+          "sha256": "9cbf67a2915136616e22cbb26d017d4080ebd55c33511d827eb5adec638ea768",
+          "bytes": 42468671
+        },
+        {
+          "q_raw_sha256": "ee002bde7a76d52de0bb2144d198d5ca643be8dc1930b0092dc7f4fc6891356f",
+          "state_sha256": "b5a021b570891eead8480691048cf321251a64937e1925fc2be83116dd3294a9",
+          "state_generation": 197,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/augreg_vit_small/qkv/S1.pt",
+          "sha256": "d2dcb32179ba21701bb29f63a5495bef3012cec0130ee04eac91e33ab0344246",
+          "bytes": 42468905
+        },
+        {
+          "file": "weight_rays/augreg_vit_small/qkv/Full.pt",
+          "sha256": "2a7dbaeaea34cfc98a92ea67920de49679d8f97f508a6c4b63fb041276e5c12c",
+          "bytes": 42468905
+        }
+      ]
+    }
+  },
+  "FR_E6_beit_base_mlp.tar.gz": {
+    "archive_bytes": 1310400649,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/beit_base/mlp/q.pt",
+          "sha256": "fa7693d4c6a95802f528152c7af5ee0f3ea126e058befd2e6c820a52e9e01073",
+          "bytes": 452986409
+        },
+        {
+          "q_raw_sha256": "3b7a70c6115da68cd6cdec40c555bdd18535b88156acdd19b7f285fd9cbb209c",
+          "state_sha256": "8ec36c5c817d88417c7c2c301c61dfc0886ada13df559d7b33a01b47f4cced5f",
+          "state_generation": 29,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/beit_base/mlp/S1.pt",
+          "sha256": "7cd51ce494b066d31320bae6fd3cdaece1689cd969be45225eb50ba9faf54f57",
+          "bytes": 452986409
+        },
+        {
+          "file": "weight_rays/beit_base/mlp/Full.pt",
+          "sha256": "7597cc14cd7b3a33eca1d4baa95639d1a22cde9c5ee81e79aaea151dd67be1aa",
+          "bytes": 452986409
+        }
+      ]
+    }
+  },
+  "FR_E6_beit_base_qkv.tar.gz": {
+    "archive_bytes": 491937558,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/beit_base/qkv/q.pt",
+          "sha256": "641642ea5ff0a8cdbdb4d4c364965be70d31d99f8a55bf4ab0156dd21736b79a",
+          "bytes": 169870889
+        },
+        {
+          "q_raw_sha256": "7a8abedf7d7680dc33f43d6109655ada00558133e61350aed2b461ce22546e77",
+          "state_sha256": "df74f55f48bdf42d27dc3ae5e5753b03571bd8ef0e28ad231a92b2056fe2869c",
+          "state_generation": 18,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/beit_base/qkv/S1.pt",
+          "sha256": "8625a24e301cdee145216a0fca6a8cb917f0c51b3b969cdafa1a20d5b01b336c",
+          "bytes": 169870889
+        },
+        {
+          "file": "weight_rays/beit_base/qkv/Full.pt",
+          "sha256": "26d0652cb0bb2f59195b0759d1e771dd83d72a689698e7d036c4d76335b6d765",
+          "bytes": 169870889
+        }
+      ]
+    }
+  },
+  "FR_E6_beitv2_base_mlp.tar.gz": {
+    "archive_bytes": 1308879352,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/beitv2_base/mlp/q.pt",
+          "sha256": "667246f43b93d3b02504a6e667b2af507cde5aec70637f556162713376df9abd",
+          "bytes": 452986409
+        },
+        {
+          "q_raw_sha256": "715c69cc3c250d1a8576554156814ecd080e52cb816604adf7992e6fb7f50c36",
+          "state_sha256": "ba74b4e69345eb02bda6c8069ff48502025b5d4b34acfe62952e0f3cced3f96a",
+          "state_generation": 10,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/beitv2_base/mlp/S1.pt",
+          "sha256": "ab0dc8bfbd2e10d1d922e984ebb1d5497fead9d71935b72660d47738e1beab12",
+          "bytes": 452986409
+        },
+        {
+          "file": "weight_rays/beitv2_base/mlp/Full.pt",
+          "sha256": "67ee71ceb31fef55e7ef6c7824be1635bc681645ff1797b718303877a0fa7c4d",
+          "bytes": 452986409
+        }
+      ]
+    }
+  },
+  "FR_E6_beitv2_base_qkv.tar.gz": {
+    "archive_bytes": 491984514,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/beitv2_base/qkv/q.pt",
+          "sha256": "43d437350e0f2755861781aa2a0ce2c2e4683183bd02a2a1fa7317acfe3eeca1",
+          "bytes": 169870889
+        },
+        {
+          "q_raw_sha256": "08ef0e4d65787a68faedb5dcb8eac8405b5464bf83bd1f6f3693c94b1f66d68a",
+          "state_sha256": "3237367fac64c94b12587db286d3e7d75decc65f97d1922add8615b9710de284",
+          "state_generation": 8,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/beitv2_base/qkv/S1.pt",
+          "sha256": "ba3bb72688ad32f90d768055d95974af249cc9d324a49772c1bd3dec42e47dd5",
+          "bytes": 169870889
+        },
+        {
+          "file": "weight_rays/beitv2_base/qkv/Full.pt",
+          "sha256": "6aa2930c63a3645a1b3f66b31f28d7267783848520f9174ea952cf28dc6a70e5",
+          "bytes": 169870889
+        }
+      ]
+    }
+  },
+  "FR_E6_deit_base_mlp.tar.gz": {
+    "archive_bytes": 1311213386,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/deit_base/mlp/q.pt",
+          "sha256": "aaac93944728ba4756f4b678f3eb009e471c84df2ee851a1ae9d353679695e68",
+          "bytes": 452986175
+        },
+        {
+          "q_raw_sha256": "48469445bed2258981a2e3dcf34cbf4dfd30b9936a16502c3667280424b0777d",
+          "state_sha256": "1482000aab7908150d6a05e4c73a5cb0351b3d9c25d5d6ceebb066a9a00764ae",
+          "state_generation": 194,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/deit_base/mlp/S1.pt",
+          "sha256": "821f1f99ade0becc738520697ee9655d7f12049c6a9031463d36de6a68508c34",
+          "bytes": 452986409
+        },
+        {
+          "file": "weight_rays/deit_base/mlp/Full.pt",
+          "sha256": "831235f3791b454595d7969f6f930036a1be1100f3c2e4f18d1b1482e08f43e5",
+          "bytes": 452986409
+        }
+      ]
+    }
+  },
+  "FR_E6_deit_base_qkv.tar.gz": {
+    "archive_bytes": 492105798,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/deit_base/qkv/q.pt",
+          "sha256": "448d703997bb7d6ba28f980e91b8a73abb5dec12d9b5d7ba77770adb9f2ca207",
+          "bytes": 169870655
+        },
+        {
+          "q_raw_sha256": "054df5a29b5c22f2116aafe556e4bc7ee18090087bddd3609838b1da7116f006",
+          "state_sha256": "a242c177703571b3afe3aca554d93a22a4bdc44658d2986bdc8a123b8b9624c0",
+          "state_generation": 279,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/deit_base/qkv/S1.pt",
+          "sha256": "7768c3743b3edcb32ae3d1275af4aa819bc2d5897fc69624be7482abb48d0a0c",
+          "bytes": 169870889
+        },
+        {
+          "file": "weight_rays/deit_base/qkv/Full.pt",
+          "sha256": "1cc9716282d3edc3cd94fa2f98f8652320839075b1c2556902efb10981c2dd0a",
+          "bytes": 169870889
+        }
+      ]
+    }
+  },
+  "FR_E6_dinov2_small_reg4_mlp.tar.gz": {
+    "archive_bytes": 327382306,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/dinov2_small_reg4/mlp/q.pt",
+          "sha256": "ca4c0c502b94b6ae73411aecec09a87de80bee46b4d9b61796ddfaef5b0d7c9d",
+          "bytes": 113247785
+        },
+        {
+          "q_raw_sha256": "bc4b3444688cae59a5df96840865364e7f0492d4163644464023e2d810f3aeab",
+          "state_sha256": "2de7bce15a4464e9f4525147e6d3dad5f267297e490c1aa10475e9f1534b8cac",
+          "state_generation": 43,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/dinov2_small_reg4/mlp/S1.pt",
+          "sha256": "e59bbb0d35d88edd2e5f418130c6edccfece0a2fac08c6cc86bcd066471c270c",
+          "bytes": 113247785
+        },
+        {
+          "file": "weight_rays/dinov2_small_reg4/mlp/Full.pt",
+          "sha256": "18f29bffccb7b592eb01931e9e490d5b51760420597a0205011781fb7f54edd0",
+          "bytes": 113247785
+        }
+      ]
+    }
+  },
+  "FR_E6_dinov2_small_reg4_qkv.tar.gz": {
+    "archive_bytes": 122917673,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/dinov2_small_reg4/qkv/q.pt",
+          "sha256": "60ce7526c351f1cc22f2c88d50c6384e3b43664cb709f8cf29e1aca30b6f0437",
+          "bytes": 42468905
+        },
+        {
+          "q_raw_sha256": "5435875bdf3f0a36d5f37d9d38d0ada92d8e17581dcbb84fa5a02ccf2be3a344",
+          "state_sha256": "07fa942da10b515609c86dec7ce0ad46d34f9bab5e838ca1758428e8c0662dff",
+          "state_generation": 36,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/dinov2_small_reg4/qkv/S1.pt",
+          "sha256": "1c5983439d85312b123d895b8856d28eb0d186422e1998143ed928be78863bcf",
+          "bytes": 42468905
+        },
+        {
+          "file": "weight_rays/dinov2_small_reg4/qkv/Full.pt",
+          "sha256": "cd0f230003c626903a8bc73e7171423a38f81b82cb3bb2d76fda409ffae39f5f",
+          "bytes": 42468905
+        }
+      ]
+    }
+  },
+  "FR_E6_medium_reg1_mlp.tar.gz": {
+    "archive_bytes": 582452922,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/medium_reg1/mlp/q.pt",
+          "sha256": "6a6a5f99c34e0e9336911a60c013a1654a77ce8ac5ae6a172f5eb5c3b241cc20",
+          "bytes": 201328169
+        },
+        {
+          "q_raw_sha256": "a3ce947ba8a4c91418eb8806510361df5b74707c807ed50096b534e499306900",
+          "state_sha256": "cfaef262342e6b88e4478ec68be388ca29dafc2b414e5ac9a73d9797d4114422",
+          "state_generation": 117,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/medium_reg1/mlp/S1.pt",
+          "sha256": "8e5279cebaf72eaaa998bb2eaf668ee4dae7473aa274ca5ca91fdfa21c15e6e2",
+          "bytes": 201328169
+        },
+        {
+          "file": "weight_rays/medium_reg1/mlp/Full.pt",
+          "sha256": "722b60f45ee3a47cce819cd7ee9f6c393f1a5f78096d770ecc8c45dd87d29c5f",
+          "bytes": 201328169
+        }
+      ]
+    }
+  },
+  "FR_E6_medium_reg1_qkv.tar.gz": {
+    "archive_bytes": 218604176,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/medium_reg1/qkv/q.pt",
+          "sha256": "7414e71c7160a2e98d0190ba6a0109221d3ccc280e287535676a8e1439e71550",
+          "bytes": 75499049
+        },
+        {
+          "q_raw_sha256": "6bd18395e07f029ec025b7c189bef3d6aa315348033b8eff67f6acffeb6160f4",
+          "state_sha256": "44a1873637ec05cb0a3144e7741f45b44dd531185a18109c0bcc75f7e886e8b7",
+          "state_generation": 9,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/medium_reg1/qkv/S1.pt",
+          "sha256": "f24e327530289eff0b2b1f3cd6105e4a990f6c47d1b6637466017bcc354a3fd5",
+          "bytes": 75499049
+        },
+        {
+          "file": "weight_rays/medium_reg1/qkv/Full.pt",
+          "sha256": "3ed9f99b021f010414e6e2ee51f78741884c213e73b7fb0944adb1878b11bafa",
+          "bytes": 75499049
+        }
+      ]
+    }
+  },
+  "FR_E6_moco_v3_base_mlp.tar.gz": {
+    "archive_bytes": 1309005644,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/moco_v3_base/mlp/q.pt",
+          "sha256": "3fddb196494696a1b34d58769861b895893ae64fb70eeb9e634ccd76d80bc422",
+          "bytes": 452986409
+        },
+        {
+          "q_raw_sha256": "39724195d26a2e652cd90927d492c3a7de63a38c72804803ccab1362bd6f2f75",
+          "state_sha256": "8ba790e0bd730a8f080a354c8345291d4e74cc307919f881aad9891f96979887",
+          "state_generation": 10,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/moco_v3_base/mlp/S1.pt",
+          "sha256": "25eb8dbe4d63ef26033765b0ace9e9f311ccb04774571e05b0f171db573c2b73",
+          "bytes": 452986409
+        },
+        {
+          "file": "weight_rays/moco_v3_base/mlp/Full.pt",
+          "sha256": "670475f83ae44ac8c01c75c059bdc6fe146a7d40d69df4bddff17c99383da10e",
+          "bytes": 452986409
+        }
+      ]
+    }
+  },
+  "FR_E6_moco_v3_base_qkv.tar.gz": {
+    "archive_bytes": 491807056,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/moco_v3_base/qkv/q.pt",
+          "sha256": "baf26cd41e771aa5d09f4a68456d2565a7dc2b964c7024e965876d738eb76fbb",
+          "bytes": 169870889
+        },
+        {
+          "q_raw_sha256": "ac12440d10d3bb46b90bfbfc668b8206865baa6c424672871506ca65ec66b447",
+          "state_sha256": "0bbbf5e95c2220d99d74e30d1738582c24edbcb8260243df27a1ace491070b6a",
+          "state_generation": 14,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/moco_v3_base/qkv/S1.pt",
+          "sha256": "f6e4eb91ce0730e7192e0d25c68f2834ccb54734607aa8f43b894a0dc3425be9",
+          "bytes": 169870889
+        },
+        {
+          "file": "weight_rays/moco_v3_base/qkv/Full.pt",
+          "sha256": "09a704ab660b36b61e38a97b7d0979f0dfefc12867a42002682981c24f0498d8",
+          "bytes": 169870889
+        }
+      ]
+    }
+  },
+  "FR_E6_own_deit_P1_mlp.tar.gz": {
+    "archive_bytes": 1310213440,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/own_deit_P1/mlp/q.pt",
+          "sha256": "bd0fe302d0310ad233a1c92cab5d284d2022319f24b71437c2d1c817e50ea3ca",
+          "bytes": 452986409
+        },
+        {
+          "q_raw_sha256": "75983266096e086daf288349cb7ffd2e09653a89a2b8ed97f830d512b30fc1da",
+          "state_sha256": "3034a56d2ed0b8d47f8b881df204f2286570333223419dc103db80eba3349bf4",
+          "state_generation": 23,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/own_deit_P1/mlp/S1.pt",
+          "sha256": "1c609d1ac7e92492e636e7e39fc2a2df168df6a87d5a866623b6239bddc0d2d9",
+          "bytes": 452986409
+        },
+        {
+          "file": "weight_rays/own_deit_P1/mlp/Full.pt",
+          "sha256": "618bfbec29b9846984ca5a0f070af3a718bc788b210bbb2c5c46e38689e99e28",
+          "bytes": 452986409
+        }
+      ]
+    }
+  },
+  "FR_E6_own_deit_P1_qkv.tar.gz": {
+    "archive_bytes": 491858646,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/own_deit_P1/qkv/q.pt",
+          "sha256": "b7de7f5452de70c15495c5f9381688edf7b2bbfd56485b560481afc3bb33fd2b",
+          "bytes": 169870889
+        },
+        {
+          "q_raw_sha256": "94483955b66b33612bdb8dc445ba1b93d1fd720944116b42aff65cbd5c07ada1",
+          "state_sha256": "f649c67a18a6fdab0b0a67489e3192aa1cfd8370750af5205814c4e8bc2fdf73",
+          "state_generation": 66,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/own_deit_P1/qkv/S1.pt",
+          "sha256": "d5db5ff8c7734b634585c2dd90ed53eccff576f79dd503fd9bf3b2e5ea869637",
+          "bytes": 169870889
+        },
+        {
+          "file": "weight_rays/own_deit_P1/qkv/Full.pt",
+          "sha256": "5d9c051d9fbb73ee99623e0ac668123041dfe230a8f13f2b446d2e644d11af8a",
+          "bytes": 169870889
+        }
+      ]
+    }
+  },
+  "FR_E6_relpos_small_mlp.tar.gz": {
+    "archive_bytes": 327514349,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/relpos_small/mlp/q.pt",
+          "sha256": "43027d7eddc10472491d1c8d47c398867a342854a9c6252c5caf8aedbea6657c",
+          "bytes": 113247785
+        },
+        {
+          "q_raw_sha256": "b4c6de5bb947c7a24d880fd7bcc2a1905f9612bd098c67387105994084262111",
+          "state_sha256": "a48331ffd2341f28ceee1b9290d87395d754031b8e909b84eb18ad507dbd8466",
+          "state_generation": 41,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/relpos_small/mlp/S1.pt",
+          "sha256": "3e0eb8e27da468de2a0a2b02a5a952b6f8728ffbe79d47a772b3b197277b7c96",
+          "bytes": 113247785
+        },
+        {
+          "file": "weight_rays/relpos_small/mlp/Full.pt",
+          "sha256": "876465d4e34e06c6f311de895a04011ca532ca9013febadb0199cc6427e1a7b2",
+          "bytes": 113247785
+        }
+      ]
+    }
+  },
+  "FR_E6_relpos_small_qkv.tar.gz": {
+    "archive_bytes": 122912825,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/relpos_small/qkv/q.pt",
+          "sha256": "793a672b34234c695e1f6813acb54d695b51316f8478cf67bf5e54ee714e0899",
+          "bytes": 42468905
+        },
+        {
+          "q_raw_sha256": "e7fef6ff39bd21c3fdb9b535cdf8edf51fa538d877d9388a6b291cab2409fcc4",
+          "state_sha256": "a2a888af4b8b79a14595d31c94d8f6e5d179cbf280dcc96ae18c0d870c915261",
+          "state_generation": 13,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/relpos_small/qkv/S1.pt",
+          "sha256": "e48d3c9f2368f0a79abb33c6d463c889b5c4435fd29729e2d1faad2902794425",
+          "bytes": 42468905
+        },
+        {
+          "file": "weight_rays/relpos_small/qkv/Full.pt",
+          "sha256": "730110b4bdabc55f0e14e7b751b50666684d0e57e0cf7ca5634e80e3a0844d8b",
+          "bytes": 42468905
+        }
+      ]
+    }
+  },
+  "FR_E6_rope_mixed_deit_base_mlp.tar.gz": {
+    "archive_bytes": 1311646325,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/rope_mixed_deit_base/mlp/q.pt",
+          "sha256": "f453659a57a3963a7fe3a2fe72c7835c7b7f5ce8535184402178ec4f903630b5",
+          "bytes": 452986409
+        },
+        {
+          "q_raw_sha256": "6cd081ce99adbe0522255ce4506742e9534d595a17cb284aac0b373f38b699a4",
+          "state_sha256": "c176cbf40c02faf3575e94f50bd186cae83d250bf25cf523396a2d19bd74524c",
+          "state_generation": 33,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/rope_mixed_deit_base/mlp/S1.pt",
+          "sha256": "59f745e85b5b89b9f310790e9407a68cd2372caaef50408a4fee907905c4d1f8",
+          "bytes": 452986409
+        },
+        {
+          "file": "weight_rays/rope_mixed_deit_base/mlp/Full.pt",
+          "sha256": "b110a6ab54283ccb0bed95dde03e775ab78fefb24fb5fc6a51786a7b15b99e1e",
+          "bytes": 452986409
+        }
+      ]
+    }
+  },
+  "FR_E6_rope_mixed_deit_base_qkv.tar.gz": {
+    "archive_bytes": 491658997,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/rope_mixed_deit_base/qkv/q.pt",
+          "sha256": "c6f263e5271966b5574d6eaf0cdd4c804e2e74e29d73ede7d976c0e7fbfd7dd8",
+          "bytes": 169870889
+        },
+        {
+          "q_raw_sha256": "727bcf60855e23e2ff68c521aeba74a3757fe166861d06d0fe415baff630bf10",
+          "state_sha256": "e9312480dc91370ef28d5215f7d79f6eb8a02ecb7e77db679673513ac1f884dd",
+          "state_generation": 48,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/rope_mixed_deit_base/qkv/S1.pt",
+          "sha256": "d2b6930e5e92b89716811c17bea6048023e078fc078abb74d358dc19959a4ea0",
+          "bytes": 169870889
+        },
+        {
+          "file": "weight_rays/rope_mixed_deit_base/qkv/Full.pt",
+          "sha256": "f6e2442abf8a600d7a538bfccc845bc0e8eac203d37490b8aef06b879790ec2b",
+          "bytes": 169870889
+        }
+      ]
+    }
+  },
+  "FR_E6_swin_tiny_mlp.tar.gz": {
+    "archive_bytes": 399047028,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/swin_tiny/mlp/q.pt",
+          "sha256": "52caa4c756e2f558edf06e7965fb28f81704a9f3eb820c2d91b91b9f97a1a1e6",
+          "bytes": 138020159
+        },
+        {
+          "q_raw_sha256": "584c898fce207e8e4a788dbca418907163bf0e965516806a4fe957dee7df0fc1",
+          "state_sha256": "17fe7e25cbffdca76062033aa719f7474f5106775df654b16119ae253e4f2632",
+          "state_generation": 199,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/swin_tiny/mlp/S1.pt",
+          "sha256": "34704b5f126183434cd1bd155c945b8dc25de1bba9e66b9a19f4dc00ffd65bbc",
+          "bytes": 138020393
+        },
+        {
+          "file": "weight_rays/swin_tiny/mlp/Full.pt",
+          "sha256": "e79b16fa5c558eb0e80c87d40f602125e7ddfcea38d2be535f1116439ae039ef",
+          "bytes": 138020393
+        }
+      ]
+    }
+  },
+  "FR_E6_swin_tiny_qkv.tar.gz": {
+    "archive_bytes": 149763971,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/swin_tiny/qkv/q.pt",
+          "sha256": "80757bb4175169caafd5251b6d6da41894642706d8aa7bce4b4295dbbd615091",
+          "bytes": 51758399
+        },
+        {
+          "q_raw_sha256": "2aedb07e0862059b78cbfa45c600e818716c9040c242a9101b7e816f2cc991a2",
+          "state_sha256": "e45f70604475fd589b640c64a582dfd06c49fdd53da42e5567cb30f5419ba919",
+          "state_generation": 185,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/swin_tiny/qkv/S1.pt",
+          "sha256": "665ca570c66866479159398a24ae8c2b8e01b23b6261d47cea3f8bc899e554f9",
+          "bytes": 51758633
+        },
+        {
+          "file": "weight_rays/swin_tiny/qkv/Full.pt",
+          "sha256": "772b02d04042717154fce90fcbbc910092cdfe4c480a9d9363f2c2e9acc23e31",
+          "bytes": 51758633
+        }
+      ]
+    }
+  },
+  "FR_E6_swinv2_tiny_mlp.tar.gz": {
+    "archive_bytes": 398050361,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/swinv2_tiny/mlp/q.pt",
+          "sha256": "41955aaccb64831851c561ed8893ac006ece5a54a7add3a9dfec2d588c7c2ec7",
+          "bytes": 138020159
+        },
+        {
+          "q_raw_sha256": "0a25b7602a7e0ab50cfa45c4da06b6e79940bee93f0e19d5a804a4c89a6d0366",
+          "state_sha256": "9313cdc22f906a5119911c86084a0a53d52c0ef79b496dd0aa0ac99f7e993eec",
+          "state_generation": 181,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/swinv2_tiny/mlp/S1.pt",
+          "sha256": "0732543908f38f8bc262f4e2bf258c264a01e577508ebe979b13a050900e45da",
+          "bytes": 138020393
+        },
+        {
+          "file": "weight_rays/swinv2_tiny/mlp/Full.pt",
+          "sha256": "e90422f374d4b546b9a41d7c830309c0e38b235437f2b501049118de97080a78",
+          "bytes": 138020393
+        }
+      ]
+    }
+  },
+  "FR_E6_swinv2_tiny_qkv.tar.gz": {
+    "archive_bytes": 149553239,
+    "report": {
+      "mode": "e6",
+      "files": [
+        {
+          "file": "ggn/swinv2_tiny/qkv/q.pt",
+          "sha256": "50b8f972deb37464c5463e2f86fe11bd8b6c2fe4ac6a6984445a1ee999e2c585",
+          "bytes": 51758399
+        },
+        {
+          "q_raw_sha256": "86c0e0b19e0e168ca15949ea2f4ab3714325afa3ba30ab9ff40553e9630d7595",
+          "state_sha256": "9b1fbc8c89ec5f8d03f1a7b2c8b3875efc949f087cc7542bbf226f8419e4a470",
+          "state_generation": 188,
+          "note": "For night-pool q the tensor is exported with new serialization; raw bytes are pinned."
+        },
+        {
+          "file": "weight_rays/swinv2_tiny/qkv/S1.pt",
+          "sha256": "fbfc37d8767fe41d8f68a0460d4716e12d4dd53617bfd02be5b87906b9c7e30c",
+          "bytes": 51758633
+        },
+        {
+          "file": "weight_rays/swinv2_tiny/qkv/Full.pt",
+          "sha256": "0d9b48dddcd4a77bb4c391bf3383c3ef3c226b649d1e8b8ecadbf7482afb8019",
+          "bytes": 51758633
+        }
+      ]
+    }
+  }
+}

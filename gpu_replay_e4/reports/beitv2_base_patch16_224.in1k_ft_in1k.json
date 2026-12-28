@@ -1,0 +1,98 @@
+{
+  "model": "beitv2_base_patch16_224.in1k_ft_in1k",
+  "expected_cases": 9,
+  "completed_cases": 9,
+  "numeric_values": 1437,
+  "exact_values": 1437,
+  "max_abs_error": 0.0,
+  "max_error_over_tolerance": 0.0,
+  "historical_review": 1,
+  "reproduced_review": 1,
+  "mismatches": [],
+  "cases": [
+    {
+      "index": 0,
+      "metric": "centered",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "6ef5aa382e0a32d5e59b4b82a32ff27c1b773a2e81016382daa9f10e90e02a81",
+      "replay_sha256": "a738852ef53b462d0b55b65bb4934216fb7f8cda872cbb2640a228b5b0e78ea2",
+      "comparison_pass": true
+    },
+    {
+      "index": 0,
+      "metric": "raw",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "95946aec3e6afcbbc7d8f77ba2febee721a4b439f598176bbb098df33b478527",
+      "replay_sha256": "59a1bf0474db0f098f90c0cdd9790676ec87a06bf9153bcdcf7487254e424067",
+      "comparison_pass": true
+    },
+    {
+      "index": 49,
+      "metric": "raw",
+      "historical_status": "REVIEW",
+      "replay_status": "REVIEW",
+      "reference_sha256": "a97d6e3722de65db609877d64fa583d42945908dcd826bf226b94722978f3f99",
+      "replay_sha256": "5cad93f7e77dc6b2fa08876cef3be5d291ceb0bd033ddb0c9bf4ecc954d0033f",
+      "comparison_pass": true
+    },
+    {
+      "index": 64,
+      "metric": "centered",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "7c84cbd138335c10ea6051c61d5bb5b8916a90dfbe3ff717219587a8a85188e1",
+      "replay_sha256": "29811a51e42a8efca2d2661187c492ab02e65bd8f18fd601cb996d5e9406e44d",
+      "comparison_pass": true
+    },
+    {
+      "index": 64,
+      "metric": "raw",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "8e3d6f5bfaf69abfbe59f18d9a3d7820e11f60c0dde6a7adf43da5619d85bd6f",
+      "replay_sha256": "39c9799dcfa23b86e7f45fb8ab5bbbee91195de1cfd04fa4e318f49778c6bf41",
+      "comparison_pass": true
+    },
+    {
+      "index": 511,
+      "metric": "centered",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "7faa4f0e8c1f4910c26709c96e846f691a2747f0eae12f51a1dc4db6c2a8aae6",
+      "replay_sha256": "1dda3089a3aafd7d7dee96255e88f9a3034916dfcdbc5c9ab4f307bad2cbf3da",
+      "comparison_pass": true
+    },
+    {
+      "index": 511,
+      "metric": "raw",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "66a44a6a8dbe1a83f908d654b64ebd3c28079a792c5b8a338815c5dba6b64fb4",
+      "replay_sha256": "f58e598baa6f4bdc9356eed90aaeaa50295ee4e40e6e37ae54f27f4581376698",
+      "comparison_pass": true
+    },
+    {
+      "index": 1023,
+      "metric": "centered",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "9029035dcb7c4c1ae0eeaae046be4486e38198045fa353b49a5950c9b483bc9c",
+      "replay_sha256": "6ecb79103a82c6bd32bc2dc1d5c359997898857eb8d976f469c4a7e1ab04508b",
+      "comparison_pass": true
+    },
+    {
+      "index": 1023,
+      "metric": "raw",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "0a7548d0b8af0e8b788f1998332eb87560098c2de9e99b1c7eec0d3cceee5551",
+      "replay_sha256": "85ecec776d265927eaa22d4a8e428f910b7c602b0aa5ba5ecc5506c0f45c5ff0",
+      "comparison_pass": true
+    }
+  ],
+  "gpu": "NVIDIA H200",
+  "torch": "2.8.0a0+5228986c39.nv25.06",
+  "status": "PASS"
+}

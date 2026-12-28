@@ -1,0 +1,830 @@
+{
+  "E2-11/beit_base_patch16_224.in22k_ft_in22k_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/beit_base_patch16_224.in22k_ft_in22k_in1k/full/0000_centered.json",
+    "sha256": "e6c732c3bb55541b8b1140a2eccf7eb6ab224d893911bbfe9a1607f7f860784f"
+  },
+  "E2-11/beit_base_patch16_224.in22k_ft_in22k_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/beit_base_patch16_224.in22k_ft_in22k_in1k/full/0000_raw.json",
+    "sha256": "f286ae2f70303ff28dd6603c297f6fc43b0c0287254fdd8599ef46e272436675"
+  },
+  "E2-11/beit_base_patch16_224.in22k_ft_in22k_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/beit_base_patch16_224.in22k_ft_in22k_in1k/full/0511_centered.json",
+    "sha256": "de02d2e4463b1859090eae11d7407294e6a36f7ede814df90a5cd3b1e0de44a7"
+  },
+  "E2-11/beit_base_patch16_224.in22k_ft_in22k_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/beit_base_patch16_224.in22k_ft_in22k_in1k/full/0511_raw.json",
+    "sha256": "93b3c11bde03d4029975ec9b8c2eb7ba1ea8b778de05ee2674a625ab3e368db6"
+  },
+  "E2-11/beitv2_base_patch16_224.in1k_ft_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/beitv2_base_patch16_224.in1k_ft_in1k/full/0000_centered.json",
+    "sha256": "20f6d0223e749cf95ecfc6c753244f5f6ee5ce4ce067d9002d41d0e6c59ad43f"
+  },
+  "E2-11/beitv2_base_patch16_224.in1k_ft_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/beitv2_base_patch16_224.in1k_ft_in1k/full/0000_raw.json",
+    "sha256": "549e7bbd35c3b9321506637eaee3a462b77198f860e403030eaec24cea8b66fd"
+  },
+  "E2-11/beitv2_base_patch16_224.in1k_ft_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/beitv2_base_patch16_224.in1k_ft_in1k/full/0511_centered.json",
+    "sha256": "0b838b1fad29380d5e7f740f4c05ebb3afdb7d4b21e993fb818cf81bb890dc21"
+  },
+  "E2-11/beitv2_base_patch16_224.in1k_ft_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/beitv2_base_patch16_224.in1k_ft_in1k/full/0511_raw.json",
+    "sha256": "deeff00e30cb643496fbcdfe41f9bdcd6ae450fe7e2626e0c9cf45d1b78a3fb8"
+  },
+  "E2-11/swinv2_tiny_window8_256.ms_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/swinv2_tiny_window8_256.ms_in1k/full/0000_centered.json",
+    "sha256": "153cdbcba0cf494cbc4d0bf8a64cb4d21ff5e89bf76aeaeef293575e5e4f1a27"
+  },
+  "E2-11/swinv2_tiny_window8_256.ms_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/swinv2_tiny_window8_256.ms_in1k/full/0000_raw.json",
+    "sha256": "1a20d6b90efd6fe8081cd0e7d40eb9eedd4baf0dc53fd9d35aa85cf1750144c3"
+  },
+  "E2-11/swinv2_tiny_window8_256.ms_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/swinv2_tiny_window8_256.ms_in1k/full/0511_centered.json",
+    "sha256": "dfca6519bee1b8f2bc303ed7a541a842e96355815e6e5ecc16b63a4696995fac"
+  },
+  "E2-11/swinv2_tiny_window8_256.ms_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/swinv2_tiny_window8_256.ms_in1k/full/0511_raw.json",
+    "sha256": "70232a78dce7d55f2b52192352c59beb517edd6ea26b7cafbfd7df87abddc9d7"
+  },
+  "E2-11/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/full/0000_centered.json",
+    "sha256": "4f1f983238a9a382cb5221db38ff44b93c52b11a2dfaf5b143bac2a38c4c820f"
+  },
+  "E2-11/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/full/0000_raw.json",
+    "sha256": "0bbfd6c03e85299cb4e753c550e3d117fc29444235bb109ef79ff42f94b2e8a7"
+  },
+  "E2-11/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/full/0511_centered.json",
+    "sha256": "43ea5b50c1c6faf145180b9d80a52543ea28e7f77918d56731fe52cc1b9b6a01"
+  },
+  "E2-11/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/full/0511_raw.json",
+    "sha256": "59fe44fd280301a17a102ea5783a7033f1d74ef1895ee790f1583f7f73295f6b"
+  },
+  "E2-11/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/full/0000_centered.json",
+    "sha256": "ce9383b345e38edfc818e90d3f72ce7fe61b05e61e60b0272ad65e11aafc32ea"
+  },
+  "E2-11/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/full/0000_raw.json",
+    "sha256": "1f42c11543f2479a56142cd777cbff1605982c90b18330fe8d795d4ec52be54a"
+  },
+  "E2-11/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/full/0511_centered.json",
+    "sha256": "ef09393c99eb4f9fcd5f45310048ffd6a1c4f19e4f358e7b474a2179d1618ac3"
+  },
+  "E2-11/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/full/0511_raw.json",
+    "sha256": "c9c01cbba4a17c866061d6a2220f550f4831f2ccd15d5a0e5c9d07dbc7ab3bfa"
+  },
+  "E2-11/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/full/0000_centered.json",
+    "sha256": "8e82fadd05fffb711486e54ae3eb0f95fad23303391e3f899ce331088b586467"
+  },
+  "E2-11/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/full/0000_raw.json",
+    "sha256": "a8f705061ff6600f76d8500afc7d176df1afb1d3f7c74c9ceb6dffc7fffd555a"
+  },
+  "E2-11/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/full/0511_centered.json",
+    "sha256": "67d761895519df591bd8324183610ee2896a3bec384ca3e3cd69692097d52679"
+  },
+  "E2-11/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/full/0511_raw.json",
+    "sha256": "b9c304ea700a290b639e55d7129f9f80089a471737d9c44ab201028b129eeb93"
+  },
+  "E2-11/vit_medium_patch16_reg1_gap_256.sbb_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_medium_patch16_reg1_gap_256.sbb_in1k/full/0000_centered.json",
+    "sha256": "5f9152dd7c02da6ba81adf494a05ac8017dc436125c5996ceb1a295b760d8271"
+  },
+  "E2-11/vit_medium_patch16_reg1_gap_256.sbb_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_medium_patch16_reg1_gap_256.sbb_in1k/full/0000_raw.json",
+    "sha256": "a15dc6be60541345fda6758c4f62be8d17e868da69b4055c4a92e7c993bf9ed4"
+  },
+  "E2-11/vit_medium_patch16_reg1_gap_256.sbb_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_medium_patch16_reg1_gap_256.sbb_in1k/full/0511_centered.json",
+    "sha256": "f9bb5e2be7295f8c0df2ff286d927af8088fc80c7fb5ac7842dad2656fcf490c"
+  },
+  "E2-11/vit_medium_patch16_reg1_gap_256.sbb_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_medium_patch16_reg1_gap_256.sbb_in1k/full/0511_raw.json",
+    "sha256": "81e7689ed44f8312f6587edbb14b65dd9b37b20c127860230d5d691aedb22d53"
+  },
+  "E2-11/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/full/0000_centered.json",
+    "sha256": "6a421a8c13e471d1ac8571ff686e079deef5fda3eadef761b4572f3174c71b0e"
+  },
+  "E2-11/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/full/0000_raw.json",
+    "sha256": "b1fb033229ee24c305dd383807245c499af9072fef3eaf14defa719c4ea77906"
+  },
+  "E2-11/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/full/0511_centered.json",
+    "sha256": "d474aea0009729c0819c2c5f7427b70f46700465eaeeee3352b7e5f2a43db9a5"
+  },
+  "E2-11/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/full/0511_raw.json",
+    "sha256": "e3f49d84a3b860e89474d6f1b0fa311112ff38294fdac3a13543d4e32fd5c658"
+  },
+  "E2-11/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/full/0000_centered.json",
+    "sha256": "39d3d70b9f71fdf0db7cd01764446fd69bff4e0290c5379d25347a43a17404c8"
+  },
+  "E2-11/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/full/0000_raw.json",
+    "sha256": "75caa91a0889c859dc39a61637aded78cecfe7fe95f05ddd110719e33fff79f3"
+  },
+  "E2-11/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/full/0511_centered.json",
+    "sha256": "bd1dbc8b855b9c0fcad6be54a52ab3bafdf254a9c5f2fe3a4fd2cb9669406030"
+  },
+  "E2-11/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/full/0511_raw.json",
+    "sha256": "d66bbf380d5cb42c9f8754d9cfd5348e8961de427396cfd825a8d55c38183f86"
+  },
+  "E2-11/vit_relpos_base_patch16_224.sw_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_relpos_base_patch16_224.sw_in1k/full/0000_centered.json",
+    "sha256": "53428b122413d38b3e31c8f10737189228d3342e8ae4a26e777b4117b487d772"
+  },
+  "E2-11/vit_relpos_base_patch16_224.sw_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_relpos_base_patch16_224.sw_in1k/full/0000_raw.json",
+    "sha256": "1c8c07a7ae792467553926f3a18d81a709fd948d84050f1846e18495fb758c10"
+  },
+  "E2-11/vit_relpos_base_patch16_224.sw_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_relpos_base_patch16_224.sw_in1k/full/0511_centered.json",
+    "sha256": "f6089956618515a266694e1f0492d17651338b66f9cdc0ce0219d37e8ed77e99"
+  },
+  "E2-11/vit_relpos_base_patch16_224.sw_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_relpos_base_patch16_224.sw_in1k/full/0511_raw.json",
+    "sha256": "eb81622c5f6bffdada5f8fe66d9bd293bc232ab985ef7fb3b8c5a80644c89e0b"
+  },
+  "E2-11/vit_relpos_medium_patch16_224.sw_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_relpos_medium_patch16_224.sw_in1k/full/0000_centered.json",
+    "sha256": "11873fea64f457c186eabfa65b142004d7f089983249497783c0eccc737e0f30"
+  },
+  "E2-11/vit_relpos_medium_patch16_224.sw_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_relpos_medium_patch16_224.sw_in1k/full/0000_raw.json",
+    "sha256": "04bb473958c2320e193b8e506d61f011d5b2b710645c413d33ced80f321181eb"
+  },
+  "E2-11/vit_relpos_medium_patch16_224.sw_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_relpos_medium_patch16_224.sw_in1k/full/0511_centered.json",
+    "sha256": "5ddeb0d224aacb8602c57c802bdd693394efdcc0bc0cb3dc00742b1ca73e5dab"
+  },
+  "E2-11/vit_relpos_medium_patch16_224.sw_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz"
+    ],
+    "member": "results/vit_relpos_medium_patch16_224.sw_in1k/full/0511_raw.json",
+    "sha256": "de1d8e931bb8ae9127a5449c53b74eabe6898320ced55df60877f7205aa8a702"
+  },
+  "E2-6/augreg/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/augreg/full/0000_centered.json",
+    "sha256": "b5f5404ae8f2c0f17026a3b555502d61deca511120ecd630e7626554c0fe7f2c"
+  },
+  "E2-6/augreg/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/augreg/full/0000_raw.json",
+    "sha256": "097ca4c8545e3533fb51ac23fa7a5f1bba48bf773b4dd103999aa26a9def9c53"
+  },
+  "E2-6/augreg/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/augreg/full/0511_centered.json",
+    "sha256": "a591b573c7f206a92383bd1e3759f0d94c9d907fdd396b50532882245e73ccdf"
+  },
+  "E2-6/augreg/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/augreg/full/0511_raw.json",
+    "sha256": "dff2a97ec36b469b90d1ece42a7d33e53025309abc7790898726234372c2d963"
+  },
+  "E2-6/deit/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/deit/full/0000_centered.json",
+    "sha256": "761150421eed93541dd116b3e70df4e703d9542b1b5e30f5a305b76a02893482"
+  },
+  "E2-6/deit/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/deit/full/0000_raw.json",
+    "sha256": "5c1ea04afc86ff552d9bf054e258178711daa91b15d4cdaab155ec9caf6f72c3"
+  },
+  "E2-6/deit/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/deit/full/0511_centered.json",
+    "sha256": "b89cf479f6024525a651e06ffa59d961ab360d88bdd9be6974f870b27981dcf2"
+  },
+  "E2-6/deit/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/deit/full/0511_raw.json",
+    "sha256": "f788dc74a16a5ac020c4de1c81104e7b9ceff96d05a48830ebbb002aef244b58"
+  },
+  "E2-6/dino_alibi/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/dino_alibi/full/0000_centered.json",
+    "sha256": "554c4fea014badef9035bba245601a24a17f181b19444969a5715fcdb87583f6"
+  },
+  "E2-6/dino_alibi/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/dino_alibi/full/0000_raw.json",
+    "sha256": "a3e0cd1de13e82a735e2c15fafbb20867338030cc254b86ec0af632a9b2c3186"
+  },
+  "E2-6/dino_alibi/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/dino_alibi/full/0511_centered.json",
+    "sha256": "c14e01719e418d8133711579a1c31abf31564794ebb64d820bf4f1ff46645dfb"
+  },
+  "E2-6/dino_alibi/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/dino_alibi/full/0511_raw.json",
+    "sha256": "ac5f9c1f5d0f3c1e5cc473036fb82261a01198a2a6c323a80b3f3afe737e2395"
+  },
+  "E2-6/dino_ape/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/dino_ape/full/0000_centered.json",
+    "sha256": "4b1041de515580d98e9b7dd17b154f5163356459628c2698479545eef57af90b"
+  },
+  "E2-6/dino_ape/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/dino_ape/full/0000_raw.json",
+    "sha256": "7ea282912b86a70554389e0aaf5c9cc24048e4a1482e9fb32a0cbe4eeb23b4d1"
+  },
+  "E2-6/dino_ape/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/dino_ape/full/0511_centered.json",
+    "sha256": "3872182e47bdc649c4fbd5fd4f4611c5595079ff547552c99cebc6509ebb1406"
+  },
+  "E2-6/dino_ape/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/dino_ape/full/0511_raw.json",
+    "sha256": "2093639b8acd4c6e8a9be41db9d9e25b08376c8c7a1a3f6fc22bb1d4a0777bf8"
+  },
+  "E2-6/moco_base/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/moco_base/full/0000_centered.json",
+    "sha256": "a2ac904d422e5fdb17d39f48b82913acf83432db0feb6f1b61cca4281b0e0241"
+  },
+  "E2-6/moco_base/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/moco_base/full/0000_raw.json",
+    "sha256": "849bf68eb82ed934727bbd6c8194349562fe39fc82399803fc28713a76c475db"
+  },
+  "E2-6/moco_base/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/moco_base/full/0511_centered.json",
+    "sha256": "e56a5c3c07b42423131a3ed6f61d47088d7e785e50f114bda4f18a2f79501dcc"
+  },
+  "E2-6/moco_base/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/moco_base/full/0511_raw.json",
+    "sha256": "375b8fdb0b17715b76b3e395bd996deb682d5d3938f63b36c84f916bcde80b0c"
+  },
+  "E2-6/swin/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/swin/full/0000_centered.json",
+    "sha256": "9546c657dab8c7cb6275fa589d0819c02d9d4545fbb9687a19e2f82de70f27e7"
+  },
+  "E2-6/swin/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/swin/full/0000_raw.json",
+    "sha256": "367df7953d7d0e26f61af9fa0e1a3e6992dd037dd73b85188c0a6d1320cc9233"
+  },
+  "E2-6/swin/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/swin/full/0511_centered.json",
+    "sha256": "1605a74eecbbadbe53952d49c1524a724d2559fee709bf247dcee37b4ba05411"
+  },
+  "E2-6/swin/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz"
+    ],
+    "member": "DECOUPLING_P43_E2_RESULTS_v1/swin/full/0511_raw.json",
+    "sha256": "e64286df2396c9c2f2fba0f5f79a4f7edd550f55318d4cf85e1048307787c42e"
+  },
+  "E3-11/beit_base_patch16_224.in22k_ft_in22k_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/beit_base_patch16_224.in22k_ft_in22k_in1k/full/0000_centered.json",
+    "sha256": "c27b5fea670456e5dab562c21c64e28d2db31d6307910dc714f84dda6cbef6de"
+  },
+  "E3-11/beit_base_patch16_224.in22k_ft_in22k_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/beit_base_patch16_224.in22k_ft_in22k_in1k/full/0000_raw.json",
+    "sha256": "e4e42471b8050427af510d2b06ccebbabb20fa33f245c1e2fabf68a9c2c10341"
+  },
+  "E3-11/beit_base_patch16_224.in22k_ft_in22k_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/beit_base_patch16_224.in22k_ft_in22k_in1k/full/.legacy_staging/0511_centered.json",
+    "sha256": "bfb18f23641eec3c60770ec671717f0bbb0089092a0b96ae6b3916db7e6540a7"
+  },
+  "E3-11/beit_base_patch16_224.in22k_ft_in22k_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/beit_base_patch16_224.in22k_ft_in22k_in1k/full/.legacy_staging/0511_raw.json",
+    "sha256": "1ed1d642173c9b272dcea6e282c042e6830c4d4cc587c84085041fa4806de44d"
+  },
+  "E3-11/beitv2_base_patch16_224.in1k_ft_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/beitv2_base_patch16_224.in1k_ft_in1k/full/0000_centered.json",
+    "sha256": "251d9b35c458fa237ac4164da4b4f7488fc9d03302370be56cf04189a29183bb"
+  },
+  "E3-11/beitv2_base_patch16_224.in1k_ft_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/beitv2_base_patch16_224.in1k_ft_in1k/full/0000_raw.json",
+    "sha256": "facc7f936b4902710d1375846bf51c8548302b2459646afe3bc16bef2689e587"
+  },
+  "E3-11/beitv2_base_patch16_224.in1k_ft_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/beitv2_base_patch16_224.in1k_ft_in1k/full/0511_centered.json",
+    "sha256": "ec55416bdc323f5bab836270087512df38495bf5e0a6e07508275b6697ceacbf"
+  },
+  "E3-11/beitv2_base_patch16_224.in1k_ft_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/beitv2_base_patch16_224.in1k_ft_in1k/full/0511_raw.json",
+    "sha256": "cad6282b6910f23f4f9613ab1124c400ba26f0ae2ed6d1ac912f8c45db1304e2"
+  },
+  "E3-11/swinv2_tiny_window8_256.ms_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/swinv2_tiny_window8_256.ms_in1k/full/0000_centered.json",
+    "sha256": "510a9e628696402c28d0e330cc4ec0f4413227d94c79b3d3e1ef8f1e58d8ccc5"
+  },
+  "E3-11/swinv2_tiny_window8_256.ms_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/swinv2_tiny_window8_256.ms_in1k/full/0000_raw.json",
+    "sha256": "70c52c37c4ed9bf3e3991107064de7b8edbb4a5eb1e9af2bd3274249590bdb8e"
+  },
+  "E3-11/swinv2_tiny_window8_256.ms_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/swinv2_tiny_window8_256.ms_in1k/full/0511_centered.json",
+    "sha256": "3d61ebde8155ba64f9624e65cec2668819639f25b8b46f3dfe3aa91c45bd64eb"
+  },
+  "E3-11/swinv2_tiny_window8_256.ms_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/swinv2_tiny_window8_256.ms_in1k/full/0511_raw.json",
+    "sha256": "9d16fa96eff45fb379d47ffd19d5a64348c3f43ec56ab6aafba6ff19913b2661"
+  },
+  "E3-11/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/full/0000_centered.json",
+    "sha256": "9f3f220a52d03dadcf80e8df04c72cf2d0412898c480e9a8ed377a7fda23369e"
+  },
+  "E3-11/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/full/0000_raw.json",
+    "sha256": "4f87e600559fdccfda554335eef717adfdbe1d5750ed780cb36d8666d11afd1a"
+  },
+  "E3-11/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/full/0511_centered.json",
+    "sha256": "5f6bdac2c9c0f2bbcf18b17a47e83dc9d0d103ef324126dbd62aa04bdfed5e3f"
+  },
+  "E3-11/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_base_patch16_rope_reg1_gap_256.sbb_in1k/full/0511_raw.json",
+    "sha256": "534ef70b882abb37116735daa6c69e93e2c89467d103fa7b0ec10877b507020a"
+  },
+  "E3-11/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/full/0000_centered.json",
+    "sha256": "e7f067f40afeed0f4e1c8ad53252c28e883713e9113bfa94dd4536884d9d11e1"
+  },
+  "E3-11/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/full/0000_raw.json",
+    "sha256": "d124ed754055f30ae2a4252e4030ce792c58d67993b8e2019d155f80aa7bd6af"
+  },
+  "E3-11/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/full/0511_centered.json",
+    "sha256": "ebab2f58b4b7e366dc39c5262c87b5fdcfb6fd759e800d64925f9da98b9c832e"
+  },
+  "E3-11/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_betwixt_patch16_reg4_gap_256.sbb_in1k/full/0511_raw.json",
+    "sha256": "4144df0a0a35752ae2bb9017c39e2775d6b25ab91771b97abc093aa5100b3453"
+  },
+  "E3-11/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/full/0000_centered.json",
+    "sha256": "c884eb46c58a5b7c1d032d0c6f337c1680d1f380f312f26b1abd4d568ee48c8f"
+  },
+  "E3-11/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/full/0000_raw.json",
+    "sha256": "b4ef17534f6702393b0fd453d2df9b5b8f2772d770dc8dcfe6aaa7f42014c4f8"
+  },
+  "E3-11/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/full/0511_centered.json",
+    "sha256": "13aaf774cb3c5eb9a3c7ee54abba873f414f6eec7d223004648a6293036b1d47"
+  },
+  "E3-11/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k/full/0511_raw.json",
+    "sha256": "ba64c5783f254bec59291e6cdef7574bee0bcddfdb6a5e4e2888e04aaa9b7580"
+  },
+  "E3-11/vit_medium_patch16_reg1_gap_256.sbb_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_medium_patch16_reg1_gap_256.sbb_in1k/full/0000_centered.json",
+    "sha256": "810e32a671080a078d85cb771e5ea7eeaa339cecb25efe532c934a0089e444f7"
+  },
+  "E3-11/vit_medium_patch16_reg1_gap_256.sbb_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_medium_patch16_reg1_gap_256.sbb_in1k/full/0000_raw.json",
+    "sha256": "e2f8c5e18092a7df8ced70ca84998f4c2ade5fbd05c6d614ce194340890ddf5f"
+  },
+  "E3-11/vit_medium_patch16_reg1_gap_256.sbb_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_medium_patch16_reg1_gap_256.sbb_in1k/full/0511_centered.json",
+    "sha256": "8727233f255b47c516448289281e925346658c1287e24f4751cef7d57c44cbe7"
+  },
+  "E3-11/vit_medium_patch16_reg1_gap_256.sbb_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_medium_patch16_reg1_gap_256.sbb_in1k/full/0511_raw.json",
+    "sha256": "c894e83e55930c28e1d424885f9fd8fc58985459220396fe6feea69b22a67844"
+  },
+  "E3-11/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/full/0000_centered.json",
+    "sha256": "ff7d1701e8c4bf157ce2e7d90987040efc1089beb59c900b6709621635fe580b"
+  },
+  "E3-11/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/full/0000_raw.json",
+    "sha256": "ade174e6f4e244ea71a84dce2b2d0b9440cefc1cd3a69a662927493f3ad4b9c6"
+  },
+  "E3-11/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/full/0511_centered.json",
+    "sha256": "c7c02c03e2b343edbcc805956f0d1b0a223e2f438a6d6b5ab4d69b7a7ea7b162"
+  },
+  "E3-11/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_medium_patch16_rope_reg1_gap_256.sbb_in1k/full/0511_raw.json",
+    "sha256": "1bd2946179ad6e6595d3955bbd658811086e1d1260f11f3962f0a54bd01aaec5"
+  },
+  "E3-11/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/full/0000_centered.json",
+    "sha256": "7bb4978b509bba5c51f9bacdafab9a5aad060b722c25ce24ba83a7c5c505b342"
+  },
+  "E3-11/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/full/0000_raw.json",
+    "sha256": "79e521cabddeb176ef2bd05cd49ba482497d23736c26f1d4d30ebcd701f4cf92"
+  },
+  "E3-11/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/full/0511_centered.json",
+    "sha256": "304b615c91bd727c115f78f63bdfca4edd2439d22c242ea1e845b6fd6432c3d7"
+  },
+  "E3-11/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k/full/0511_raw.json",
+    "sha256": "ec4e0c06882a139c3c23450963360ff0fd4ec65fa319efc27593167336820c12"
+  },
+  "E3-11/vit_relpos_base_patch16_224.sw_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_relpos_base_patch16_224.sw_in1k/full/0000_centered.json",
+    "sha256": "da3de8d4d478c7a49275d8f33db99f3898e4d55b46ae364509fcbce83930629f"
+  },
+  "E3-11/vit_relpos_base_patch16_224.sw_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_relpos_base_patch16_224.sw_in1k/full/0000_raw.json",
+    "sha256": "41a7318f7619cf6bdfb9d42ed800a90a7f1a6c050601afb3f172da3c3a6c73a2"
+  },
+  "E3-11/vit_relpos_base_patch16_224.sw_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_relpos_base_patch16_224.sw_in1k/full/0511_centered.json",
+    "sha256": "c0039ccf0206477a53a0f6ede792f4757f9355f3a8c0a52db016a7a6656336ee"
+  },
+  "E3-11/vit_relpos_base_patch16_224.sw_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_relpos_base_patch16_224.sw_in1k/full/0511_raw.json",
+    "sha256": "ca5218ec3843abb612854a04269d4d0d9155ae93b6b35f228d139d7d5bf8b462"
+  },
+  "E3-11/vit_relpos_medium_patch16_224.sw_in1k/0000_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_relpos_medium_patch16_224.sw_in1k/full/0000_centered.json",
+    "sha256": "1d9c0a4c4d44eebbe87f0e85ca30ea78704af6745f68e995eaf42c3798200728"
+  },
+  "E3-11/vit_relpos_medium_patch16_224.sw_in1k/0000_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_relpos_medium_patch16_224.sw_in1k/full/0000_raw.json",
+    "sha256": "2e9ec241b7a6d8f5818abeb0c092e13d5ec11b91f40eba496034c57cd526bec1"
+  },
+  "E3-11/vit_relpos_medium_patch16_224.sw_in1k/0511_centered.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_relpos_medium_patch16_224.sw_in1k/full/0511_centered.json",
+    "sha256": "3bb34aee7f05e015752f9e34a0df08952c8964120b63ec2d7943654108349f56"
+  },
+  "E3-11/vit_relpos_medium_patch16_224.sw_in1k/0511_raw.json": {
+    "archive_parts": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ],
+    "member": "DECOUPLING_P4_1_Prospective_E3_v1/results/vit_relpos_medium_patch16_224.sw_in1k/full/0511_raw.json",
+    "sha256": "2d1d46c12f3819f645ffab9b8a943e9c9451b279f316a0060feed55db1a9ca56"
+  }
+}

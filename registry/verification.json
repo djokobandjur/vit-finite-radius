@@ -1,0 +1,27 @@
+{
+  "scope": "92 calibrated positional vectors for E2/E3/E4 and 72 E6 vectors for the 12-checkpoint weight-space experiment",
+  "rows": 164,
+  "positional_member_bytes_locally_rehashed": 92,
+  "e6_reports_matched": 24,
+  "e6_tensor_pins_matched": 72,
+  "e6_original_serialized_file_pins_matched": 64,
+  "e6_ggn_raw_pins_matched": 24,
+  "e6_ggn_reserialized": 8,
+  "e6_ggn_state_metadata_matched": 24,
+  "e6_local_archives_rehashed": [
+    "FR_E6_augreg_vit_small_mlp.tar.gz",
+    "FR_E6_augreg_vit_small_qkv.tar.gz",
+    "FR_E6_dinov2_small_reg4_mlp.tar.gz",
+    "FR_E6_dinov2_small_reg4_qkv.tar.gz"
+  ],
+  "e6_member_bytes_locally_rehashed": 12,
+  "e6_member_bytes_remote_report_only": 60,
+  "e6_archive_bytes_total": 14061684995,
+  "e6_serialized_tensor_file_bytes_total": 14582035512,
+  "limits": [
+    "No new GPU evaluation or derivative calculation.",
+    "For 20 E6 archives, validation is limited to remote collection reports, expected pins, and supplied archive hashes.",
+    "Original model checkpoint bytes and separate E5 positional source vectors are outside this registry scope.",
+    "External permanent storage and public availability are not established."
+  ]
+}

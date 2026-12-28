@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "test": "E3",
+      "status": "PASS",
+      "byte_identical": true,
+      "float_differences": []
+    },
+    {
+      "test": "E4",
+      "status": "PASS",
+      "byte_identical": true,
+      "float_differences": []
+    },
+    {
+      "test": "E5",
+      "status": "PASS",
+      "byte_identical": true,
+      "float_differences": []
+    },
+    {
+      "test": "E6",
+      "status": "PASS",
+      "byte_identical": true,
+      "float_differences": []
+    },
+    {
+      "test": "E6_full",
+      "status": "PASS",
+      "byte_identical": true,
+      "float_differences": []
+    },
+    {
+      "test": "E6_comparison",
+      "status": "PASS",
+      "byte_identical": false,
+      "float_differences": [
+        {
+          "field": "/qkv/2_exponents/long rays/local_GGN",
+          "replayed": 2.033006570272971,
+          "reference": 2.0330065702729696,
+          "absolute_difference": 1.3322676295501878e-15
+        },
+        {
+          "field": "/qkv/2_exponents/long rays/slope",
+          "replayed": 2.924301866905827,
+          "reference": 2.9243018669058274,
+          "absolute_difference": 4.440892098500626e-16
+        },
+        {
+          "field": "/qkv/2_exponents/1/16 to 1/local_GGN",
+          "replayed": 2.0478039043553715,
+          "reference": 2.0478039043553733,
+          "absolute_difference": 1.7763568394002505e-15
+        },
+        {
+          "field": "/qkv/2_exponents/1/16 to 1/slope",
+          "replayed": 3.0071428373802376,
+          "reference": 3.0071428373802394,
+          "absolute_difference": 1.7763568394002505e-15
+        },
+        {
+          "field": "/mlp/2_exponents/long rays/local_GGN",
+          "replayed": 2.0890404426303832,
+          "reference": 2.089040442630386,
+          "absolute_difference": 2.6645352591003757e-15
+        },
+        {
+          "field": "/mlp/2_exponents/long rays/slope",
+          "replayed": 2.940034903672532,
+          "reference": 2.940034903672535,
+          "absolute_difference": 2.6645352591003757e-15
+        },
+        {
+          "field": "/mlp/2_exponents/1/16 to 1/local_GGN",
+          "replayed": 2.077147354876663,
+          "reference": 2.077147354876664,
+          "absolute_difference": 1.3322676295501878e-15
+        },
+        {
+          "field": "/mlp/2_exponents/1/16 to 1/slope",
+          "replayed": 2.9929641064305983,
+          "reference": 2.9929641064305996,
+          "absolute_difference": 1.3322676295501878e-15
+        }
+      ]
+    }
+  ],
+  "execution": "split commands; combined wrapper exceeded tool time limit"
+}

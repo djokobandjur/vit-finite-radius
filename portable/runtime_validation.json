@@ -1,0 +1,7 @@
+{
+  "archive_sha256": "3c4ccbb31cd78b25a9710553ef70527065b72712a57989012440c591cbbb1c3a",
+  "verified": 1062,
+  "staged": 1037,
+  "excluded_logs": 25,
+  "status": "STAGED_NOT_GPU_TESTED"
+}

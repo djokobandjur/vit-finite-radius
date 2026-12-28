@@ -1,0 +1,66 @@
+{
+  "exact_scalar_matches": 5520,
+  "full_gpu_reproduction": false,
+  "historical_reference_files": 112,
+  "historical_status_counts": {
+    "PASS": 112
+  },
+  "jobs": 17,
+  "max_abs_error": 2.444232038989469e-10,
+  "max_error_over_tolerance": 0.014692408853929527,
+  "nonexact_by_field": {
+    "H": 40,
+    "R_HVP": 40
+  },
+  "nonexact_by_model": {
+    "dino_ape": {
+      "exact_scalar_matches": 120,
+      "max_abs_error": 2.444232038989469e-10,
+      "max_error_over_tolerance": 0.014692408853929527,
+      "nonexact_by_field": {
+        "H": 40,
+        "R_HVP": 40
+      },
+      "scalar_comparisons": 200
+    }
+  },
+  "paired_cases": 112,
+  "panels": {
+    "E2-11": {
+      "exact_scalar_matches": 2200,
+      "max_abs_error": 0.0,
+      "max_error_over_tolerance": 0.0,
+      "nonexact_by_field": {},
+      "scalar_comparisons": 2200
+    },
+    "E2-6": {
+      "exact_scalar_matches": 1120,
+      "max_abs_error": 2.444232038989469e-10,
+      "max_error_over_tolerance": 0.014692408853929527,
+      "nonexact_by_field": {
+        "H": 40,
+        "R_HVP": 40
+      },
+      "scalar_comparisons": 1200
+    },
+    "E3-11": {
+      "exact_scalar_matches": 2200,
+      "max_abs_error": 0.0,
+      "max_error_over_tolerance": 0.0,
+      "nonexact_by_field": {},
+      "scalar_comparisons": 2200
+    }
+  },
+  "pilot": {
+    "exact_scalar_matches": 100,
+    "max_abs_error": 0.0,
+    "max_error_over_tolerance": 0.0,
+    "nonexact_by_field": {},
+    "scalar_comparisons": 100
+  },
+  "portable_gpu_execution_tested": false,
+  "runner_sha256": "92b44d8ec5706d962a5b510e22173fd6f860a7a123d7f5b4d9dba42baf6d0c69",
+  "scalar_comparisons": 5600,
+  "status": "PASS",
+  "upload_sha256": "3d0e48fce42be09d41b76aff458715279cb19fded4e1ffc1540e6a820abff7bc"
+}

@@ -1,0 +1,2436 @@
+{
+  "deit_P2": {
+    "source_sha256": "8bc1b6e89205283f5bf2db86bfe6a72f6f2241bba97504d65aa23f2f967586a2",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "3a3def57d1a63c44da3d675e2795c647fb148e88e77f9f99c1edef46313e00e1",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.7250658991353699,
+        "expected": 0.7250658991353706,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.7760664950517816,
+        "expected": 0.776066495051782,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.9375189692174897,
+        "expected": 0.9375189692174897,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.029985194418650267,
+        "expected": 0.02998519441849638,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.029994416586565275,
+        "expected": 0.029994416585923733,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.03000386822795199,
+        "expected": 0.030003868228187867,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.030001486470090464,
+        "expected": 0.030001486470443896,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 2.824824877937097e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 6.596054739738122e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 3.8804859982340394e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 2.9909351431101072e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 1.0615046508446103e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 4.3872961817403855e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 3.034021465513723e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 6.673854500149901e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 4.6004940004966587e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 2.0848408563978182e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "deit_P3": {
+    "source_sha256": "0844423d1564aa29db5f5dd42c0708493d1e69c5749362efbebe232f01bb21ea",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "1c6e4a338d56b61f29f9810b59a0f9af472fe88453699662428aed6407d62b56",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.7076232539191547,
+        "expected": 0.7076232539191549,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.7468937122903305,
+        "expected": 0.7468937122903297,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.8315090293166574,
+        "expected": 0.8315090293166577,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.03001267180380066,
+        "expected": 0.030012671803833095,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.0300196992733396,
+        "expected": 0.030019699273718725,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.030019351427394498,
+        "expected": 0.030019351427200018,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.02999664318532783,
+        "expected": 0.029996643184787584,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 4.988644996928407e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 3.515698548284263e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 4.682966463102727e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 5.164759535603025e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 7.003931281015339e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 4.5888475588284905e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 4.6947695379436624e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 2.2423847685359988e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 5.785834245171118e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 5.3439506153551974e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "deit_P4": {
+    "source_sha256": "039f268cdada6df1b0dba90d41473e9410642710cb75143b28ea374010c9b7f5",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "ec455ec71baba5d4fa85c1936416a732ed8ed978beb4183ed44344158b55c9b4",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.7365773034165611,
+        "expected": 0.7365773034165614,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.7590594982495534,
+        "expected": 0.7590594982495531,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.7669984227119129,
+        "expected": 0.766998422711913,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.0299966491703041,
+        "expected": 0.02999664917044156,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.029983610305308633,
+        "expected": 0.029983610303819932,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.030014705713712207,
+        "expected": 0.03001470571363503,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.029986442818143035,
+        "expected": 0.029986442817910623,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 3.268456249402984e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 1.4237932770555517e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 3.679429973184711e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 1.3843809005820162e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 3.5166805165755834e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 4.191771692418911e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 4.344299188412466e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 3.833197151692502e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 4.400986421134017e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 2.389988806861254e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "deit_P5": {
+    "source_sha256": "6e3f7c82af5c4e826be68b7a3f0f0048b5a0366008b15f2817a6c996b8ca1a3e",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "3c256b4ce997a6c30bea45338971c5b8adbcfa106acd612fb3bd20e3ac705f08",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.7221970658880308,
+        "expected": 0.7221970658880312,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.7422181324262057,
+        "expected": 0.7422181324262057,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.7582772775756895,
+        "expected": 0.7582772775756896,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.0299864796075326,
+        "expected": 0.02998647960780368,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.029985488956544674,
+        "expected": 0.029985488956002296,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.030007127847758955,
+        "expected": 0.030007127847934762,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.03000773213494489,
+        "expected": 0.030007732135778755,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 3.468128984122376e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 3.593967040416146e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 3.438339359520328e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 1.923582138019242e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 3.3069850535681437e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 2.3680612875054408e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 3.638742742946283e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 1.1201701192453672e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 3.909898565804925e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 1.7448520823748481e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "deit_P6": {
+    "source_sha256": "d396bb473bc2a2250d9d18361ddf486a9e73f9417ed2f6e2586f7700c1c0c6fa",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "45f261aa6bbfaeee1afa4890af783ac7ba0590fce7856629ca848a535f3bc042",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.6963363456467051,
+        "expected": 0.696336345646705,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.7268705857168245,
+        "expected": 0.7268705857168242,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.7488086241872226,
+        "expected": 0.7488086241872228,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.030002694017281895,
+        "expected": 0.030002694017095034,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.03001874862266712,
+        "expected": 0.03001874862255682,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.029988950423567917,
+        "expected": 0.029988950423368327,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.029996503194654252,
+        "expected": 0.02999650319486745,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 3.6521057969471187e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 2.481744803134456e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 3.435685435123478e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 3.1980061132586e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 4.1079702762512505e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 2.694627971422392e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 3.5257763693975065e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 4.202335363245879e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 4.356432566750068e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 9.8996654962491e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "deit_large_patch16_LS": {
+    "source_sha256": "15b87b7f19da1a0abd5e822859c850c67c95fd7c9675dcf131788920890aceb1",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "0b496efd7c1f52c4a178e1deada062f7cd352451734054b60e1d95c865b5fbfb",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.685445749151404,
+        "expected": 0.685445749151404,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.707016277505318,
+        "expected": 0.707016277505318,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.7060397019959056,
+        "expected": 0.7060397019959056,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_CE_A",
+        "value": 0.7052470670460026,
+        "expected": 0.7052470670460026,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_CE_A",
+        "value": 0.7007665678800551,
+        "expected": 0.7007665678800551,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.03001879764239958,
+        "expected": 0.03001879764239958,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.030017982316463493,
+        "expected": 0.030017982316463493,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.03001369539189381,
+        "expected": 0.03001369539189381,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.03000876620165056,
+        "expected": 0.03000876620165056,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 3.201073032720397e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 2.53522579818366e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 2.924049458666345e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 4.497468164998963e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 2.7389386416375615e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 1.961898313140864e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 2.973405840657688e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 3.5086401304340598e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 3.04922819309233e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 7.250663731639406e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "rope_axial_ape_deit_large": {
+    "source_sha256": "a6f7f9fea86ea0827c4d6c10e2218bdf38c6c8be70b4d0579c08f1e280ea442e",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "5a9a22934261a9408a54000beefa4abfa42107a7ead758e804dc1341629a9fc2",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.6770252828122466,
+        "expected": 0.6770252828122466,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.6774501151332515,
+        "expected": 0.6774501151332515,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.6774827885747072,
+        "expected": 0.6774827885747072,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_CE_A",
+        "value": 0.6773895877820908,
+        "expected": 0.6773895877820908,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_CE_A",
+        "value": 0.6774017401723543,
+        "expected": 0.6774017401723543,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.030019626941645037,
+        "expected": 0.030019626941645037,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.029998061902214268,
+        "expected": 0.029998061902214268,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.02999793353146313,
+        "expected": 0.02999793353146313,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.03000492725558031,
+        "expected": 0.03000492725558031,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 3.683964484772379e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 2.667569203751441e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 3.793104087102565e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 3.2643635519136183e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 3.7197204803929987e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 4.388317205616943e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 3.769417016583692e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 2.3139074443179197e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 3.32008551058707e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 1.2901107826479574e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "rope_axial_deit_large": {
+    "source_sha256": "27e35d555625b4ae231db8e20381fb68e3661b25eef56e466c9a7fa81442d4fe",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "75309083eaebc163ae6ed034966a0b2b3b426031d50897592060574e916c1024",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.6832501737851996,
+        "expected": 0.6832501737851996,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.6842262913589369,
+        "expected": 0.6842262913589369,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.6842495886856341,
+        "expected": 0.6842495886856341,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_CE_A",
+        "value": 0.6841732769054945,
+        "expected": 0.6841732769054945,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_CE_A",
+        "value": 0.6841979419725249,
+        "expected": 0.6841979419725249,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.029985103909002647,
+        "expected": 0.029985103909002647,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.030007406330352506,
+        "expected": 0.030007406330352506,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.03001753342148426,
+        "expected": 0.03001753342148426,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.030008050724073632,
+        "expected": 0.030008050724073632,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 2.910676268294872e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 4.584312314648287e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 2.969166398322742e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 2.800175154860085e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 2.594191501557029e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 3.0185524142467557e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 2.4704443689567526e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 1.116153683256016e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 2.8517481450910836e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 5.541964700483959e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "rope_mixed_ape_deit_base": {
+    "source_sha256": "e6cab0509e0953faf6cbb65f18f3a4203e02da336dfc42390dbd6ab749084194",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "67dbbc6460f1592c3f312fba0cbf4a79fa6f8e1b8c7fc92496b68eccb1b6aa1e",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.7196343154544591,
+        "expected": 0.7196343154544594,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.7483775303815491,
+        "expected": 0.7483775303815494,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.757876867207233,
+        "expected": 0.757876867207233,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_CE_A",
+        "value": 0.7449328549118953,
+        "expected": 0.7449328549118945,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_CE_A",
+        "value": 0.7520883562625388,
+        "expected": 0.7520883562625387,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.02998284374899325,
+        "expected": 0.029982843749778013,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.03000477919967528,
+        "expected": 0.03000477919972925,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.029990825505397507,
+        "expected": 0.02999082550596005,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.029996709574753755,
+        "expected": 0.029996709574796235,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 4.268041609168824e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 6.740224441692533e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 3.833872934148469e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 2.7068444685696136e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 4.0072241728537587e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 4.511515858673931e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 4.126740401253361e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 3.01222812915114e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 3.6329449814626764e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 7.079162616996371e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "rope_mixed_ape_deit_large": {
+    "source_sha256": "f04e418ed45aeaf4b32de91c24d165545dc57e5f7c08f9a40752d7d4bffa765d",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "937ba330f9ffc839492b8393425bef4d61ddff44cb411c02629b7e9f771d693f",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.6559331046708392,
+        "expected": 0.6559331046708392,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.6983593566634226,
+        "expected": 0.6983593566634226,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.7664061045099514,
+        "expected": 0.7664061045099514,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_CE_A",
+        "value": 0.6955516536952929,
+        "expected": 0.6955516536952929,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_CE_A",
+        "value": 0.7585158766887613,
+        "expected": 0.7585158766887613,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.03001352179617292,
+        "expected": 0.03001352179617292,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.03000098693446131,
+        "expected": 0.03000098693446131,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.029984326945915345,
+        "expected": 0.029984326945915345,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.029991845991794577,
+        "expected": 0.029991845991794577,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 3.6006929834252346e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 2.1614053284935153e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 4.1049380608495805e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 5.343719643668976e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 3.3566513705173934e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 4.311500399367674e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 3.7930656334270005e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 1.925177972594838e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 3.348712346935607e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 2.939980882743498e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "rope_mixed_deit_large": {
+    "source_sha256": "c38640a0b1a71871b9268eb5420f80e2392ac7713b6ff1f8d43c126b1f0c887f",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "595764dc713ca0afe772dd7e7dbfbb05d74a29de35d202b4ea63b25de6be1c3a",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.6876555702256149,
+        "expected": 0.6876555702256149,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.7091776085231688,
+        "expected": 0.7091776085231688,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.7162669528290279,
+        "expected": 0.7162669528290279,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_CE_A",
+        "value": 0.7076258418339422,
+        "expected": 0.7076258418339422,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_CE_A",
+        "value": 0.711778363800841,
+        "expected": 0.711778363800841,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.029994608931785027,
+        "expected": 0.029994608931785027,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.02999543183154643,
+        "expected": 0.02999543183154643,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.02998887078087077,
+        "expected": 0.02998887078087078,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.030003332500901248,
+        "expected": 0.03000333250090125,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 3.740538439337523e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 2.3405710365409504e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 3.186841679787221e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 2.112872754977957e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 3.549329052067592e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 1.9284630692339988e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 3.6519639607950417e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 8.275002070234905e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 3.7575596917646625e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 4.67622740529805e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "swin_P1": {
+    "source_sha256": "46d524e76ae9fd5db6a5d01173c784fbd443c274371db7f5ddcfde03ce61f27a",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "cc5e2ae343d25551df5a987de7f702daf05f1eb59067ff126cd76f0cbbccca63",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.6920903654681752,
+        "expected": 0.6920903711768916,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.712965941628863,
+        "expected": 0.7129659216170693,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.7390907931450778,
+        "expected": 0.7390907928482193,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_CE_A",
+        "value": 0.7061069446655888,
+        "expected": 0.7061069531959221,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_CE_A",
+        "value": 0.719006936432925,
+        "expected": 0.7190069570791822,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.030019474834460044,
+        "expected": 0.03001959224721077,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.030015450251128284,
+        "expected": 0.030015263800641234,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.029998190634083002,
+        "expected": 0.02999854724765719,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.03001347376044642,
+        "expected": 0.0300137782652471,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 1.0955443905733062e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 1.4302926896192503e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 1.055060426043752e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 5.028407798479684e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 7.741588942680315e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 6.595710591028592e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 1.0526644660100962e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 1.5028549196216545e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 8.162751175262893e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 1.1340787811064956e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "swin_P2": {
+    "source_sha256": "f54a030eb5d1c1f2d72cc58224a8b2895a33f2058b9e2369b2b9e24df3bb6269",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "267a8c7e3f22d28e6111646132885bf3f4dd10aee05dbc43cf5a323b0feb3250",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.6994352763093047,
+        "expected": 0.6994352592661016,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.7233890193128903,
+        "expected": 0.7233889923772945,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.817037550093664,
+        "expected": 0.8170375516463536,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.030010995077181135,
+        "expected": 0.030011353706145865,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.029989668642171285,
+        "expected": 0.029989599195686972,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.030008604259517298,
+        "expected": 0.030008847352794892,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.03000706249779999,
+        "expected": 0.030007324583049402,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 2.8966525753026006e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 1.3514773673506397e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 5.215061585424312e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 1.4433569077709762e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 2.5391933756127915e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 3.26288292384902e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 2.8915825612826898e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 1.5297258251223411e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 4.158028261535905e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 1.018151547071966e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "swin_P3": {
+    "source_sha256": "c4ac997d85c9e7c8f078bc03f8550a6d61f2fa28f337b737ec05062eade222e1",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "fd72709c3b4649a37d28f1d90e117300554c63d9a1e74047f217b16c3acfad1d",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.6837786446201796,
+        "expected": 0.6837786908530693,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.6940975987323327,
+        "expected": 0.6940975993842585,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.7083528870789454,
+        "expected": 0.7083528954201028,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.029999856994061515,
+        "expected": 0.029999796534086607,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.030010791751812656,
+        "expected": 0.030010556092015004,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.030013308287530818,
+        "expected": 0.030013039981809278,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.029987530288830746,
+        "expected": 0.02998705621583762,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 3.0657698562231486e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 8.921551901686087e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 8.368604965852819e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 2.5377316612562595e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 9.112274741520132e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 8.742656838478524e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 7.628399029416318e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 2.391432190052001e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 8.288382173097467e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 1.4152787963794822e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "swin_P4": {
+    "source_sha256": "81481b2b71a9c09b74b1552dcea83a683c9b6ccd098267510cbb93eb8c7824fc",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "ebd91dfb6f648d9419d2eaf25635fbc852c7a2de0d3e393aa286c66ef2ce77dd",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.6946165646462766,
+        "expected": 0.6946165051936984,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.7054860437954626,
+        "expected": 0.7054860361498866,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.7467689391545715,
+        "expected": 0.7467689711367711,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.029984513743397043,
+        "expected": 0.029984879297397703,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.03001394917818076,
+        "expected": 0.03001400624843817,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.029995909663612493,
+        "expected": 0.029995905312436108,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.030014586063696842,
+        "expected": 0.03001484683715931,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 5.6318373236427e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 1.2944315024299158e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 8.970941581998496e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 4.364461432260214e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 9.058229491463718e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 2.995816469564261e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 6.664944801052298e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 5.132252587358721e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 8.258305280457913e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 1.0508039967049854e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "swin_P5": {
+    "source_sha256": "5910c70eef69acd179843433e852b152a46e54779977385b2402daa5a6fb8a1e",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "bbd923c043a2ab3dbdc10dcc8c0ab9e33b3d0c78f84991e11e1769fa5bb57acc",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.6887955463418624,
+        "expected": 0.6887955453159523,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.6968353226635378,
+        "expected": 0.6968352920186588,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.7010719881174741,
+        "expected": 0.7010720139063782,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.029994717832793585,
+        "expected": 0.029994779958916074,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.03000214212205099,
+        "expected": 0.03000231942396683,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.030006713606011596,
+        "expected": 0.030006720717181887,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.030009258748707555,
+        "expected": 0.030009276584850014,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 1.2103386097194396e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 1.0875531568643737e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 1.1880263027979419e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 5.79506477416114e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 1.176591942846407e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 2.7910958522170404e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 8.099740683577585e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 1.9543287823609035e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 1.8294293946728456e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 5.592984961000358e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "swin_P6": {
+    "source_sha256": "29f695b7cea395ce764dddb8f834998066d460bcb8c4295280896ad9b26b7f1f",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "60bae278ea7ddbaf3739debc90a8c3201a7fb17ac236c4a117c41263973a0728",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.7023147312318544,
+        "expected": 0.7023147209407401,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.7224588708273578,
+        "expected": 0.7224588462928295,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.7535385997416597,
+        "expected": 0.7535385780214708,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.029991426760287276,
+        "expected": 0.029991574620188716,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.03000144532626467,
+        "expected": 0.03000151145887885,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.029985047622049933,
+        "expected": 0.029985151878414974,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.030002218791600272,
+        "expected": 0.030002526696907183,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 1.0297554145087548e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 8.831378313089999e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 1.1680535494045633e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 1.3705149370935032e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 9.267903125907024e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 9.652158379225284e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 9.711978057330315e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 1.1265357890977157e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 9.398708696325409e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 8.475228501225729e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  },
+  "swin_rope_mixed_base": {
+    "source_sha256": "492f64e763a9c24f0658cb00612b03e62a391c4682da00cfda228b081b93a2e0",
+    "status": "PREFLIGHT_PASS",
+    "checkpoint_sha256": "4d3b19ee1500bc951e85c3d027361744422b83c05d14ecbda2bc0f6eabdd6e6c",
+    "rays_verified": 6,
+    "checks": [
+      {
+        "name": "clean_A",
+        "value": 0.7022797083256591,
+        "expected": 0.7022797245816036,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_CE_A",
+        "value": 0.7255456526334458,
+        "expected": 0.725545615884039,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_CE_A",
+        "value": 0.7578468043444446,
+        "expected": 0.757846788507595,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_CE_A",
+        "value": 0.7173485178616817,
+        "expected": 0.7173484905593795,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_CE_A",
+        "value": 0.7387353267928118,
+        "expected": 0.7387353536789305,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_rho",
+        "value": 0.029997775951529398,
+        "expected": 0.029997862781924404,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_rho",
+        "value": 0.02999195711230985,
+        "expected": 0.02999185976351534,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_rho",
+        "value": 0.029996722149522533,
+        "expected": 0.029996722152931643,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_rho",
+        "value": 0.0299811381378134,
+        "expected": 0.029981138139849463,
+        "tolerance": 2e-05,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_logit_relative",
+        "value": 7.716357549955221e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "clean_FP64_CE",
+        "value": 4.333498573316774e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_logit_relative",
+        "value": 5.394670069452725e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_raw_FP64_CE",
+        "value": 1.4246263457806663e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_logit_relative",
+        "value": 5.885838801243875e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_raw_FP64_CE",
+        "value": 8.628615688621721e-08,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_logit_relative",
+        "value": 6.813882893688657e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "S1_centered_FP64_CE",
+        "value": 2.655293418030169e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_logit_relative",
+        "value": 5.417003733488682e-07,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      },
+      {
+        "name": "Full_centered_FP64_CE",
+        "value": 1.2269952129884132e-06,
+        "expected": 0.0,
+        "tolerance": 0.0002,
+        "pass_check": true
+      }
+    ],
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "timm": "0.3.2"
+  }
+}

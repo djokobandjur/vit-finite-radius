@@ -1,0 +1,573 @@
+[
+  {
+    "name": "deit_P1",
+    "role": "primary",
+    "family": "deit",
+    "dimension": 9216,
+    "checkpoint_sha256": "f38972d2b7d514b7e5fd0f545c00450f4cd9d2bc3f8e9df21a37538268e52ba2",
+    "config_sha256": null,
+    "backend_sha256": "b5549bd7ff61bf979f4ac0b1438e9835175a2fffe5a5cc7b21a5aea51e141cff",
+    "keys": [
+      "freqs"
+    ],
+    "ctor": "rope_mixed_ape_deit_base_patch16_LS",
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 8.404316961488837e-05,
+      "rho_relative": 0.0009920389786752927,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "deit_P2",
+    "role": "primary",
+    "family": "deit",
+    "dimension": 9216,
+    "checkpoint_sha256": "3a3def57d1a63c44da3d675e2795c647fb148e88e77f9f99c1edef46313e00e1",
+    "config_sha256": null,
+    "backend_sha256": "b5549bd7ff61bf979f4ac0b1438e9835175a2fffe5a5cc7b21a5aea51e141cff",
+    "keys": [
+      "freqs"
+    ],
+    "ctor": "rope_mixed_ape_deit_base_patch16_LS",
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 0.00011825400874269816,
+      "rho_relative": 0.0019503164715487188,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "deit_P3",
+    "role": "primary",
+    "family": "deit",
+    "dimension": 9216,
+    "checkpoint_sha256": "1c6e4a338d56b61f29f9810b59a0f9af472fe88453699662428aed6407d62b56",
+    "config_sha256": null,
+    "backend_sha256": "b5549bd7ff61bf979f4ac0b1438e9835175a2fffe5a5cc7b21a5aea51e141cff",
+    "keys": [
+      "freqs"
+    ],
+    "ctor": "rope_mixed_ape_deit_base_patch16_LS",
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 0.00013086099502050542,
+      "rho_relative": 0.001104618953493116,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "deit_P4",
+    "role": "primary",
+    "family": "deit",
+    "dimension": 9216,
+    "checkpoint_sha256": "ec455ec71baba5d4fa85c1936416a732ed8ed978beb4183ed44344158b55c9b4",
+    "config_sha256": null,
+    "backend_sha256": "b5549bd7ff61bf979f4ac0b1438e9835175a2fffe5a5cc7b21a5aea51e141cff",
+    "keys": [
+      "freqs"
+    ],
+    "ctor": "rope_mixed_ape_deit_base_patch16_LS",
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 3.234824552013102e-05,
+      "rho_relative": 0.0008525343136132399,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "deit_P5",
+    "role": "primary",
+    "family": "deit",
+    "dimension": 9216,
+    "checkpoint_sha256": "3c256b4ce997a6c30bea45338971c5b8adbcfa106acd612fb3bd20e3ac705f08",
+    "config_sha256": null,
+    "backend_sha256": "b5549bd7ff61bf979f4ac0b1438e9835175a2fffe5a5cc7b21a5aea51e141cff",
+    "keys": [
+      "freqs"
+    ],
+    "ctor": "rope_mixed_ape_deit_base_patch16_LS",
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 3.533627458382128e-07,
+      "rho_relative": 3.054987446262285e-05,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "deit_P6",
+    "role": "primary",
+    "family": "deit",
+    "dimension": 9216,
+    "checkpoint_sha256": "45f261aa6bbfaeee1afa4890af783ac7ba0590fce7856629ca848a535f3bc042",
+    "config_sha256": null,
+    "backend_sha256": "b5549bd7ff61bf979f4ac0b1438e9835175a2fffe5a5cc7b21a5aea51e141cff",
+    "keys": [
+      "freqs"
+    ],
+    "ctor": "rope_mixed_ape_deit_base_patch16_LS",
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 9.570916827015769e-06,
+      "rho_relative": 0.0004087374929731582,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "swin_P1",
+    "role": "primary",
+    "family": "swin",
+    "dimension": 12032,
+    "checkpoint_sha256": "cc5e2ae343d25551df5a987de7f702daf05f1eb59067ff126cd76f0cbbccca63",
+    "config_sha256": "0e76346adcb40b7a9d05f2ce8d67f4403ea76681c556033652c3f78ab31600c1",
+    "backend_sha256": "7fc20436aae6778999695d3daf543957d5a3a882699e675b036eaf63e272fc8d",
+    "keys": [
+      "layers.0.blocks.0.attn.rope_freqs",
+      "layers.0.blocks.1.attn.rope_freqs",
+      "layers.1.blocks.0.attn.rope_freqs",
+      "layers.1.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.0.attn.rope_freqs",
+      "layers.2.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.10.attn.rope_freqs",
+      "layers.2.blocks.11.attn.rope_freqs",
+      "layers.2.blocks.12.attn.rope_freqs",
+      "layers.2.blocks.13.attn.rope_freqs",
+      "layers.2.blocks.14.attn.rope_freqs",
+      "layers.2.blocks.15.attn.rope_freqs",
+      "layers.2.blocks.16.attn.rope_freqs",
+      "layers.2.blocks.17.attn.rope_freqs",
+      "layers.2.blocks.2.attn.rope_freqs",
+      "layers.2.blocks.3.attn.rope_freqs",
+      "layers.2.blocks.4.attn.rope_freqs",
+      "layers.2.blocks.5.attn.rope_freqs",
+      "layers.2.blocks.6.attn.rope_freqs",
+      "layers.2.blocks.7.attn.rope_freqs",
+      "layers.2.blocks.8.attn.rope_freqs",
+      "layers.2.blocks.9.attn.rope_freqs",
+      "layers.3.blocks.0.attn.rope_freqs",
+      "layers.3.blocks.1.attn.rope_freqs"
+    ],
+    "ctor": null,
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 0.0003663128495727408,
+      "rho_relative": 0.00962692586839881,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "swin_P2",
+    "role": "primary",
+    "family": "swin",
+    "dimension": 12032,
+    "checkpoint_sha256": "267a8c7e3f22d28e6111646132885bf3f4dd10aee05dbc43cf5a323b0feb3250",
+    "config_sha256": "8fa8b30dce87572956e308641ab1f9e66e914192c98156d8d270d1c1cbb9f5c5",
+    "backend_sha256": "7fc20436aae6778999695d3daf543957d5a3a882699e675b036eaf63e272fc8d",
+    "keys": [
+      "layers.0.blocks.0.attn.rope_freqs",
+      "layers.0.blocks.1.attn.rope_freqs",
+      "layers.1.blocks.0.attn.rope_freqs",
+      "layers.1.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.0.attn.rope_freqs",
+      "layers.2.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.10.attn.rope_freqs",
+      "layers.2.blocks.11.attn.rope_freqs",
+      "layers.2.blocks.12.attn.rope_freqs",
+      "layers.2.blocks.13.attn.rope_freqs",
+      "layers.2.blocks.14.attn.rope_freqs",
+      "layers.2.blocks.15.attn.rope_freqs",
+      "layers.2.blocks.16.attn.rope_freqs",
+      "layers.2.blocks.17.attn.rope_freqs",
+      "layers.2.blocks.2.attn.rope_freqs",
+      "layers.2.blocks.3.attn.rope_freqs",
+      "layers.2.blocks.4.attn.rope_freqs",
+      "layers.2.blocks.5.attn.rope_freqs",
+      "layers.2.blocks.6.attn.rope_freqs",
+      "layers.2.blocks.7.attn.rope_freqs",
+      "layers.2.blocks.8.attn.rope_freqs",
+      "layers.2.blocks.9.attn.rope_freqs",
+      "layers.3.blocks.0.attn.rope_freqs",
+      "layers.3.blocks.1.attn.rope_freqs"
+    ],
+    "ctor": null,
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 1.5087212191690638e-05,
+      "rho_relative": 0.00590240700208148,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "swin_P3",
+    "role": "primary",
+    "family": "swin",
+    "dimension": 12032,
+    "checkpoint_sha256": "fd72709c3b4649a37d28f1d90e117300554c63d9a1e74047f217b16c3acfad1d",
+    "config_sha256": "756cd59ff276355ea968817b6373360494777f85ea6492866775752bd1373e8a",
+    "backend_sha256": "7fc20436aae6778999695d3daf543957d5a3a882699e675b036eaf63e272fc8d",
+    "keys": [
+      "layers.0.blocks.0.attn.rope_freqs",
+      "layers.0.blocks.1.attn.rope_freqs",
+      "layers.1.blocks.0.attn.rope_freqs",
+      "layers.1.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.0.attn.rope_freqs",
+      "layers.2.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.10.attn.rope_freqs",
+      "layers.2.blocks.11.attn.rope_freqs",
+      "layers.2.blocks.12.attn.rope_freqs",
+      "layers.2.blocks.13.attn.rope_freqs",
+      "layers.2.blocks.14.attn.rope_freqs",
+      "layers.2.blocks.15.attn.rope_freqs",
+      "layers.2.blocks.16.attn.rope_freqs",
+      "layers.2.blocks.17.attn.rope_freqs",
+      "layers.2.blocks.2.attn.rope_freqs",
+      "layers.2.blocks.3.attn.rope_freqs",
+      "layers.2.blocks.4.attn.rope_freqs",
+      "layers.2.blocks.5.attn.rope_freqs",
+      "layers.2.blocks.6.attn.rope_freqs",
+      "layers.2.blocks.7.attn.rope_freqs",
+      "layers.2.blocks.8.attn.rope_freqs",
+      "layers.2.blocks.9.attn.rope_freqs",
+      "layers.3.blocks.0.attn.rope_freqs",
+      "layers.3.blocks.1.attn.rope_freqs"
+    ],
+    "ctor": null,
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 2.37524458773429e-06,
+      "rho_relative": 0.0027768011522777527,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "swin_P4",
+    "role": "primary",
+    "family": "swin",
+    "dimension": 12032,
+    "checkpoint_sha256": "ebd91dfb6f648d9419d2eaf25635fbc852c7a2de0d3e393aa286c66ef2ce77dd",
+    "config_sha256": "c877a6a98c84c8eaa8abc9d4cc6412aa5523ac302e17c32408f5552365066e4f",
+    "backend_sha256": "7fc20436aae6778999695d3daf543957d5a3a882699e675b036eaf63e272fc8d",
+    "keys": [
+      "layers.0.blocks.0.attn.rope_freqs",
+      "layers.0.blocks.1.attn.rope_freqs",
+      "layers.1.blocks.0.attn.rope_freqs",
+      "layers.1.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.0.attn.rope_freqs",
+      "layers.2.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.10.attn.rope_freqs",
+      "layers.2.blocks.11.attn.rope_freqs",
+      "layers.2.blocks.12.attn.rope_freqs",
+      "layers.2.blocks.13.attn.rope_freqs",
+      "layers.2.blocks.14.attn.rope_freqs",
+      "layers.2.blocks.15.attn.rope_freqs",
+      "layers.2.blocks.16.attn.rope_freqs",
+      "layers.2.blocks.17.attn.rope_freqs",
+      "layers.2.blocks.2.attn.rope_freqs",
+      "layers.2.blocks.3.attn.rope_freqs",
+      "layers.2.blocks.4.attn.rope_freqs",
+      "layers.2.blocks.5.attn.rope_freqs",
+      "layers.2.blocks.6.attn.rope_freqs",
+      "layers.2.blocks.7.attn.rope_freqs",
+      "layers.2.blocks.8.attn.rope_freqs",
+      "layers.2.blocks.9.attn.rope_freqs",
+      "layers.3.blocks.0.attn.rope_freqs",
+      "layers.3.blocks.1.attn.rope_freqs"
+    ],
+    "ctor": null,
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 3.844049626849829e-06,
+      "rho_relative": 0.0007501438220283059,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "swin_P5",
+    "role": "primary",
+    "family": "swin",
+    "dimension": 12032,
+    "checkpoint_sha256": "bbd923c043a2ab3dbdc10dcc8c0ab9e33b3d0c78f84991e11e1769fa5bb57acc",
+    "config_sha256": "1f072988d953092f33232f487bc4523f6c5d3147f0e4a19c6a514cf4926a2681",
+    "backend_sha256": "7fc20436aae6778999695d3daf543957d5a3a882699e675b036eaf63e272fc8d",
+    "keys": [
+      "layers.0.blocks.0.attn.rope_freqs",
+      "layers.0.blocks.1.attn.rope_freqs",
+      "layers.1.blocks.0.attn.rope_freqs",
+      "layers.1.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.0.attn.rope_freqs",
+      "layers.2.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.10.attn.rope_freqs",
+      "layers.2.blocks.11.attn.rope_freqs",
+      "layers.2.blocks.12.attn.rope_freqs",
+      "layers.2.blocks.13.attn.rope_freqs",
+      "layers.2.blocks.14.attn.rope_freqs",
+      "layers.2.blocks.15.attn.rope_freqs",
+      "layers.2.blocks.16.attn.rope_freqs",
+      "layers.2.blocks.17.attn.rope_freqs",
+      "layers.2.blocks.2.attn.rope_freqs",
+      "layers.2.blocks.3.attn.rope_freqs",
+      "layers.2.blocks.4.attn.rope_freqs",
+      "layers.2.blocks.5.attn.rope_freqs",
+      "layers.2.blocks.6.attn.rope_freqs",
+      "layers.2.blocks.7.attn.rope_freqs",
+      "layers.2.blocks.8.attn.rope_freqs",
+      "layers.2.blocks.9.attn.rope_freqs",
+      "layers.3.blocks.0.attn.rope_freqs",
+      "layers.3.blocks.1.attn.rope_freqs"
+    ],
+    "ctor": null,
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 8.898774206461066e-06,
+      "rho_relative": 0.0019483241539503648,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "swin_P6",
+    "role": "primary",
+    "family": "swin",
+    "dimension": 12032,
+    "checkpoint_sha256": "60bae278ea7ddbaf3739debc90a8c3201a7fb17ac236c4a117c41263973a0728",
+    "config_sha256": "6a110d0a25e937202a30ca24e88cd5cba6344235e14f4f007e4744c72b2d43f4",
+    "backend_sha256": "7fc20436aae6778999695d3daf543957d5a3a882699e675b036eaf63e272fc8d",
+    "keys": [
+      "layers.0.blocks.0.attn.rope_freqs",
+      "layers.0.blocks.1.attn.rope_freqs",
+      "layers.1.blocks.0.attn.rope_freqs",
+      "layers.1.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.0.attn.rope_freqs",
+      "layers.2.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.10.attn.rope_freqs",
+      "layers.2.blocks.11.attn.rope_freqs",
+      "layers.2.blocks.12.attn.rope_freqs",
+      "layers.2.blocks.13.attn.rope_freqs",
+      "layers.2.blocks.14.attn.rope_freqs",
+      "layers.2.blocks.15.attn.rope_freqs",
+      "layers.2.blocks.16.attn.rope_freqs",
+      "layers.2.blocks.17.attn.rope_freqs",
+      "layers.2.blocks.2.attn.rope_freqs",
+      "layers.2.blocks.3.attn.rope_freqs",
+      "layers.2.blocks.4.attn.rope_freqs",
+      "layers.2.blocks.5.attn.rope_freqs",
+      "layers.2.blocks.6.attn.rope_freqs",
+      "layers.2.blocks.7.attn.rope_freqs",
+      "layers.2.blocks.8.attn.rope_freqs",
+      "layers.2.blocks.9.attn.rope_freqs",
+      "layers.3.blocks.0.attn.rope_freqs",
+      "layers.3.blocks.1.attn.rope_freqs"
+    ],
+    "ctor": null,
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 7.772513090554876e-06,
+      "rho_relative": 0.010113253990506854,
+      "accepted": false
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "rope_axial_deit_large",
+    "role": "primary",
+    "family": "deit",
+    "dimension": 2,
+    "checkpoint_sha256": "75309083eaebc163ae6ed034966a0b2b3b426031d50897592060574e916c1024",
+    "config_sha256": null,
+    "backend_sha256": "b5549bd7ff61bf979f4ac0b1438e9835175a2fffe5a5cc7b21a5aea51e141cff",
+    "keys": [],
+    "ctor": "rope_axial_deit_large_patch16_LS",
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 2.8215062778894035e-08,
+      "rho_relative": 5.210096181151664e-05,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "rope_axial_ape_deit_large",
+    "role": "primary",
+    "family": "deit",
+    "dimension": 2,
+    "checkpoint_sha256": "5a9a22934261a9408a54000beefa4abfa42107a7ead758e804dc1341629a9fc2",
+    "config_sha256": null,
+    "backend_sha256": "b5549bd7ff61bf979f4ac0b1438e9835175a2fffe5a5cc7b21a5aea51e141cff",
+    "keys": [],
+    "ctor": "rope_axial_ape_deit_large_patch16_LS",
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 0.0,
+      "rho_relative": 0.0,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "rope_mixed_deit_large",
+    "role": "primary",
+    "family": "deit",
+    "dimension": 24576,
+    "checkpoint_sha256": "595764dc713ca0afe772dd7e7dbfbb05d74a29de35d202b4ea63b25de6be1c3a",
+    "config_sha256": null,
+    "backend_sha256": "b5549bd7ff61bf979f4ac0b1438e9835175a2fffe5a5cc7b21a5aea51e141cff",
+    "keys": [
+      "freqs"
+    ],
+    "ctor": "rope_mixed_deit_large_patch16_LS",
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 1.7114785280669154e-05,
+      "rho_relative": 0.0019299870729040012,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "deit_large_patch16_LS",
+    "role": "primary",
+    "family": "deit",
+    "dimension": 200704,
+    "checkpoint_sha256": "0b496efd7c1f52c4a178e1deada062f7cd352451734054b60e1d95c865b5fbfb",
+    "config_sha256": null,
+    "backend_sha256": "31847b6e7e38f412391dfb61ba99444cc676364a9a0efe9a10f14c93b7bac810",
+    "keys": [
+      "pos_embed"
+    ],
+    "ctor": "deit_large_patch16_LS",
+    "pending": null,
+    "historical_convergence": {
+      "initial": {
+        "CE_relative": 0.0014527037436706594,
+        "rho_relative": 0.029601106118281616,
+        "accepted": false
+      },
+      "CE_relative": 0.0015539185216878846,
+      "rho_relative": 0.02032330903906063,
+      "accepted": false
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "rope_mixed_ape_deit_large",
+    "role": "supplementary",
+    "family": "deit",
+    "dimension": 24576,
+    "checkpoint_sha256": "937ba330f9ffc839492b8393425bef4d61ddff44cb411c02629b7e9f771d693f",
+    "config_sha256": null,
+    "backend_sha256": "b5549bd7ff61bf979f4ac0b1438e9835175a2fffe5a5cc7b21a5aea51e141cff",
+    "keys": [
+      "freqs"
+    ],
+    "ctor": "rope_mixed_ape_deit_large_patch16_LS",
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 1.445108656098162e-05,
+      "rho_relative": 0.00012505085443884092,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "swin_rope_mixed_tiny",
+    "role": "supplementary",
+    "family": "swin",
+    "dimension": 4416,
+    "checkpoint_sha256": "bcff3c549ef03926b7a795eca16a5781c6f5102ff6421bb8024f319cae962388",
+    "config_sha256": null,
+    "backend_sha256": "b5549bd7ff61bf979f4ac0b1438e9835175a2fffe5a5cc7b21a5aea51e141cff",
+    "keys": [],
+    "ctor": null,
+    "pending": "Checkpoint path from original CHECKPOINT_MANIFEST.csv; historical Tiny constructor/config and ordered keys not resolved",
+    "historical_convergence": {
+      "initial": {
+        "CE_relative": 0.00013668279151374542,
+        "rho_relative": 0.11145264185287895,
+        "accepted": false
+      },
+      "CE_relative": 7.1956391904246e-05,
+      "rho_relative": 0.05828494828162027,
+      "accepted": false
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "rope_mixed_ape_deit_base",
+    "role": "primary",
+    "family": "deit",
+    "dimension": 150528,
+    "checkpoint_sha256": "67dbbc6460f1592c3f312fba0cbf4a79fa6f8e1b8c7fc92496b68eccb1b6aa1e",
+    "config_sha256": null,
+    "backend_sha256": "b5549bd7ff61bf979f4ac0b1438e9835175a2fffe5a5cc7b21a5aea51e141cff",
+    "keys": [
+      "pos_embed"
+    ],
+    "ctor": "rope_mixed_ape_deit_base_patch16_LS",
+    "pending": null,
+    "historical_convergence": {
+      "CE_relative": 0.00010988813545322519,
+      "rho_relative": 0.006539668510898563,
+      "accepted": true
+    },
+    "provisional_config": false
+  },
+  {
+    "name": "swin_rope_mixed_base",
+    "role": "primary",
+    "family": "swin",
+    "dimension": 12032,
+    "checkpoint_sha256": "4d3b19ee1500bc951e85c3d027361744422b83c05d14ecbda2bc0f6eabdd6e6c",
+    "config_sha256": "0e76346adcb40b7a9d05f2ce8d67f4403ea76681c556033652c3f78ab31600c1",
+    "backend_sha256": "7fc20436aae6778999695d3daf543957d5a3a882699e675b036eaf63e272fc8d",
+    "keys": [
+      "layers.0.blocks.0.attn.rope_freqs",
+      "layers.0.blocks.1.attn.rope_freqs",
+      "layers.1.blocks.0.attn.rope_freqs",
+      "layers.1.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.0.attn.rope_freqs",
+      "layers.2.blocks.1.attn.rope_freqs",
+      "layers.2.blocks.10.attn.rope_freqs",
+      "layers.2.blocks.11.attn.rope_freqs",
+      "layers.2.blocks.12.attn.rope_freqs",
+      "layers.2.blocks.13.attn.rope_freqs",
+      "layers.2.blocks.14.attn.rope_freqs",
+      "layers.2.blocks.15.attn.rope_freqs",
+      "layers.2.blocks.16.attn.rope_freqs",
+      "layers.2.blocks.17.attn.rope_freqs",
+      "layers.2.blocks.2.attn.rope_freqs",
+      "layers.2.blocks.3.attn.rope_freqs",
+      "layers.2.blocks.4.attn.rope_freqs",
+      "layers.2.blocks.5.attn.rope_freqs",
+      "layers.2.blocks.6.attn.rope_freqs",
+      "layers.2.blocks.7.attn.rope_freqs",
+      "layers.2.blocks.8.attn.rope_freqs",
+      "layers.2.blocks.9.attn.rope_freqs",
+      "layers.3.blocks.0.attn.rope_freqs",
+      "layers.3.blocks.1.attn.rope_freqs"
+    ],
+    "ctor": null,
+    "pending": null,
+    "historical_convergence": {
+      "initial": {
+        "CE_relative": 0.0010077889290175546,
+        "rho_relative": 0.07587075975465477,
+        "accepted": false
+      },
+      "CE_relative": 0.00010180814694080663,
+      "rho_relative": 0.03244115572989281,
+      "accepted": false,
+      "extension": "best-endpoint continuation"
+    },
+    "provisional_config": true
+  }
+]

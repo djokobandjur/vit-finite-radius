@@ -1,0 +1,38 @@
+[
+  {
+    "archive": "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz",
+    "member": "DECOUPLING_P43_E2_DINO_APE_HeadFix_v1/worker_dino_ape_headfix.py",
+    "destination": "DECOUPLING_P43_E2_DINO_APE_HeadFix_v1/worker_dino_ape_headfix.py",
+    "sha256": "3469206d96c8a63aced7ae45c302ce01a6f91e909f8fcac2ed5af53d26a9de89"
+  },
+  {
+    "archive": "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz",
+    "member": "DECOUPLING_P43_DINO_APE_Head1_Full_v1/full_head1.py",
+    "destination": "DECOUPLING_P43_DINO_APE_Head1_Full_v1/full_head1.py",
+    "sha256": "fd277b6a9f8889cc7a66885c876d091500fe29abc518840126e152b23c7aded2"
+  },
+  {
+    "archive": "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz",
+    "member": "DECOUPLING_P43_E2_Full_v1/full_e2.py",
+    "destination": "DECOUPLING_P43_E2_Full_v1/full_e2.py",
+    "sha256": "ce54e86a6e2d3c8ba7f0a83bd6787b03b61e4dc832d226b1735a0b15d91ad28b"
+  },
+  {
+    "archive": "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz",
+    "member": "DECOUPLING_P43_E2_Group2_Pilot_v1_1/worker_group2.py",
+    "destination": "DECOUPLING_P43_E2_Group2_Pilot_v1_1/worker_group2.py",
+    "sha256": "a1d1613abd418cf20c45f73500845b03a4e3344a8f4dec7ccfd804ea16a65678"
+  },
+  {
+    "archive": "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz",
+    "member": "DECOUPLING_P43_E2_Six_Cases_Continuation_v1/group2_full.py",
+    "destination": "DECOUPLING_P43_E2_Six_Cases_Continuation_v1/group2_full.py",
+    "sha256": "7f15045d47c35e706990f8d8842cb3694519b97c1ab8095bec55c6ae7f5a2b14"
+  },
+  {
+    "archive": "DECOUPLING_E5A_Complete_20261225T105959Z.tar.gz",
+    "member": "DECOUPLING_E5A_Production_v1.0/historical_replay.json",
+    "destination": "DECOUPLING_E5A_Production_v1.0/historical_replay.json",
+    "sha256": "cdd6b28f43da7398eee3ba2e32e75d03305d10b904c9f696dc78f9944dce82ac"
+  }
+]

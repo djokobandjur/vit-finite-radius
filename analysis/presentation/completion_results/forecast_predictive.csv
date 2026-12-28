@@ -1,0 +1,7 @@
+quantity,estimate,low,high,observed,within,images,method
+P0,14.719460227272727,13.951118801893191,15.48780165265226,14.661754261363635,True,1024,normal predictive interval; shared-image ratio delta method
+m1,8.855646306818182,8.322719992905746,9.388572620730617,8.669211647727272,True,1024,normal predictive interval; shared-image ratio delta method
+m2,5.140269886363636,4.728954326525828,5.551585446201444,5.0514914772727275,True,1024,normal predictive interval; shared-image ratio delta method
+coverage,79.88725142045455,79.11553011753844,80.65897272337065,80.1669034090909,True,1024,normal predictive interval; shared-image ratio delta method
+risk,1.027949102628216,0.8201164596925749,1.235781745563857,1.035437430786268,True,1024,normal predictive interval; shared-image ratio delta method
+BEiT coverage,30.322265625,27.565792002796712,33.07873924720329,30.908203125,True,1024,normal predictive interval; shared-image ratio delta method

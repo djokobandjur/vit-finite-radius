@@ -1,0 +1,40 @@
+panel,feature set,features,JVP/HVP per ray,AUROC,E-AURC x1000,errors kept at 80% coverage,errors/kept at training cutoff,error after sign flip at risk>0.5 (%)
+"E4, 6 new models, 1024 images",D0 (clean point),6,1/1,0.8865,19.47,486,497/9952=4.99%,10.84
+"E4, 6 new models, 1024 images",D3 (full),21,4/4,0.9746,4.03,107,184/10410=1.77%,4.02
+"E4, 6 new models, 1024 images",D0 + slope,12,4/1,0.9609,6.41,170,189/10319=1.83%,4.99
+"E4, 6 new models, 1024 images",D0 + GGN,9,4/1,0.9001,15.04,520,444/9487=4.68%,10.86
+"E4, 6 new models, 1024 images",D0 + residual,12,4/4,0.9485,8.33,214,286/10290=2.78%,6.76
+"E4, 6 new models, 1024 images",D3 - slope,15,4/4,0.9494,8.08,214,261/10196=2.56%,6.85
+"E4, 6 new models, 1024 images",D3 - GGN,18,4/4,0.9732,4.3,118,184/10416=1.77%,4.04
+"E4, 6 new models, 1024 images",D3 - residual nodes,15,4/1,0.9653,5.42,166,185/10230=1.81%,4.76
+"E4, 6 new models, 1024 images",only t=1/2,11,2/2,0.9751,3.78,133,165/10244=1.61%,4.27
+"E4, 6 new models, 1024 images",no t=1/2 (D2),16,3/3,0.9325,11.71,251,360/10340=3.48%,7.78
+"E4, 6 new models, 1024 images","no Hessian, 4 nodes",13,4/0,0.9647,5.42,169,184/10190=1.81%,5.04
+"E4, 6 new models, 1024 images","no Hessian, t=0 and 1/2",7,2/0,0.9633,5.78,186,179/9664=1.85%,4.31
+"E4, 6 new models, 1024 images",slope t=0 and 1/2,3,2/0,0.9576,7.25,191,190/9806=1.94%,4.19
+"E2 extension, 6 models, 256 images outside training",D0 (clean point),6,1/1,0.9039,15.52,91,105/2531=4.15%,10.16
+"E2 extension, 6 models, 256 images outside training",D3 (full),21,4/4,0.9798,2.92,28,46/2639=1.74%,3.61
+"E2 extension, 6 models, 256 images outside training",D0 + slope,12,4/1,0.9616,6.36,37,46/2629=1.75%,4.26
+"E2 extension, 6 models, 256 images outside training",D0 + GGN,9,4/1,0.9029,15.21,93,93/2465=3.77%,10.25
+"E2 extension, 6 models, 256 images outside training",D0 + residual,12,4/4,0.9621,5.53,40,62/2607=2.38%,6.28
+"E2 extension, 6 models, 256 images outside training",D3 - slope,15,4/4,0.9614,5.61,44,64/2587=2.47%,6.02
+"E2 extension, 6 models, 256 images outside training",D3 - GGN,18,4/4,0.9801,2.89,23,46/2642=1.74%,3.45
+"E2 extension, 6 models, 256 images outside training",D3 - residual nodes,15,4/1,0.961,6.2,39,46/2624=1.75%,4.46
+"E2 extension, 6 models, 256 images outside training",only t=1/2,11,2/2,0.9797,3.18,23,43/2618=1.64%,3.87
+"E2 extension, 6 models, 256 images outside training",no t=1/2 (D2),16,3/3,0.9453,9.32,45,81/2615=3.10%,7.58
+"E2 extension, 6 models, 256 images outside training","no Hessian, 4 nodes",13,4/0,0.9614,6.05,42,47/2628=1.79%,4.85
+"E2 extension, 6 models, 256 images outside training","no Hessian, t=0 and 1/2",7,2/0,0.9566,7.08,47,47/2545=1.85%,3.87
+"E2 extension, 6 models, 256 images outside training",slope t=0 and 1/2,3,2/0,0.9571,7.06,47,47/2588=1.82%,3.68
+"E2, same 11 models, 256 images outside training",D0 (clean point),6,1/1,0.8499,28.64,310,296/4466=6.63%,14.42
+"E2, same 11 models, 256 images outside training",D3 (full),21,4/4,0.9527,7.82,119,96/4439=2.16%,8.08
+"E2, same 11 models, 256 images outside training",D0 + slope,12,4/1,0.9467,8.66,131,118/4443=2.66%,8.77
+"E2, same 11 models, 256 images outside training",D0 + GGN,9,4/1,0.8732,21.72,298,280/4447=6.30%,14.31
+"E2, same 11 models, 256 images outside training",D0 + residual,12,4/4,0.9192,13.63,186,168/4448=3.78%,11.01
+"E2, same 11 models, 256 images outside training",D3 - slope,15,4/4,0.9195,13.55,184,163/4435=3.68%,11.13
+"E2, same 11 models, 256 images outside training",D3 - GGN,18,4/4,0.9525,7.87,118,94/4433=2.12%,8.11
+"E2, same 11 models, 256 images outside training",D3 - residual nodes,15,4/1,0.947,8.64,131,120/4447=2.70%,8.74
+"E2, same 11 models, 256 images outside training",only t=1/2,11,2/2,0.9482,8.47,132,123/4454=2.76%,8.42
+"E2, same 11 models, 256 images outside training",no t=1/2 (D2),16,3/3,0.9145,14.55,200,165/4394=3.76%,11.27
+"E2, same 11 models, 256 images outside training","no Hessian, 4 nodes",13,4/0,0.9451,9.16,126,114/4441=2.57%,8.66
+"E2, same 11 models, 256 images outside training","no Hessian, t=0 and 1/2",7,2/0,0.9325,11.59,155,146/4478=3.26%,8.49
+"E2, same 11 models, 256 images outside training",slope t=0 and 1/2,3,2/0,0.9274,13.67,158,156/4475=3.49%,8.54

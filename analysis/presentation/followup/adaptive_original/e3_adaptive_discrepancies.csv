@@ -1,0 +1,2 @@
+model,image_index,calibration,source_member,source_sha256,resolved,reference_P,reference_D,original_P,original_D,original_accepted,original_pred,original_wrong,original_grid,reconstructed_grid,reconstructed_P,reconstructed_wrong
+beitv2_base_patch16_224.in1k_ft_in1k,479,raw,DECOUPLING_P4_1_Prospective_E3_v1/results/beitv2_base_patch16_224.in1k_ft_in1k/full/0479_raw.json,ef3ee77b2a0bc00dab5691b1dfbf5917675597d8974c076a898d49445da0eaa3,True,-0.004485083457859636,-0.0003234632053111808,0.0010177616056401388,-0.0003234632053111808,True,True,True,64,,,

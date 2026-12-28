@@ -1,0 +1,22 @@
+[
+  {
+    "name": "DECOUPLING_E4_New6_Complete_20261222T205014Z.tar.gz",
+    "size_bytes": 70322396,
+    "sha256": "de7ceebc34ffdf8737c2edf0fa4d57a7805605a13eacd95b2a71ed081b5fdb8e"
+  },
+  {
+    "name": "DECOUPLING_E4_Known11_Complete_20261225T055909Z.tar.gz",
+    "size_bytes": 44267338,
+    "sha256": "28b4e04fb39e522e6ceeff2621d2929c2126527ac4e126d4b44ffa5b6fc7333b"
+  },
+  {
+    "name": "DECOUPLING_E4_Known11_Source_20261222T145837Z.tar.gz",
+    "size_bytes": 2503473,
+    "sha256": "12f3fa90ba97c12e5a5ac028f9fe53d7da5dee384ffa76b94f251f2713a8f7c2"
+  },
+  {
+    "name": "E5A_Targeted_Sources.tar.gz",
+    "size_bytes": 61357299,
+    "sha256": "14f2b0c4ccc3f5182da6496895664f4f3bab05f23c6e710af0e9d8fe2ad756fc"
+  }
+]

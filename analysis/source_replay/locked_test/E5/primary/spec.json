@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "models": [
+    "deit_large_patch16_LS",
+    "rope_axial_ape_deit_large",
+    "rope_axial_deit_large",
+    "rope_mixed_deit_large",
+    "swin_P1",
+    "swin_P2",
+    "swin_P3",
+    "swin_P4",
+    "swin_P5",
+    "swin_P6",
+    "swin_rope_mixed_base",
+    "deit_P1",
+    "deit_P2",
+    "deit_P3",
+    "deit_P4",
+    "deit_P5",
+    "deit_P6",
+    "rope_mixed_ape_deit_base"
+  ],
+  "pilot_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "audit_stride": 64,
+  "image_count": 1024,
+  "candidate_sha256": "bc4738e671b4fc90417f3fc736ed711d051816adf7f35b2120960367818a77f9",
+  "preflight_files": {
+    "preflight.py": "b60389760c3188a577ad3a611956091e6efc65ff76d26441f46b087c8e00a7e6",
+    "measure.py": "49631ace439360068be4a63f20e4a0a759eb5f5ea433c465e361b3f8499d3182",
+    "runtime_manifest.json": "3a089bd69fd5638d639f1b1b70b05d99ac7af6f29425f4306fef7f18e98ae5d4",
+    "samples.json": "2118e1f6588131fd7a071e14d7967eee618469270c478eaf663764c3a54fd7a6"
+  },
+  "source_archives": {
+    "E5A_Numerical_Preflight_Batch01.tar.gz": "035423c432a66ab0260df439cf731594e59433eeff8b673454c15e664eeec91c",
+    "E5A_Numerical_Preflight_Batch02.tar.gz": "bee40678a45a405bcfbef600b44cac9a2b1d06a8a13bc98bf93ede9b12d516bb",
+    "E5_v1_discovery_20261225T070339Z.tar.gz": "8adcf33f4852e2c07080b5edf6d38f4f615e97994871c9a084ef6b879ce78b40"
+  },
+  "historical_access_recovery": "User terminal on GPU1: SCANNED 1, ERRORS 0, OPAQUE 0, NEW IDS 0, E5 ID OVERLAP 0, E5 HASH OVERLAP 0; JSON not supplied."
+}

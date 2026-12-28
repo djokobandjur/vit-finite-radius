@@ -1,0 +1,1287 @@
+{
+  "E3": [
+    {
+      "image_id": "ILSVRC2012_val_00010245",
+      "label": 247,
+      "path": "n02109525/ILSVRC2012_val_00010245.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00048964",
+      "label": 228,
+      "path": "n02105505/ILSVRC2012_val_00048964.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00009471",
+      "label": 405,
+      "path": "n02692877/ILSVRC2012_val_00009471.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00020054",
+      "label": 265,
+      "path": "n02113624/ILSVRC2012_val_00020054.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00035636",
+      "label": 112,
+      "path": "n01943899/ILSVRC2012_val_00035636.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00000999",
+      "label": 633,
+      "path": "n03692522/ILSVRC2012_val_00000999.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00026769",
+      "label": 635,
+      "path": "n03706229/ILSVRC2012_val_00026769.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00046289",
+      "label": 27,
+      "path": "n01631663/ILSVRC2012_val_00046289.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00007355",
+      "label": 231,
+      "path": "n02106030/ILSVRC2012_val_00007355.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00044229",
+      "label": 586,
+      "path": "n03478589/ILSVRC2012_val_00044229.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00048105",
+      "label": 296,
+      "path": "n02134084/ILSVRC2012_val_00048105.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00042537",
+      "label": 903,
+      "path": "n04584207/ILSVRC2012_val_00042537.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00022481",
+      "label": 784,
+      "path": "n04154565/ILSVRC2012_val_00022481.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00018630",
+      "label": 298,
+      "path": "n02137549/ILSVRC2012_val_00018630.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00012355",
+      "label": 266,
+      "path": "n02113712/ILSVRC2012_val_00012355.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00018199",
+      "label": 495,
+      "path": "n03018349/ILSVRC2012_val_00018199.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00032174",
+      "label": 124,
+      "path": "n01985128/ILSVRC2012_val_00032174.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00026026",
+      "label": 908,
+      "path": "n04592741/ILSVRC2012_val_00026026.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00035955",
+      "label": 597,
+      "path": "n03527444/ILSVRC2012_val_00035955.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00004799",
+      "label": 918,
+      "path": "n06785654/ILSVRC2012_val_00004799.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00014496",
+      "label": 744,
+      "path": "n04008634/ILSVRC2012_val_00014496.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00048859",
+      "label": 230,
+      "path": "n02105855/ILSVRC2012_val_00048859.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00018360",
+      "label": 656,
+      "path": "n03770679/ILSVRC2012_val_00018360.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00008842",
+      "label": 137,
+      "path": "n02018207/ILSVRC2012_val_00008842.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00041768",
+      "label": 397,
+      "path": "n02655020/ILSVRC2012_val_00041768.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00034974",
+      "label": 614,
+      "path": "n03617480/ILSVRC2012_val_00034974.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00044594",
+      "label": 663,
+      "path": "n03781244/ILSVRC2012_val_00044594.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00046007",
+      "label": 627,
+      "path": "n03670208/ILSVRC2012_val_00046007.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00019775",
+      "label": 766,
+      "path": "n04111531/ILSVRC2012_val_00019775.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00025946",
+      "label": 102,
+      "path": "n01872401/ILSVRC2012_val_00025946.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00046852",
+      "label": 325,
+      "path": "n02281406/ILSVRC2012_val_00046852.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00036899",
+      "label": 38,
+      "path": "n01675722/ILSVRC2012_val_00036899.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00005215",
+      "label": 159,
+      "path": "n02087394/ILSVRC2012_val_00005215.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00035661",
+      "label": 786,
+      "path": "n04179913/ILSVRC2012_val_00035661.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00037331",
+      "label": 166,
+      "path": "n02089867/ILSVRC2012_val_00037331.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00019670",
+      "label": 770,
+      "path": "n04120489/ILSVRC2012_val_00019670.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00038462",
+      "label": 980,
+      "path": "n09472597/ILSVRC2012_val_00038462.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00026780",
+      "label": 624,
+      "path": "n03661043/ILSVRC2012_val_00026780.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00035777",
+      "label": 561,
+      "path": "n03384352/ILSVRC2012_val_00035777.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00023884",
+      "label": 258,
+      "path": "n02111889/ILSVRC2012_val_00023884.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00048689",
+      "label": 983,
+      "path": "n10565667/ILSVRC2012_val_00048689.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00009947",
+      "label": 382,
+      "path": "n02494079/ILSVRC2012_val_00009947.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00027055",
+      "label": 882,
+      "path": "n04517823/ILSVRC2012_val_00027055.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00047977",
+      "label": 234,
+      "path": "n02106550/ILSVRC2012_val_00047977.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00048076",
+      "label": 303,
+      "path": "n02168699/ILSVRC2012_val_00048076.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00029226",
+      "label": 99,
+      "path": "n01855672/ILSVRC2012_val_00029226.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00049386",
+      "label": 816,
+      "path": "n04277352/ILSVRC2012_val_00049386.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00013826",
+      "label": 661,
+      "path": "n03777568/ILSVRC2012_val_00013826.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00012024",
+      "label": 80,
+      "path": "n01795545/ILSVRC2012_val_00012024.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00027407",
+      "label": 891,
+      "path": "n04542943/ILSVRC2012_val_00027407.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00025571",
+      "label": 896,
+      "path": "n04553703/ILSVRC2012_val_00025571.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00018028",
+      "label": 164,
+      "path": "n02088632/ILSVRC2012_val_00018028.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00001509",
+      "label": 359,
+      "path": "n02443484/ILSVRC2012_val_00001509.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00010966",
+      "label": 148,
+      "path": "n02071294/ILSVRC2012_val_00010966.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00035896",
+      "label": 636,
+      "path": "n03709823/ILSVRC2012_val_00035896.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00011839",
+      "label": 581,
+      "path": "n03459775/ILSVRC2012_val_00011839.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00014930",
+      "label": 666,
+      "path": "n03786901/ILSVRC2012_val_00014930.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00003638",
+      "label": 255,
+      "path": "n02111129/ILSVRC2012_val_00003638.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00007156",
+      "label": 88,
+      "path": "n01818515/ILSVRC2012_val_00007156.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00018795",
+      "label": 876,
+      "path": "n04493381/ILSVRC2012_val_00018795.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00040500",
+      "label": 446,
+      "path": "n02840245/ILSVRC2012_val_00040500.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00017128",
+      "label": 664,
+      "path": "n03782006/ILSVRC2012_val_00017128.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00025390",
+      "label": 932,
+      "path": "n07695742/ILSVRC2012_val_00025390.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00032772",
+      "label": 447,
+      "path": "n02841315/ILSVRC2012_val_00032772.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00041937",
+      "label": 863,
+      "path": "n04458633/ILSVRC2012_val_00041937.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00034091",
+      "label": 850,
+      "path": "n04399382/ILSVRC2012_val_00034091.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00042633",
+      "label": 463,
+      "path": "n02909870/ILSVRC2012_val_00042633.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00043350",
+      "label": 288,
+      "path": "n02128385/ILSVRC2012_val_00043350.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00018491",
+      "label": 267,
+      "path": "n02113799/ILSVRC2012_val_00018491.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00017690",
+      "label": 129,
+      "path": "n02006656/ILSVRC2012_val_00017690.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00046157",
+      "label": 474,
+      "path": "n02963159/ILSVRC2012_val_00046157.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00007781",
+      "label": 215,
+      "path": "n02101388/ILSVRC2012_val_00007781.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00004304",
+      "label": 902,
+      "path": "n04579432/ILSVRC2012_val_00004304.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00038137",
+      "label": 566,
+      "path": "n03394916/ILSVRC2012_val_00038137.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00009107",
+      "label": 725,
+      "path": "n03950228/ILSVRC2012_val_00009107.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00031331",
+      "label": 687,
+      "path": "n03854065/ILSVRC2012_val_00031331.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00042472",
+      "label": 974,
+      "path": "n09288635/ILSVRC2012_val_00042472.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00023260",
+      "label": 106,
+      "path": "n01883070/ILSVRC2012_val_00023260.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00020370",
+      "label": 111,
+      "path": "n01930112/ILSVRC2012_val_00020370.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00004685",
+      "label": 511,
+      "path": "n03100240/ILSVRC2012_val_00004685.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00000815",
+      "label": 837,
+      "path": "n04356056/ILSVRC2012_val_00000815.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00049182",
+      "label": 64,
+      "path": "n01749939/ILSVRC2012_val_00049182.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00002211",
+      "label": 506,
+      "path": "n03065424/ILSVRC2012_val_00002211.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00019412",
+      "label": 698,
+      "path": "n03877845/ILSVRC2012_val_00019412.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00022757",
+      "label": 323,
+      "path": "n02279972/ILSVRC2012_val_00022757.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00030573",
+      "label": 278,
+      "path": "n02119789/ILSVRC2012_val_00030573.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00013304",
+      "label": 976,
+      "path": "n09399592/ILSVRC2012_val_00013304.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00018727",
+      "label": 554,
+      "path": "n03344393/ILSVRC2012_val_00018727.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00040573",
+      "label": 634,
+      "path": "n03697007/ILSVRC2012_val_00040573.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00027196",
+      "label": 22,
+      "path": "n01614925/ILSVRC2012_val_00027196.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00038933",
+      "label": 174,
+      "path": "n02091467/ILSVRC2012_val_00038933.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00047543",
+      "label": 165,
+      "path": "n02089078/ILSVRC2012_val_00047543.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00045992",
+      "label": 492,
+      "path": "n03014705/ILSVRC2012_val_00045992.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00042782",
+      "label": 615,
+      "path": "n03623198/ILSVRC2012_val_00042782.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00031161",
+      "label": 979,
+      "path": "n09468604/ILSVRC2012_val_00031161.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00033621",
+      "label": 619,
+      "path": "n03637318/ILSVRC2012_val_00033621.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00030658",
+      "label": 3,
+      "path": "n01491361/ILSVRC2012_val_00030658.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00049878",
+      "label": 160,
+      "path": "n02088094/ILSVRC2012_val_00049878.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00047174",
+      "label": 391,
+      "path": "n02536864/ILSVRC2012_val_00047174.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00042577",
+      "label": 962,
+      "path": "n07871810/ILSVRC2012_val_00042577.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00004817",
+      "label": 401,
+      "path": "n02672831/ILSVRC2012_val_00004817.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00040064",
+      "label": 562,
+      "path": "n03388043/ILSVRC2012_val_00040064.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00002185",
+      "label": 838,
+      "path": "n04357314/ILSVRC2012_val_00002185.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00029531",
+      "label": 810,
+      "path": "n04264628/ILSVRC2012_val_00029531.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00038353",
+      "label": 869,
+      "path": "n04479046/ILSVRC2012_val_00038353.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00004457",
+      "label": 793,
+      "path": "n04209133/ILSVRC2012_val_00004457.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00017575",
+      "label": 928,
+      "path": "n07614500/ILSVRC2012_val_00017575.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00028401",
+      "label": 114,
+      "path": "n01945685/ILSVRC2012_val_00028401.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00025570",
+      "label": 328,
+      "path": "n02319095/ILSVRC2012_val_00025570.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00016074",
+      "label": 261,
+      "path": "n02112350/ILSVRC2012_val_00016074.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00019453",
+      "label": 948,
+      "path": "n07742313/ILSVRC2012_val_00019453.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00043063",
+      "label": 72,
+      "path": "n01773157/ILSVRC2012_val_00043063.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00021965",
+      "label": 653,
+      "path": "n03764736/ILSVRC2012_val_00021965.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00022250",
+      "label": 794,
+      "path": "n04209239/ILSVRC2012_val_00022250.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00039699",
+      "label": 203,
+      "path": "n02098286/ILSVRC2012_val_00039699.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00006956",
+      "label": 210,
+      "path": "n02100236/ILSVRC2012_val_00006956.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00023044",
+      "label": 571,
+      "path": "n03425413/ILSVRC2012_val_00023044.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00040479",
+      "label": 410,
+      "path": "n02727426/ILSVRC2012_val_00040479.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00031437",
+      "label": 714,
+      "path": "n03929660/ILSVRC2012_val_00031437.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00009435",
+      "label": 262,
+      "path": "n02112706/ILSVRC2012_val_00009435.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00045372",
+      "label": 977,
+      "path": "n09421951/ILSVRC2012_val_00045372.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00017791",
+      "label": 689,
+      "path": "n03866082/ILSVRC2012_val_00017791.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00008979",
+      "label": 223,
+      "path": "n02104365/ILSVRC2012_val_00008979.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00038518",
+      "label": 937,
+      "path": "n07714990/ILSVRC2012_val_00038518.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00030472",
+      "label": 300,
+      "path": "n02165105/ILSVRC2012_val_00030472.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00009702",
+      "label": 481,
+      "path": "n02978881/ILSVRC2012_val_00009702.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00039582",
+      "label": 969,
+      "path": "n07932039/ILSVRC2012_val_00039582.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00028471",
+      "label": 724,
+      "path": "n03947888/ILSVRC2012_val_00028471.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00035379",
+      "label": 58,
+      "path": "n01737021/ILSVRC2012_val_00035379.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00010370",
+      "label": 852,
+      "path": "n04409515/ILSVRC2012_val_00010370.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00045525",
+      "label": 318,
+      "path": "n02264363/ILSVRC2012_val_00045525.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00009032",
+      "label": 742,
+      "path": "n04004767/ILSVRC2012_val_00009032.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00013168",
+      "label": 461,
+      "path": "n02895154/ILSVRC2012_val_00013168.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00019040",
+      "label": 194,
+      "path": "n02096437/ILSVRC2012_val_00019040.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00015128",
+      "label": 279,
+      "path": "n02120079/ILSVRC2012_val_00015128.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00002217",
+      "label": 956,
+      "path": "n07760859/ILSVRC2012_val_00002217.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00043376",
+      "label": 944,
+      "path": "n07718747/ILSVRC2012_val_00043376.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00001528",
+      "label": 471,
+      "path": "n02950826/ILSVRC2012_val_00001528.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00018709",
+      "label": 500,
+      "path": "n03042490/ILSVRC2012_val_00018709.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00009143",
+      "label": 641,
+      "path": "n03720891/ILSVRC2012_val_00009143.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00045391",
+      "label": 890,
+      "path": "n04540053/ILSVRC2012_val_00045391.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00015605",
+      "label": 274,
+      "path": "n02115913/ILSVRC2012_val_00015605.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00014305",
+      "label": 441,
+      "path": "n02823750/ILSVRC2012_val_00014305.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00049135",
+      "label": 791,
+      "path": "n04204347/ILSVRC2012_val_00049135.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00014943",
+      "label": 53,
+      "path": "n01728920/ILSVRC2012_val_00014943.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00041199",
+      "label": 680,
+      "path": "n03825788/ILSVRC2012_val_00041199.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00017590",
+      "label": 443,
+      "path": "n02834397/ILSVRC2012_val_00017590.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00010910",
+      "label": 934,
+      "path": "n07697537/ILSVRC2012_val_00010910.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00018269",
+      "label": 287,
+      "path": "n02127052/ILSVRC2012_val_00018269.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00006639",
+      "label": 840,
+      "path": "n04367480/ILSVRC2012_val_00006639.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00007249",
+      "label": 889,
+      "path": "n04536866/ILSVRC2012_val_00007249.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00041739",
+      "label": 213,
+      "path": "n02100877/ILSVRC2012_val_00041739.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00038313",
+      "label": 503,
+      "path": "n03062245/ILSVRC2012_val_00038313.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00036128",
+      "label": 55,
+      "path": "n01729977/ILSVRC2012_val_00036128.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00042630",
+      "label": 70,
+      "path": "n01770081/ILSVRC2012_val_00042630.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00037118",
+      "label": 269,
+      "path": "n02114367/ILSVRC2012_val_00037118.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00034247",
+      "label": 986,
+      "path": "n12057211/ILSVRC2012_val_00034247.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00006254",
+      "label": 510,
+      "path": "n03095699/ILSVRC2012_val_00006254.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00033674",
+      "label": 66,
+      "path": "n01753488/ILSVRC2012_val_00033674.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00041278",
+      "label": 842,
+      "path": "n04371430/ILSVRC2012_val_00041278.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00028661",
+      "label": 219,
+      "path": "n02102318/ILSVRC2012_val_00028661.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00030399",
+      "label": 179,
+      "path": "n02093256/ILSVRC2012_val_00030399.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00030793",
+      "label": 905,
+      "path": "n04590129/ILSVRC2012_val_00030793.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00020786",
+      "label": 249,
+      "path": "n02110063/ILSVRC2012_val_00020786.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00018264",
+      "label": 153,
+      "path": "n02085936/ILSVRC2012_val_00018264.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00031533",
+      "label": 494,
+      "path": "n03017168/ILSVRC2012_val_00031533.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00015332",
+      "label": 982,
+      "path": "n10148035/ILSVRC2012_val_00015332.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00034807",
+      "label": 384,
+      "path": "n02500267/ILSVRC2012_val_00034807.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00027069",
+      "label": 286,
+      "path": "n02125311/ILSVRC2012_val_00027069.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00047925",
+      "label": 282,
+      "path": "n02123159/ILSVRC2012_val_00047925.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00027897",
+      "label": 56,
+      "path": "n01734418/ILSVRC2012_val_00027897.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00013672",
+      "label": 37,
+      "path": "n01669191/ILSVRC2012_val_00013672.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00014103",
+      "label": 133,
+      "path": "n02011460/ILSVRC2012_val_00014103.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00009917",
+      "label": 734,
+      "path": "n03977966/ILSVRC2012_val_00009917.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00043534",
+      "label": 236,
+      "path": "n02107142/ILSVRC2012_val_00043534.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00042895",
+      "label": 780,
+      "path": "n04147183/ILSVRC2012_val_00042895.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00046775",
+      "label": 460,
+      "path": "n02894605/ILSVRC2012_val_00046775.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00002366",
+      "label": 799,
+      "path": "n04239074/ILSVRC2012_val_00002366.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00006160",
+      "label": 759,
+      "path": "n04069434/ILSVRC2012_val_00006160.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00037673",
+      "label": 835,
+      "path": "n04355338/ILSVRC2012_val_00037673.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00000463",
+      "label": 943,
+      "path": "n07718472/ILSVRC2012_val_00000463.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00008489",
+      "label": 606,
+      "path": "n03584829/ILSVRC2012_val_00008489.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00016899",
+      "label": 579,
+      "path": "n03452741/ILSVRC2012_val_00016899.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00033189",
+      "label": 91,
+      "path": "n01824575/ILSVRC2012_val_00033189.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00038618",
+      "label": 329,
+      "path": "n02321529/ILSVRC2012_val_00038618.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00031539",
+      "label": 439,
+      "path": "n02817516/ILSVRC2012_val_00031539.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00043948",
+      "label": 798,
+      "path": "n04238763/ILSVRC2012_val_00043948.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00020714",
+      "label": 449,
+      "path": "n02859443/ILSVRC2012_val_00020714.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00025308",
+      "label": 967,
+      "path": "n07920052/ILSVRC2012_val_00025308.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00031967",
+      "label": 47,
+      "path": "n01694178/ILSVRC2012_val_00031967.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00004173",
+      "label": 366,
+      "path": "n02480855/ILSVRC2012_val_00004173.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00013257",
+      "label": 899,
+      "path": "n04560804/ILSVRC2012_val_00013257.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00012690",
+      "label": 240,
+      "path": "n02107908/ILSVRC2012_val_00012690.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00009508",
+      "label": 36,
+      "path": "n01667778/ILSVRC2012_val_00009508.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00031447",
+      "label": 803,
+      "path": "n04252225/ILSVRC2012_val_00031447.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00028221",
+      "label": 7,
+      "path": "n01514668/ILSVRC2012_val_00028221.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00027672",
+      "label": 647,
+      "path": "n03733805/ILSVRC2012_val_00027672.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00023703",
+      "label": 35,
+      "path": "n01667114/ILSVRC2012_val_00023703.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00027977",
+      "label": 755,
+      "path": "n04044716/ILSVRC2012_val_00027977.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00019077",
+      "label": 372,
+      "path": "n02486410/ILSVRC2012_val_00019077.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00018268",
+      "label": 452,
+      "path": "n02869837/ILSVRC2012_val_00018268.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00046241",
+      "label": 864,
+      "path": "n04461696/ILSVRC2012_val_00046241.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00009990",
+      "label": 424,
+      "path": "n02791270/ILSVRC2012_val_00009990.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00026142",
+      "label": 981,
+      "path": "n09835506/ILSVRC2012_val_00026142.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00006891",
+      "label": 648,
+      "path": "n03742115/ILSVRC2012_val_00006891.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00044535",
+      "label": 243,
+      "path": "n02108422/ILSVRC2012_val_00044535.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00017634",
+      "label": 142,
+      "path": "n02033041/ILSVRC2012_val_00017634.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00015484",
+      "label": 670,
+      "path": "n03791053/ILSVRC2012_val_00015484.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00000314",
+      "label": 654,
+      "path": "n03769881/ILSVRC2012_val_00000314.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00028229",
+      "label": 244,
+      "path": "n02108551/ILSVRC2012_val_00028229.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00028742",
+      "label": 257,
+      "path": "n02111500/ILSVRC2012_val_00028742.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00001254",
+      "label": 374,
+      "path": "n02488291/ILSVRC2012_val_00001254.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00000181",
+      "label": 361,
+      "path": "n02445715/ILSVRC2012_val_00000181.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00007090",
+      "label": 156,
+      "path": "n02086646/ILSVRC2012_val_00007090.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00026660",
+      "label": 990,
+      "path": "n12768682/ILSVRC2012_val_00026660.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00025871",
+      "label": 392,
+      "path": "n02606052/ILSVRC2012_val_00025871.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00012874",
+      "label": 787,
+      "path": "n04192698/ILSVRC2012_val_00012874.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00048246",
+      "label": 358,
+      "path": "n02443114/ILSVRC2012_val_00048246.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00011840",
+      "label": 696,
+      "path": "n03876231/ILSVRC2012_val_00011840.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00033308",
+      "label": 204,
+      "path": "n02098413/ILSVRC2012_val_00033308.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00013198",
+      "label": 968,
+      "path": "n07930864/ILSVRC2012_val_00013198.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00033173",
+      "label": 901,
+      "path": "n04579145/ILSVRC2012_val_00033173.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00035052",
+      "label": 637,
+      "path": "n03710193/ILSVRC2012_val_00035052.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00025457",
+      "label": 821,
+      "path": "n04311004/ILSVRC2012_val_00025457.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00020724",
+      "label": 604,
+      "path": "n03544143/ILSVRC2012_val_00020724.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00037120",
+      "label": 995,
+      "path": "n13044778/ILSVRC2012_val_00037120.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00007176",
+      "label": 479,
+      "path": "n02974003/ILSVRC2012_val_00007176.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00015639",
+      "label": 456,
+      "path": "n02879718/ILSVRC2012_val_00015639.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00033153",
+      "label": 484,
+      "path": "n02981792/ILSVRC2012_val_00033153.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00030552",
+      "label": 398,
+      "path": "n02666196/ILSVRC2012_val_00030552.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00004782",
+      "label": 268,
+      "path": "n02113978/ILSVRC2012_val_00004782.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00006255",
+      "label": 886,
+      "path": "n04525305/ILSVRC2012_val_00006255.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00011604",
+      "label": 603,
+      "path": "n03538406/ILSVRC2012_val_00011604.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00024447",
+      "label": 376,
+      "path": "n02489166/ILSVRC2012_val_00024447.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00030262",
+      "label": 753,
+      "path": "n04040759/ILSVRC2012_val_00030262.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00042417",
+      "label": 692,
+      "path": "n03871628/ILSVRC2012_val_00042417.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00034242",
+      "label": 19,
+      "path": "n01592084/ILSVRC2012_val_00034242.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00008569",
+      "label": 643,
+      "path": "n03724870/ILSVRC2012_val_00008569.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00011927",
+      "label": 48,
+      "path": "n01695060/ILSVRC2012_val_00011927.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00019002",
+      "label": 218,
+      "path": "n02102177/ILSVRC2012_val_00019002.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00036152",
+      "label": 181,
+      "path": "n02093647/ILSVRC2012_val_00036152.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00035531",
+      "label": 378,
+      "path": "n02492035/ILSVRC2012_val_00035531.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00022421",
+      "label": 394,
+      "path": "n02640242/ILSVRC2012_val_00022421.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00009832",
+      "label": 380,
+      "path": "n02493509/ILSVRC2012_val_00009832.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00004690",
+      "label": 997,
+      "path": "n13054560/ILSVRC2012_val_00004690.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00031714",
+      "label": 829,
+      "path": "n04335435/ILSVRC2012_val_00031714.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00040333",
+      "label": 871,
+      "path": "n04483307/ILSVRC2012_val_00040333.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00012408",
+      "label": 971,
+      "path": "n09229709/ILSVRC2012_val_00012408.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00036084",
+      "label": 469,
+      "path": "n02939185/ILSVRC2012_val_00036084.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00009316",
+      "label": 598,
+      "path": "n03529860/ILSVRC2012_val_00009316.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00032095",
+      "label": 388,
+      "path": "n02510455/ILSVRC2012_val_00032095.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00025183",
+      "label": 131,
+      "path": "n02009229/ILSVRC2012_val_00025183.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00043285",
+      "label": 531,
+      "path": "n03197337/ILSVRC2012_val_00043285.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00003993",
+      "label": 305,
+      "path": "n02172182/ILSVRC2012_val_00003993.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00027918",
+      "label": 217,
+      "path": "n02102040/ILSVRC2012_val_00027918.JPEG"
+    },
+    {
+      "image_id": "ILSVRC2012_val_00045669",
+      "label": 40,
+      "path": "n01682714/ILSVRC2012_val_00045669.JPEG"
+    }
+  ],
+  "chosen": "first 256 in recorded E3 ordering",
+  "source_manifest": "../E3_512_Reconstructed_From_P41_Audit_v1.json",
+  "source_sha256": "3467b6cb84ff72031bd9e4d1d5b8dfc5f0f7a57912e77b84ac1d5180ace4ee9d"
+}

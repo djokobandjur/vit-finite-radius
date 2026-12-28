@@ -1,0 +1,433 @@
+{
+  "rows": 22528,
+  "checkpoints": 11,
+  "images": 1024,
+  "status": {
+    "PASS": 22476,
+    "REVIEW": 52
+  },
+  "zero_outcomes": 0,
+  "CONFIRMATORY": {
+    "1_check": {
+      "holds": true,
+      "confirmed": true
+    },
+    "2_check_against_margin": {
+      "holds": true,
+      "confirmed": true
+    },
+    "3_two_slopes": {
+      "holds": true,
+      "confirmed": true
+    },
+    "4_one_slope": {
+      "holds": true,
+      "confirmed": true
+    }
+  },
+  "numbers": {
+    "kept": [
+      80.167,
+      79.608,
+      80.717
+    ],
+    "error_among_kept": [
+      1.035,
+      0.887,
+      1.187
+    ],
+    "upper_bound": 1.166,
+    "check_minus_margin": [
+      -7.503,
+      -7.904,
+      -7.102
+    ],
+    "two_slopes_minus_one": [
+      -3.618,
+      -4.044,
+      -3.187
+    ],
+    "one_slope_minus_local_GGN": [
+      -5.993,
+      -6.583,
+      -5.407
+    ]
+  },
+  "counts": {
+    "kept": 18060,
+    "wrong_among_kept": 187,
+    "wrong_among_largest_margins": 1542,
+    "wrong_one_slope": 1953,
+    "wrong_two_slopes": 1138,
+    "wrong_local_GGN": 3303
+  },
+  "by_checkpoint": {
+    "beit_base_patch16_224.in22k_ft_in22k_in1k": {
+      "local_GGN": 45.85,
+      "one_slope": 38.04,
+      "two_slopes": 26.86,
+      "kept": 30.91,
+      "error_among_kept": 17.85
+    },
+    "beitv2_base_patch16_224.in1k_ft_in1k": {
+      "local_GGN": 8.01,
+      "one_slope": 2.39,
+      "two_slopes": 1.76,
+      "kept": 93.95,
+      "error_among_kept": 0.26
+    },
+    "swinv2_tiny_window8_256.ms_in1k": {
+      "local_GGN": 3.37,
+      "one_slope": 6.3,
+      "two_slopes": 1.07,
+      "kept": 74.02,
+      "error_among_kept": 0.2
+    },
+    "vit_base_patch16_rope_reg1_gap_256.sbb_in1k": {
+      "local_GGN": 15.09,
+      "one_slope": 7.96,
+      "two_slopes": 5.03,
+      "kept": 82.47,
+      "error_among_kept": 1.3
+    },
+    "vit_betwixt_patch16_reg4_gap_256.sbb_in1k": {
+      "local_GGN": 25.1,
+      "one_slope": 10.99,
+      "two_slopes": 6.74,
+      "kept": 74.95,
+      "error_among_kept": 1.11
+    },
+    "vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k": {
+      "local_GGN": 9.96,
+      "one_slope": 4.2,
+      "two_slopes": 1.86,
+      "kept": 90.28,
+      "error_among_kept": 0.11
+    },
+    "vit_medium_patch16_reg1_gap_256.sbb_in1k": {
+      "local_GGN": 14.5,
+      "one_slope": 5.13,
+      "two_slopes": 2.49,
+      "kept": 85.79,
+      "error_among_kept": 0.34
+    },
+    "vit_medium_patch16_rope_reg1_gap_256.sbb_in1k": {
+      "local_GGN": 8.25,
+      "one_slope": 3.22,
+      "two_slopes": 1.27,
+      "kept": 92.87,
+      "error_among_kept": 0.16
+    },
+    "vit_mediumd_patch16_rope_reg1_gap_256.sbb_in1k": {
+      "local_GGN": 15.04,
+      "one_slope": 8.45,
+      "two_slopes": 5.32,
+      "kept": 79.93,
+      "error_among_kept": 0.67
+    },
+    "vit_relpos_base_patch16_224.sw_in1k": {
+      "local_GGN": 9.13,
+      "one_slope": 4.69,
+      "two_slopes": 1.76,
+      "kept": 86.82,
+      "error_among_kept": 0.11
+    },
+    "vit_relpos_medium_patch16_224.sw_in1k": {
+      "local_GGN": 6.98,
+      "one_slope": 4.0,
+      "two_slopes": 1.42,
+      "kept": 89.84,
+      "error_among_kept": 0.16
+    }
+  },
+  "with_guard": {
+    "rejected_checkpoints": [
+      "beit_base_patch16_224.in22k_ft_in22k_in1k"
+    ],
+    "kept": [
+      77.357,
+      76.838,
+      77.872
+    ],
+    "error_among_kept": [
+      0.425,
+      0.322,
+      0.534
+    ],
+    "upper_bound_pooled": 0.516,
+    "mean_over_checkpoints": 0.442,
+    "upper_bound_mean": 0.536
+  },
+  "EXPECTED_patterns": {
+    "BEiT-B is the only checkpoint with less than half of its comparisons kept": true,
+    "more than 10% of the kept orderings of BEiT-B are wrong": true,
+    "less than 2% of the kept orderings of Swin V2-T are wrong": true,
+    "one slope beats local GGN on every checkpoint except Swin V2-T": true,
+    "with the guard both upper bounds are below 2% and two thirds are kept": true
+  },
+  "EXPECTED_forecasts": {
+    "local_GGN_error": {
+      "value": 14.662,
+      "forecast": [
+        13.93,
+        15.51
+      ],
+      "held": true
+    },
+    "one_slope_error": {
+      "value": 8.669,
+      "forecast": [
+        8.32,
+        9.39
+      ],
+      "held": true
+    },
+    "two_slopes_error": {
+      "value": 5.051,
+      "forecast": [
+        4.73,
+        5.55
+      ],
+      "held": true
+    },
+    "kept_by_check": {
+      "value": 80.167,
+      "forecast": [
+        79.12,
+        80.65
+      ],
+      "held": true
+    },
+    "error_among_kept": {
+      "value": 1.035,
+      "forecast": [
+        0.82,
+        1.23
+      ],
+      "held": true
+    },
+    "BEiT-B_kept": {
+      "value": 30.908,
+      "forecast": [
+        27.58,
+        33.06
+      ],
+      "held": true
+    }
+  },
+  "errors": {
+    "always Full": [
+      50.613,
+      49.867,
+      51.372
+    ],
+    "clean slope": [
+      14.782,
+      14.244,
+      15.319
+    ],
+    "local GGN": [
+      14.662,
+      14.116,
+      15.203
+    ],
+    "local Hessian": [
+      14.853,
+      14.316,
+      15.381
+    ],
+    "integrated GGN, PASS only": [
+      13.57,
+      13.03,
+      14.108
+    ],
+    "loss at 1/2": [
+      9.917,
+      9.513,
+      10.325
+    ],
+    "quadratic model at 1/2": [
+      8.248,
+      7.888,
+      8.607
+    ],
+    "one slope": [
+      8.669,
+      8.287,
+      9.055
+    ],
+    "two slopes": [
+      5.051,
+      4.776,
+      5.336
+    ],
+    "m1 + c": [
+      6.365,
+      6.046,
+      6.694
+    ],
+    "two second-order steps": [
+      9.477,
+      9.091,
+      9.868
+    ]
+  },
+  "other_checks": {
+    "two slopes kept if |m1 - m2| < |m2|": {
+      "kept": [
+        83.998,
+        83.487,
+        84.517
+      ],
+      "error": [
+        1.094,
+        0.953,
+        1.235
+      ]
+    },
+    "clean slope kept if the score of Zhang and Wang is below 1": {
+      "kept": [
+        64.12,
+        63.348,
+        64.888
+      ],
+      "error": [
+        4.756,
+        4.376,
+        5.139
+      ]
+    },
+    "clean slope kept if the score of Zhang and Wang is below 0.3": {
+      "kept": [
+        39.808,
+        38.943,
+        40.683
+      ],
+      "error": [
+        2.464,
+        2.103,
+        2.83
+      ]
+    }
+  },
+  "selectors_at_frozen_cutoffs": {
+    "D0": {
+      "kept": [
+        79.426,
+        78.782,
+        80.06
+      ],
+      "error": [
+        6.489,
+        6.086,
+        6.895
+      ]
+    },
+    "D1": {
+      "kept": [
+        78.817,
+        78.187,
+        79.461
+      ],
+      "error": [
+        5.288,
+        4.947,
+        5.631
+      ]
+    },
+    "D2": {
+      "kept": [
+        78.902,
+        78.276,
+        79.523
+      ],
+      "error": [
+        4.158,
+        3.865,
+        4.457
+      ]
+    },
+    "D3": {
+      "kept": [
+        79.43,
+        78.791,
+        80.083
+      ],
+      "error": [
+        2.481,
+        2.254,
+        2.709
+      ]
+    },
+    "D3_minus_D0": {
+      "kept": [
+        0.004,
+        -0.573,
+        0.59
+      ],
+      "error": [
+        -4.007,
+        -4.389,
+        -3.637
+      ]
+    }
+  },
+  "by_calibration": {
+    "raw": {
+      "kept": [
+        74.6,
+        73.784,
+        75.4
+      ],
+      "error_among_kept": [
+        1.226,
+        0.997,
+        1.462
+      ],
+      "upper_bound": 1.425,
+      "check_minus_margin": [
+        -8.804,
+        -9.417,
+        -8.214
+      ],
+      "two_slopes_minus_one": [
+        -5.034,
+        -5.673,
+        -4.395
+      ],
+      "one_slope_minus_local_GGN": [
+        -6.081,
+        -6.881,
+        -5.265
+      ]
+    },
+    "centered": {
+      "kept": [
+        85.733,
+        85.174,
+        86.275
+      ],
+      "error_among_kept": [
+        0.87,
+        0.695,
+        1.05
+      ],
+      "upper_bound": 1.022,
+      "check_minus_margin": [
+        -6.07,
+        -6.521,
+        -5.625
+      ],
+      "two_slopes_minus_one": [
+        -2.202,
+        -2.734,
+        -1.669
+      ],
+      "one_slope_minus_local_GGN": [
+        -5.904,
+        -6.561,
+        -5.238
+      ]
+    }
+  }
+}

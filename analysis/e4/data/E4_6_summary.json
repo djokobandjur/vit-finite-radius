@@ -1,0 +1,302 @@
+{
+  "source": "DECOUPLING_E4_New6_Complete_20261222T205014Z.tar.gz",
+  "sha256": "de7ceebc34ffdf8737c2edf0fa4d57a7805605a13eacd95b2a71ed081b5fdb8e",
+  "regular_files": 49561,
+  "receipt_checks": 36864,
+  "summary": {
+    "n": 12288,
+    "resolved": 12111,
+    "unresolved": 177,
+    "P0": {
+      "n": 12288,
+      "wrong": 1644
+    },
+    "PH": {
+      "n": 12288,
+      "wrong": 1181
+    },
+    "P": {
+      "n": 12111,
+      "wrong": 1274
+    },
+    "L0": {
+      "n": 12288,
+      "wrong": 1643
+    },
+    "m1": {
+      "n": 12288,
+      "wrong": 492
+    },
+    "m2": {
+      "n": 12288,
+      "wrong": 252
+    },
+    "d_half": {
+      "n": 12288,
+      "wrong": 774
+    },
+    "quadratic_half": {
+      "n": 12288,
+      "wrong": 430
+    },
+    "check": {
+      "kept": 10902,
+      "wrong": 40,
+      "margin_wrong": 396
+    }
+  },
+  "by_model": {
+    "rope_axial_deit_small_patch16_LS": {
+      "n": 2048,
+      "resolved": 2048,
+      "unresolved": 0,
+      "P0": {
+        "n": 2048,
+        "wrong": 123
+      },
+      "PH": {
+        "n": 2048,
+        "wrong": 181
+      },
+      "P": {
+        "n": 2048,
+        "wrong": 124
+      },
+      "L0": {
+        "n": 2048,
+        "wrong": 124
+      },
+      "m1": {
+        "n": 2048,
+        "wrong": 80
+      },
+      "m2": {
+        "n": 2048,
+        "wrong": 38
+      },
+      "d_half": {
+        "n": 2048,
+        "wrong": 76
+      },
+      "quadratic_half": {
+        "n": 2048,
+        "wrong": 65
+      },
+      "check": {
+        "kept": 1869,
+        "wrong": 6,
+        "margin_wrong": 60
+      }
+    },
+    "rope_mixed_deit_base_patch16_LS": {
+      "n": 2048,
+      "resolved": 2048,
+      "unresolved": 0,
+      "P0": {
+        "n": 2048,
+        "wrong": 800
+      },
+      "PH": {
+        "n": 2048,
+        "wrong": 334
+      },
+      "P": {
+        "n": 2048,
+        "wrong": 500
+      },
+      "L0": {
+        "n": 2048,
+        "wrong": 805
+      },
+      "m1": {
+        "n": 2048,
+        "wrong": 146
+      },
+      "m2": {
+        "n": 2048,
+        "wrong": 32
+      },
+      "d_half": {
+        "n": 2048,
+        "wrong": 289
+      },
+      "quadratic_half": {
+        "n": 2048,
+        "wrong": 113
+      },
+      "check": {
+        "kept": 1541,
+        "wrong": 9,
+        "margin_wrong": 45
+      }
+    },
+    "swin_tiny_patch4_window7_224.ms_in1k": {
+      "n": 2048,
+      "resolved": 2048,
+      "unresolved": 0,
+      "P0": {
+        "n": 2048,
+        "wrong": 24
+      },
+      "PH": {
+        "n": 2048,
+        "wrong": 18
+      },
+      "P": {
+        "n": 2048,
+        "wrong": 21
+      },
+      "L0": {
+        "n": 2048,
+        "wrong": 16
+      },
+      "m1": {
+        "n": 2048,
+        "wrong": 8
+      },
+      "m2": {
+        "n": 2048,
+        "wrong": 5
+      },
+      "d_half": {
+        "n": 2048,
+        "wrong": 13
+      },
+      "quadratic_half": {
+        "n": 2048,
+        "wrong": 10
+      },
+      "check": {
+        "kept": 2015,
+        "wrong": 0,
+        "margin_wrong": 4
+      }
+    },
+    "vit_large_patch16_224.augreg_in21k_ft_in1k": {
+      "n": 2048,
+      "resolved": 1871,
+      "unresolved": 177,
+      "P0": {
+        "n": 2048,
+        "wrong": 291
+      },
+      "PH": {
+        "n": 2048,
+        "wrong": 293
+      },
+      "P": {
+        "n": 1871,
+        "wrong": 226
+      },
+      "L0": {
+        "n": 2048,
+        "wrong": 290
+      },
+      "m1": {
+        "n": 2048,
+        "wrong": 126
+      },
+      "m2": {
+        "n": 2048,
+        "wrong": 111
+      },
+      "d_half": {
+        "n": 2048,
+        "wrong": 177
+      },
+      "quadratic_half": {
+        "n": 2048,
+        "wrong": 122
+      },
+      "check": {
+        "kept": 1727,
+        "wrong": 16,
+        "margin_wrong": 102
+      }
+    },
+    "vit_relpos_small_patch16_224.sw_in1k": {
+      "n": 2048,
+      "resolved": 2048,
+      "unresolved": 0,
+      "P0": {
+        "n": 2048,
+        "wrong": 169
+      },
+      "PH": {
+        "n": 2048,
+        "wrong": 190
+      },
+      "P": {
+        "n": 2048,
+        "wrong": 170
+      },
+      "L0": {
+        "n": 2048,
+        "wrong": 169
+      },
+      "m1": {
+        "n": 2048,
+        "wrong": 82
+      },
+      "m2": {
+        "n": 2048,
+        "wrong": 29
+      },
+      "d_half": {
+        "n": 2048,
+        "wrong": 96
+      },
+      "quadratic_half": {
+        "n": 2048,
+        "wrong": 69
+      },
+      "check": {
+        "kept": 1866,
+        "wrong": 3,
+        "margin_wrong": 44
+      }
+    },
+    "vit_small_patch16_224.augreg_in1k": {
+      "n": 2048,
+      "resolved": 2048,
+      "unresolved": 0,
+      "P0": {
+        "n": 2048,
+        "wrong": 237
+      },
+      "PH": {
+        "n": 2048,
+        "wrong": 165
+      },
+      "P": {
+        "n": 2048,
+        "wrong": 233
+      },
+      "L0": {
+        "n": 2048,
+        "wrong": 239
+      },
+      "m1": {
+        "n": 2048,
+        "wrong": 50
+      },
+      "m2": {
+        "n": 2048,
+        "wrong": 37
+      },
+      "d_half": {
+        "n": 2048,
+        "wrong": 123
+      },
+      "quadratic_half": {
+        "n": 2048,
+        "wrong": 51
+      },
+      "check": {
+        "kept": 1884,
+        "wrong": 6,
+        "margin_wrong": 45
+      }
+    }
+  }
+}

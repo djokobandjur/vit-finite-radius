@@ -1,0 +1,3 @@
+# Relocated E4 and E6 pilot evidence
+
+The original system ran two representative GPU pilots with copied scientific sources and reconstructed timm 1.0.19 and 1.0.22 trees. The independent stored-record checker `python portable/evidence/e46/verify.py` checks six original reference files, 229 scalar comparisons, and matching non-timing fields, including recorded audit outcomes. All 229 values matched exactly. The runner is retained as historical evidence and requires the original directory layout; it is not a general portable launcher. The pilot cases overlap the targeted GPU replay and are reported separately. Model checkpoints, ImageNet and system software remain external.

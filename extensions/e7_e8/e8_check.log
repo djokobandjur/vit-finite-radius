@@ -1,0 +1,26 @@
+augreg_vit_small       mlp  images 256, units 18432, relative size of the edits 0.162759 0.061383, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 5
+augreg_vit_small       qkv  images 256, units 72, relative size of the edits 0.139737 0.059851, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 1
+beit_base              mlp  images 256, units 36864, relative size of the edits 0.188268 0.059314, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 87
+beit_base              qkv  images 256, units 144, relative size of the edits 0.162599 0.059001, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 0
+beitv2_base            mlp  images 256, units 36864, relative size of the edits 0.203676 0.055035, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 66
+beitv2_base            qkv  images 256, units 144, relative size of the edits 0.176234 0.054747, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 178
+deit_base              mlp  images 256, units 36864, relative size of the edits 0.178225 0.061093, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 1
+deit_base              qkv  images 256, units 144, relative size of the edits 0.167274 0.057430, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 0
+dinov2_small_reg4      mlp  images 256, units 18432, relative size of the edits 0.176807 0.056256, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 0
+dinov2_small_reg4      qkv  images 256, units 72, relative size of the edits 0.168141 0.056079, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 0
+medium_reg1            mlp  images 256, units 24576, relative size of the edits 0.185675 0.058186, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 0
+medium_reg1            qkv  images 256, units 96, relative size of the edits 0.173550 0.054446, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 1
+moco_v3_base           mlp  images 256, units 36864, relative size of the edits 0.167436 0.060062, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 0
+moco_v3_base           qkv  images 256, units 144, relative size of the edits 0.167584 0.054738, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 0
+own_deit_P1            mlp  images 256, units 36864, relative size of the edits 0.186689 0.054494, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 4
+own_deit_P1            qkv  images 256, units 144, relative size of the edits 0.174435 0.048642, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 0
+relpos_small           mlp  images 256, units 18432, relative size of the edits 0.172225 0.059886, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 5
+relpos_small           qkv  images 256, units 72, relative size of the edits 0.151015 0.059732, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 1
+rope_mixed_deit_base   mlp  images 256, units 36864, relative size of the edits 0.187370 0.054692, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 5
+rope_mixed_deit_base   qkv  images 256, units 144, relative size of the edits 0.175743 0.048994, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 1
+swin_tiny              mlp  images 256, units 17664, relative size of the edits 0.162509 0.061195, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 8
+swin_tiny              qkv  images 256, units 138, relative size of the edits 0.142336 0.061216, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 2
+swinv2_tiny            mlp  images 256, units 17664, relative size of the edits 0.168202 0.060892, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 8
+swinv2_tiny            qkv  images 256, units 138, relative size of the edits 0.148280 0.061177, controls 16, failed 0; to be measured on 128 intervals 0, unresolved on 128 intervals 1
+First image of this folder measured at 2026-12-28T11:01:22Z
+The format and the design are in order.

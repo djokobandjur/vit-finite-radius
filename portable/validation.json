@@ -1,0 +1,51 @@
+{
+  "status": "STAGED_WITH_EXTERNAL_REQUIREMENTS",
+  "counts": {
+    "included_sources": 103,
+    "external_sources": 9,
+    "positional_vectors": 200,
+    "unique_model_sources": 9,
+    "e6_archives_verified": 4
+  },
+  "missing": [
+    "e6_archive:FR_E6_beit_base_mlp.tar.gz",
+    "e6_archive:FR_E6_beit_base_qkv.tar.gz",
+    "e6_archive:FR_E6_beitv2_base_mlp.tar.gz",
+    "e6_archive:FR_E6_beitv2_base_qkv.tar.gz",
+    "e6_archive:FR_E6_deit_base_mlp.tar.gz",
+    "e6_archive:FR_E6_deit_base_qkv.tar.gz",
+    "e6_archive:FR_E6_medium_reg1_mlp.tar.gz",
+    "e6_archive:FR_E6_medium_reg1_qkv.tar.gz",
+    "e6_archive:FR_E6_moco_v3_base_mlp.tar.gz",
+    "e6_archive:FR_E6_moco_v3_base_qkv.tar.gz",
+    "e6_archive:FR_E6_own_deit_P1_mlp.tar.gz",
+    "e6_archive:FR_E6_own_deit_P1_qkv.tar.gz",
+    "e6_archive:FR_E6_relpos_small_mlp.tar.gz",
+    "e6_archive:FR_E6_relpos_small_qkv.tar.gz",
+    "e6_archive:FR_E6_rope_mixed_deit_base_mlp.tar.gz",
+    "e6_archive:FR_E6_rope_mixed_deit_base_qkv.tar.gz",
+    "e6_archive:FR_E6_swin_tiny_mlp.tar.gz",
+    "e6_archive:FR_E6_swin_tiny_qkv.tar.gz",
+    "e6_archive:FR_E6_swinv2_tiny_mlp.tar.gz",
+    "e6_archive:FR_E6_swinv2_tiny_qkv.tar.gz"
+  ],
+  "gpu_ready": false,
+  "remaining": [
+    "Original model checkpoint bytes",
+    "Complete vendor/runtime code trees",
+    "Local ImageNet validation data",
+    "GPU execution of portable adapters"
+  ],
+  "raw_e5_arrays_verified": 108,
+  "e5_reference_bindings_verified": 144,
+  "stored_gpu_checkers": {
+    "E23": "PASS",
+    "E4": "PASS",
+    "E5_E6": "PASS"
+  },
+  "portable_e5_gpu_execution": "NOT_RUN",
+  "unique_checkpoint_digests": 42,
+  "checkpoint_file_bindings": 55,
+  "checkpoint_files_checked": 0,
+  "repeat_staging": "PASS"
+}

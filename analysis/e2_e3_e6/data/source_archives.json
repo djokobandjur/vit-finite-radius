@@ -1,0 +1,31 @@
+{
+  "E2_6": {
+    "archive": "DECOUPLING_P43_E2_Six_Checkpoint_Frozen_Complete_20261218T094332Z.tar.gz",
+    "bytes": 88189263,
+    "sha256": "2fc162de28bf17240117986c05bce1ebebbc3a94d68cc7b1b8a3138ed04c5026"
+  },
+  "E2_11": {
+    "archive": "DECOUPLING_P42_P5A_Original_Results_20261220.tar.gz",
+    "bytes": 298234344,
+    "sha256": "45a990862bb539313fb679a2ab302dcd8df2bbbb4fd91d683f61bc36a0205177"
+  },
+  "E3_11": {
+    "archive": "DECOUPLING_P41_Full_E3_Originals.tar.gz",
+    "bytes": 525353319,
+    "sha256": "76251de2e9890f789b44cf3c38e8bc0698869c2fe0c80a876a095b39b1c2f0c3",
+    "assembled_from": [
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part000",
+      "DECOUPLING_P41_Full_E3_Originals.tar.gz.part001"
+    ]
+  },
+  "E6_base": {
+    "archive": "DECOUPLING_E5B_Full_Production_v1.0_diagnostics.tar.gz",
+    "bytes": 41843978,
+    "sha256": "7fd028d308a4ff7e3a51d7ee2585ac5526c16f60bf1b666f3874839f5da6ba31"
+  },
+  "E6_followup": {
+    "archive": "E5B1_Fixed_Rays_Complete_20261227T095837Z.tar.gz",
+    "bytes": 48865841,
+    "sha256": "8f1be28828a8bab3755a0f304705211ee7a5c8c2f3886c2a847ae8bb7c354da6"
+  }
+}

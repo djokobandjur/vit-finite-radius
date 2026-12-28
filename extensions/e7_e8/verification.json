@@ -1,0 +1,21 @@
+{
+  "e8": {
+    "unresolved": 374,
+    "total": 12288,
+    "refined": 1245
+  },
+  "e7": {
+    "main": {
+      "images": 24576,
+      "unresolved": 346
+    },
+    "pilot": {
+      "images": 48,
+      "unresolved": 3
+    },
+    "benchmark": {
+      "images": 48,
+      "unresolved": null
+    }
+  }
+}

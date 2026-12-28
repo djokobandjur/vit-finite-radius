@@ -1,0 +1,4 @@
+# CPU testing only; preserve original GPU environment for experimental replay.
+numpy
+scipy
+torch

@@ -1,0 +1,10 @@
+{
+  "count": 2,
+  "identity": {
+    "code": "0559c8187af56a415f9daa45fd545b7d1f6d4e94b2905672d19c11e6fe2e699b",
+    "group": "mlp",
+    "images": "2118e1f6588131fd7a071e14d7967eee618469270c478eaf663764c3a54fd7a6",
+    "model": "medium_reg1",
+    "stage": "pilot"
+  }
+}

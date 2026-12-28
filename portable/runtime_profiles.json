@@ -1,0 +1,11 @@
+{
+  "observed_historical": {
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "cuda_reported_by_gpu_replay": "12.9",
+    "gpu": "NVIDIA H200",
+    "timm": {"E2_E3_known11_and_E4": "1.0.19", "E2_bridge6_and_E6": "1.0.22", "E5": "0.3.2"}
+  },
+  "evidence": ["gpu_replay_e23/reports", "gpu_replay_e4/reports", "gpu_replay/reports", "experiments/e5a_preflight_receipts.json", "experiments/experiments"],
+  "complete_dependency_lock": false,
+  "note": "These are historical observations. Do not assume that a package with the same version number contains identical vendor patches. Full runtime tree and environment inventory still required."
+}

@@ -1,0 +1,10 @@
+{
+  "count": 1024,
+  "identity": {
+    "code": "0559c8187af56a415f9daa45fd545b7d1f6d4e94b2905672d19c11e6fe2e699b",
+    "group": "mlp",
+    "images": "0a3256ee415f9bc501d5ce7421ae4494340f2fb0cb001d32df369508fe037c32",
+    "model": "deit_base",
+    "stage": "main"
+  }
+}

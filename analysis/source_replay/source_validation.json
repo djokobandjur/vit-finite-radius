@@ -1,0 +1,128 @@
+{
+  "source_package_manifest": {
+    "passed": 153,
+    "total": 153
+  },
+  "exact_scientific_members_imported": 133,
+  "frozen_replay": [
+    {
+      "test": "E3",
+      "exact_bytes": true,
+      "float_differences": [],
+      "status": "PASS",
+      "replayed_sha256": "ed76791e6ba91d56380bbd2eedddfa274b813e07bbc29b7cffcb2a5524195162",
+      "reference_sha256": "ed76791e6ba91d56380bbd2eedddfa274b813e07bbc29b7cffcb2a5524195162"
+    },
+    {
+      "test": "E4",
+      "exact_bytes": true,
+      "float_differences": [],
+      "status": "PASS",
+      "replayed_sha256": "faab9402b7bd38579fdee623ed3572cfaaf77264e0bc59efb9bda1c15a1fbb26",
+      "reference_sha256": "faab9402b7bd38579fdee623ed3572cfaaf77264e0bc59efb9bda1c15a1fbb26"
+    },
+    {
+      "test": "E5",
+      "exact_bytes": true,
+      "float_differences": [],
+      "status": "PASS",
+      "replayed_sha256": "a8d5b069473747c593626456cd0aa2e55846e93cf94da0837cd95d9ef6bc19c4",
+      "reference_sha256": "a8d5b069473747c593626456cd0aa2e55846e93cf94da0837cd95d9ef6bc19c4"
+    },
+    {
+      "test": "E6",
+      "exact_bytes": true,
+      "float_differences": [],
+      "status": "PASS",
+      "replayed_sha256": "32f2eae68552024423e6e4b49b553bb5e935cc5ff7c1381a39573a13039d5a50",
+      "reference_sha256": "32f2eae68552024423e6e4b49b553bb5e935cc5ff7c1381a39573a13039d5a50"
+    },
+    {
+      "test": "E6_full",
+      "exact_bytes": true,
+      "float_differences": [],
+      "status": "PASS",
+      "replayed_sha256": "b3e4764d39f1b089f2196d94f5e109a4c514798ef72cf24efe71961b9108fcac",
+      "reference_sha256": "b3e4764d39f1b089f2196d94f5e109a4c514798ef72cf24efe71961b9108fcac"
+    },
+    {
+      "test": "E6_comparison",
+      "exact_bytes": false,
+      "float_differences": [
+        {
+          "field": "/qkv/2_exponents/long rays/local_GGN",
+          "replayed": 2.033006570272971,
+          "reference": 2.0330065702729696,
+          "absolute_difference": 1.3322676295501878e-15
+        },
+        {
+          "field": "/qkv/2_exponents/long rays/slope",
+          "replayed": 2.924301866905827,
+          "reference": 2.9243018669058274,
+          "absolute_difference": 4.440892098500626e-16
+        },
+        {
+          "field": "/qkv/2_exponents/1/16 to 1/local_GGN",
+          "replayed": 2.0478039043553715,
+          "reference": 2.0478039043553733,
+          "absolute_difference": 1.7763568394002505e-15
+        },
+        {
+          "field": "/qkv/2_exponents/1/16 to 1/slope",
+          "replayed": 3.0071428373802376,
+          "reference": 3.0071428373802394,
+          "absolute_difference": 1.7763568394002505e-15
+        },
+        {
+          "field": "/mlp/2_exponents/long rays/local_GGN",
+          "replayed": 2.0890404426303832,
+          "reference": 2.089040442630386,
+          "absolute_difference": 2.6645352591003757e-15
+        },
+        {
+          "field": "/mlp/2_exponents/long rays/slope",
+          "replayed": 2.940034903672532,
+          "reference": 2.940034903672535,
+          "absolute_difference": 2.6645352591003757e-15
+        },
+        {
+          "field": "/mlp/2_exponents/1/16 to 1/local_GGN",
+          "replayed": 2.077147354876663,
+          "reference": 2.077147354876664,
+          "absolute_difference": 1.3322676295501878e-15
+        },
+        {
+          "field": "/mlp/2_exponents/1/16 to 1/slope",
+          "replayed": 2.9929641064305983,
+          "reference": 2.9929641064305996,
+          "absolute_difference": 1.3322676295501878e-15
+        }
+      ],
+      "status": "PASS",
+      "replayed_sha256": "ff63ecd2fd2dcd014596a24b857f4b71826e29a9bb2ec97381f60a1dcce2c0d3",
+      "reference_sha256": "c6dc42a8e8c18c2754351fee9cebba1aaa8789871551f9a65503a0a81e3c7324"
+    }
+  ],
+  "positional_vector_pins": {
+    "matched": 92,
+    "total": 92
+  },
+  "model_pin_rows": {
+    "matched": 41,
+    "total": 41,
+    "unmatched": []
+  },
+  "updated_model_bindings": 19,
+  "source_display_check": {
+    "matched": 963,
+    "total": 963,
+    "method": "original check_numbers.py against supplied source tables and text; publication files not included"
+  },
+  "original_presentation_replay": "midray.py reached the execution limit; full original presentation regeneration has not been completed locally",
+  "new_gpu_measurements": false,
+  "packaged_replay": {
+    "stored_record_checks": "7/7 PASS",
+    "frozen_tests": "6/6 PASS in split execution",
+    "combined_wrapper": "execution limit reached after four completed comparisons; remaining two outputs checked separately"
+  }
+}

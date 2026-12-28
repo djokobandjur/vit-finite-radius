@@ -1,0 +1,10 @@
+{
+  "records": 11264,
+  "resolved": 11230,
+  "original_accepted": 11223,
+  "original_wrong": 23,
+  "reconstructed_accepted": 11222,
+  "reconstructed_wrong": 22,
+  "decision_discrepancies": 1,
+  "note": "Original decisions recovered from archived benchmark results, not regenerated missing nodes."
+}

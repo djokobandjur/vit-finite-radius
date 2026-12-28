@@ -1,0 +1,44 @@
+{
+  "e5a": {
+    "preflight_files": {
+      "preflight.py": "b60389760c3188a577ad3a611956091e6efc65ff76d26441f46b087c8e00a7e6",
+      "measure.py": "49631ace439360068be4a63f20e4a0a759eb5f5ea433c465e361b3f8499d3182",
+      "runtime_manifest.json": "3a089bd69fd5638d639f1b1b70b05d99ac7af6f29425f4306fef7f18e98ae5d4",
+      "samples.json": "2118e1f6588131fd7a071e14d7967eee618469270c478eaf663764c3a54fd7a6"
+    },
+    "historical_replay_sha256": "cdd6b28f43da7398eee3ba2e32e75d03305d10b904c9f696dc78f9944dce82ac",
+    "historical_replay_archive": "DECOUPLING_E5A_Complete_20261225T105959Z.tar.gz",
+    "historical_replay_member": "DECOUPLING_E5A_Production_v1.0/historical_replay.json",
+    "missing_pinned_source": [
+      "preflight.py",
+      "runtime_manifest.json"
+    ]
+  },
+  "e4": {
+    "legacy_dependencies": [
+      "DECOUPLING_P4_NIGHT_v2/inventory.py",
+      "DECOUPLING_P42_E2_Frozen_11Checkpoint_v1/evaluate_e2.py",
+      "DECOUPLING_P6_runtime_v0_2/timm_1_0_19",
+      "DECOUPLING_P6_E4_Batch03_results",
+      "DECOUPLING_P6_E4_Batch05_results",
+      "DECOUPLING_P4_NIGHT_v2/results",
+      "P4R_Continuation/results"
+    ]
+  },
+  "e6": {
+    "legacy_dependencies": [
+      "G1K2_NR_PILOT_v1/runtime_new",
+      "DECOUPLING_P43_E2_Bridge_v1/worker.py",
+      "DECOUPLING_P43_E2_DINO_APE_HeadFix_v1/worker_dino_ape_headfix.py",
+      "DECOUPLING_E4_Progressive_v1/naver_operator.py",
+      "DECOUPLING_E5A_Preflight_v0.6/preflight.py",
+      "DECOUPLING_E5B_Full_Production_Preparation_v1.0_results/preparation.json"
+    ],
+    "required_external_data": [
+      "ImageNet validation images",
+      "pinned model checkpoints including custom heads",
+      "24 original GGN eigendirections for exact historical reuse",
+      "48 original weight-space S1/Full vectors for historical amplitude replay"
+    ]
+  }
+}

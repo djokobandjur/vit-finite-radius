@@ -1,0 +1,318 @@
+{
+  "component_manifests_verified": {
+    "analysis": 18496,
+    "experiments": 114,
+    "input_recovery_v0.2": 6,
+    "registry_v0.3": 4
+  },
+  "current_full_replay": "Execution limit reached during additional E5 inference; no successful end-to-end exit. Prior separate checks are retained in analysis/verification.json.",
+  "current_replay_summary_matches": [
+    {
+      "byte_identical": true,
+      "output": "E6_025.json",
+      "reference": "analysis/e2_e3_e6/results/E6_frozen_025.json",
+      "sha256": "32f2eae68552024423e6e4b49b553bb5e935cc5ff7c1381a39573a13039d5a50"
+    },
+    {
+      "byte_identical": true,
+      "output": "E6_1.json",
+      "reference": "analysis/e2_e3_e6/results/E6_frozen_1.json",
+      "sha256": "b3e4764d39f1b089f2196d94f5e109a4c514798ef72cf24efe71961b9108fcac"
+    },
+    {
+      "byte_identical": true,
+      "output": "E4_6_bootstrap.json",
+      "reference": "analysis/e4/results/E4_6_bootstrap.json",
+      "sha256": "240712e27e91779f4642a8d4aa3d5785283a721d632227dee7064d2683aa0595"
+    },
+    {
+      "byte_identical": true,
+      "output": "E4_11_bootstrap.json",
+      "reference": "analysis/e4/results/E4_11_bootstrap.json",
+      "sha256": "efc50ff12cef8d5cb3cf0f7d69d922aa7fb8af33a42978e7eb1e7b4ec7a2bfaf"
+    },
+    {
+      "byte_identical": true,
+      "output": "E5/summary.json",
+      "reference": "analysis/e5/results/summary.json",
+      "sha256": "6acf9a23b18a3470d0f5cb1996029b92b75a84d36ae410b1711207cd888bd6ce"
+    }
+  ],
+  "e3_adaptive_original_reconciliation": {
+    "decision_discrepancies": 1,
+    "note": "Original decisions recovered from archived benchmark results, not regenerated missing nodes.",
+    "original_accepted": 11223,
+    "original_wrong": 23,
+    "reconstructed_accepted": 11222,
+    "reconstructed_wrong": 22,
+    "records": 11264,
+    "resolved": 11230
+  },
+  "e5_additional_ray_pins": 12,
+  "e5_archive_bytes": 11680474,
+  "e5_archive_sha256": "9a0a19b2256fdcb2c32342ecd5d229170d64a6a3e7fb3700b1b2ecb4bc6abf9a",
+  "e5_primary_local_verified": 108,
+  "e5_primary_ray_pins": 108,
+  "e6_archive_bytes": 14061684995,
+  "e6_archive_count": 24,
+  "e6_binary_availability": "External; 4 archives previously locally verified, 20 remote evidence only.",
+  "e6_report_tensor_records_matched": 72,
+  "gpu_replay": {
+    "evidence": "gpu_replay/verification.json",
+    "full_gpu_reproduction": false,
+    "portable_gpu_execution_tested": false,
+    "source_upload_sha256": "59a502e4f9597dc3678fe70e804eb2c3a222ba7b62a3201cbd5a60e7570c247f",
+    "targeted_e5_e6_measurement_replay": true
+  },
+  "gpu_replay_comparison": {
+    "absolute_tolerance": 1e-09,
+    "historical_reference_files": 652,
+    "panels": {
+      "E5": {
+        "audit_outcomes_compared": 72,
+        "exact_scalar_matches": 4608,
+        "historical_audit_failures": 0,
+        "jobs": 18,
+        "max_abs_error": 0.0,
+        "max_error_over_tolerance": 0.0,
+        "paired_cases": 144,
+        "scalar_comparisons": 4608
+      },
+      "E6": {
+        "audit_outcomes_compared": 584,
+        "exact_scalar_matches": 22040,
+        "historical_audit_failures": 2,
+        "jobs": 24,
+        "max_abs_error": 0.0,
+        "max_error_over_tolerance": 0.0,
+        "paired_cases": 580,
+        "scalar_comparisons": 22040
+      }
+    },
+    "relative_tolerance": 1e-06,
+    "reproduced_audit_failures": [
+      {
+        "calibration": "output",
+        "factor": 1.0,
+        "group": "mlp",
+        "image_id": "ILSVRC2012_val_00041586",
+        "index": 400,
+        "model": "beitv2_base",
+        "ray": "S1"
+      },
+      {
+        "calibration": "layer",
+        "factor": 1.0,
+        "group": "mlp",
+        "image_id": "ILSVRC2012_val_00005298",
+        "index": 500,
+        "model": "beitv2_base",
+        "ray": "S1"
+      }
+    ],
+    "status": "PASS"
+  },
+  "gpu_replay_e23": {
+    "evidence": "gpu_replay_e23/verification.json",
+    "exact_scalar_matches": 5520,
+    "full_gpu_reproduction": false,
+    "historical_reference_files": 112,
+    "historical_status_counts": {
+      "PASS": 112
+    },
+    "jobs": 17,
+    "max_abs_error": 2.444232038989469e-10,
+    "max_error_over_tolerance": 0.014692408853929527,
+    "nonexact_by_field": {
+      "H": 40,
+      "R_HVP": 40
+    },
+    "nonexact_by_model": {
+      "dino_ape": {
+        "exact_scalar_matches": 120,
+        "max_abs_error": 2.444232038989469e-10,
+        "max_error_over_tolerance": 0.014692408853929527,
+        "nonexact_by_field": {
+          "H": 40,
+          "R_HVP": 40
+        },
+        "scalar_comparisons": 200
+      }
+    },
+    "paired_cases": 112,
+    "panels": {
+      "E2-11": {
+        "exact_scalar_matches": 2200,
+        "max_abs_error": 0.0,
+        "max_error_over_tolerance": 0.0,
+        "nonexact_by_field": {},
+        "scalar_comparisons": 2200
+      },
+      "E2-6": {
+        "exact_scalar_matches": 1120,
+        "max_abs_error": 2.444232038989469e-10,
+        "max_error_over_tolerance": 0.014692408853929527,
+        "nonexact_by_field": {
+          "H": 40,
+          "R_HVP": 40
+        },
+        "scalar_comparisons": 1200
+      },
+      "E3-11": {
+        "exact_scalar_matches": 2200,
+        "max_abs_error": 0.0,
+        "max_error_over_tolerance": 0.0,
+        "nonexact_by_field": {},
+        "scalar_comparisons": 2200
+      }
+    },
+    "pilot": {
+      "exact_scalar_matches": 100,
+      "max_abs_error": 0.0,
+      "max_error_over_tolerance": 0.0,
+      "nonexact_by_field": {},
+      "scalar_comparisons": 100
+    },
+    "portable_gpu_execution_tested": false,
+    "runner_sha256": "92b44d8ec5706d962a5b510e22173fd6f860a7a123d7f5b4d9dba42baf6d0c69",
+    "scalar_comparisons": 5600,
+    "status": "PASS",
+    "upload_sha256": "3d0e48fce42be09d41b76aff458715279cb19fded4e1ffc1540e6a820abff7bc"
+  },
+  "gpu_replay_e4": {
+    "evidence": "gpu_replay_e4/verification.json",
+    "exact_scalar_matches": 21127,
+    "full_gpu_reproduction": false,
+    "historical_reference_files": 556,
+    "historical_review": 5,
+    "jobs": 17,
+    "max_abs_error": 0.0,
+    "paired_cases": 139,
+    "pilot_included_in_main_cases": true,
+    "pilot_scalar_matches": 153,
+    "portable_gpu_execution_tested": false,
+    "reproduced_review": 5,
+    "review_cases": [
+      {
+        "case": "0166_centered",
+        "model": "beit_base_patch16_224.in22k_ft_in22k_in1k"
+      },
+      {
+        "case": "0049_raw",
+        "model": "beitv2_base_patch16_224.in1k_ft_in1k"
+      },
+      {
+        "case": "0109_raw",
+        "model": "vit_betwixt_patch16_reg4_gap_256.sbb_in1k"
+      },
+      {
+        "case": "1023_centered",
+        "model": "vit_large_patch16_224.augreg_in21k_ft_in1k"
+      },
+      {
+        "case": "1023_raw",
+        "model": "vit_large_patch16_224.augreg_in21k_ft_in1k"
+      }
+    ],
+    "runner_sha256": "46c33229b298f9552459f52bf7618dc34120f217d1ecb4571c3a149549aeb337",
+    "scalar_comparisons": 21127,
+    "source_upload_sha256": "f03c7460cc28e133a685d1b8857417651499b89c5d18b64a0c8d6ed10b390f5a"
+  },
+  "gpu_replay_total": {
+    "exact_scalar_matches": 53295,
+    "full_gpu_reproduction": false,
+    "historical_problematic_outcomes_reproduced": 7,
+    "jobs": 76,
+    "paired_cases": 975,
+    "pilot_counted_twice": false,
+    "portable_gpu_execution_tested": false,
+    "scalar_comparisons": 53375
+  },
+  "model_weights": "External; exact bytes not independently recovered for all models.",
+  "positional_binary_members_materialized_and_verified": 92,
+  "recovered_ablation": {
+    "checks": {
+      "ablation": {
+        "match": 312,
+        "total": 312
+      },
+      "rules": {
+        "match": 156,
+        "total": 156
+      }
+    },
+    "evaluations": 65,
+    "historical_bootstrap_recovered": false,
+    "historical_source_recovered": false,
+    "reference_sha256": {
+      "ablation_all_panels.csv": "51b5c01f74e6633f57c193f10c7f36fe267139040ca9244e9f2969a6955213f3",
+      "rules_all_panels.csv": "545465ccca17ac1477970ac8d67deee2111bf922195665620057ad9b6b78aa91"
+    },
+    "training_n": 5615,
+    "unmatched": [],
+    "variants": 13
+  },
+  "recovered_runtime_source_file_pins_verified": 4,
+  "relocated_e46_pilots": {
+    "exact_scalar_matches": 229,
+    "max_abs_error": 0.0,
+    "original_reference_files": 6,
+    "panels": {
+      "E4": {
+        "exact_scalar_matches": 153,
+        "max_abs_error": 0.0,
+        "scalar_comparisons": 153,
+        "status": "PASS",
+        "timm": "1.0.19"
+      },
+      "E6": {
+        "exact_scalar_matches": 76,
+        "max_abs_error": 0.0,
+        "scalar_comparisons": 76,
+        "status": "PASS",
+        "timm": "1.0.22"
+      }
+    },
+    "runner_sha256": "ea9b2f6fb13595c080e9b332fdf21e03ce02d685ce8883bcf7d96beed17c26e4",
+    "runtime_archive_independently_rehashed": true,
+    "runtime_archive_sha256": "3c4ccbb31cd78b25a9710553ef70527065b72712a57989012440c591cbbb1c3a",
+    "scalar_comparisons": 229,
+    "scope": "Stored relocated pilot evidence on the original H200 system; not a fresh GPU run or a test of all repository launchers.",
+    "status": "PASS",
+    "upload_sha256": "2a949db32075c8d5207c7e1df76e239cc8c1771f563db6efc924178029827192"
+  },
+  "relocated_e5_pilot": {
+    "audit_outcomes": 2,
+    "classification_decisions": 12,
+    "exact_scalar_matches": 64,
+    "index": 0,
+    "max_abs_error": 0.0,
+    "model": "deit_P1",
+    "reference_sha256": "205c03c646eb39e305f4f7e253c25589657cc132b23095c31009b068a2bd6ccd",
+    "runtime_archive_independently_rehashed": true,
+    "runtime_sha256": "3c4ccbb31cd78b25a9710553ef70527065b72712a57989012440c591cbbb1c3a",
+    "scalar_comparisons": 64,
+    "scope": "Stored evidence from one relocated E5 pilot on original system; not a fresh GPU execution of the packaged adapter.",
+    "status": "PASS",
+    "upload_sha256": "40c81576a0192097a730739906e5c480ad1c1e2a57817dd50be8725025ae9030"
+  },
+  "relocated_pilot_total": {
+    "counted_separately_from_main_gpu_replay": true,
+    "exact_scalar_matches": 293,
+    "full_portability_established": false,
+    "runtime_branches": 3,
+    "scalar_comparisons": 293
+  },
+  "total_local_positional_inputs": 200,
+  "total_registry_records": 272,
+  "v0_20_audit_fixes": {
+    "analysis_manifest_restored": true,
+    "gitattributes": "* -text",
+    "independent_windows_full_replay": "Reported PASS after restoring manifest; log not supplied",
+    "local_full_replay": "Core CPU and seven stored-record checks PASS; presentation stage did not complete within tool execution limit",
+    "locked_test": "Reported available in separate source package; not accessible for integration",
+    "model_sources": "Upstream/candidate links, not verified checkpoint downloads",
+    "license": "Not selected",
+    "github_upload": "Not performed"
+  }
+}

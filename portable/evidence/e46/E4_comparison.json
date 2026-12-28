@@ -1,0 +1,11 @@
+{
+  "panel": "E4",
+  "numeric_values": 153,
+  "exact_values": 153,
+  "max_abs_error": 0.0,
+  "mismatches": [],
+  "status": "PASS",
+  "torch": "2.8.0a0+5228986c39.nv25.06",
+  "timm": "1.0.19",
+  "gpu": "NVIDIA H200"
+}

@@ -1,0 +1,89 @@
+{
+  "model": "swin_tiny_patch4_window7_224.ms_in1k",
+  "expected_cases": 8,
+  "completed_cases": 8,
+  "numeric_values": 1072,
+  "exact_values": 1072,
+  "max_abs_error": 0.0,
+  "max_error_over_tolerance": 0.0,
+  "historical_review": 0,
+  "reproduced_review": 0,
+  "mismatches": [],
+  "cases": [
+    {
+      "index": 0,
+      "metric": "centered",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "aaddff9ec50197fd452692d431437abbab35836c50f035e0fca22313b03fe0e9",
+      "replay_sha256": "b8432430cfa9d1158c15111fccd2cb2e57d29d330157d52f6171983666178cc2",
+      "comparison_pass": true
+    },
+    {
+      "index": 0,
+      "metric": "raw",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "78556fc1658b5fa14baec418e75fcb02364c39c837369baae6a7039b6334401e",
+      "replay_sha256": "ba4af1289ff2b811a9638c958bac212dd484b7db8e7474c56227f8879172b8cf",
+      "comparison_pass": true
+    },
+    {
+      "index": 64,
+      "metric": "centered",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "f1fea6463487570ffa2a1707e370fe9bf4eda1fd8b27c77c971d187af7db7932",
+      "replay_sha256": "b2d0e4b6af940985fa683624be2a859e753f58c05787cf20d3338cebf3e78af9",
+      "comparison_pass": true
+    },
+    {
+      "index": 64,
+      "metric": "raw",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "1abccfeae9806532c438778f23c33d5991e123aff0e055154e44d1859e4c8dbd",
+      "replay_sha256": "f026b7acdb7e6e117d1f1b4c534d99997be442645fc81d91260e989066643fc6",
+      "comparison_pass": true
+    },
+    {
+      "index": 511,
+      "metric": "centered",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "5429393099151fcc68fac9845f3e0beba0d923c101d86e8b1982606e2f9483db",
+      "replay_sha256": "83be436c4c83fba344e25e7db4f70015199176486caa1d70e25f58eda6eb534f",
+      "comparison_pass": true
+    },
+    {
+      "index": 511,
+      "metric": "raw",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "2180cf4e0f4b263f69c5d594120e9f9dcff7f7c214d478d308514dda38f28777",
+      "replay_sha256": "9608b1fee2985e84d617dd7b1eb8d9c9fd69628eae2571d8c1755a71b300b3f5",
+      "comparison_pass": true
+    },
+    {
+      "index": 1023,
+      "metric": "centered",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "9ab47e276780462e46ee4c1e656dd3434c19b4b6a20d9c5b2c72114007c0dde0",
+      "replay_sha256": "8ba36484375c8ca7753bfba4a8ff60525ad8e338133c2d6a87e9f52f1c33d95e",
+      "comparison_pass": true
+    },
+    {
+      "index": 1023,
+      "metric": "raw",
+      "historical_status": "PASS",
+      "replay_status": "PASS",
+      "reference_sha256": "96079b5cd2926dc745feca7396106cb26ac85c0d450f669a41da2d647181e051",
+      "replay_sha256": "058e60dff69e39edd6a09afade17f207c4eeccba75ac78ea73c18259601f1933",
+      "comparison_pass": true
+    }
+  ],
+  "gpu": "NVIDIA H200",
+  "torch": "2.8.0a0+5228986c39.nv25.06",
+  "status": "PASS"
+}

@@ -1,0 +1,49 @@
+{
+  "resubmitted_archives": {
+    "E6_base": {
+      "archive": "DECOUPLING_E5B_Full_Production_v1.0_diagnostics.tar.gz",
+      "bytes": 41843978,
+      "sha256": "7fd028d308a4ff7e3a51d7ee2585ac5526c16f60bf1b666f3874839f5da6ba31"
+    },
+    "E6_followup": {
+      "archive": "E5B1_Fixed_Rays_Complete_20261227T095837Z.tar.gz",
+      "bytes": 48865841,
+      "sha256": "8f1be28828a8bab3755a0f304705211ee7a5c8c2f3886c2a847ae8bb7c354da6"
+    }
+  },
+  "summary_replays": {
+    "E6 quarter": {
+      "byte_identical_summary": true,
+      "sha256": "32f2eae68552024423e6e4b49b553bb5e935cc5ff7c1381a39573a13039d5a50"
+    },
+    "E6 full": {
+      "byte_identical_summary": true,
+      "sha256": "b3e4764d39f1b089f2196d94f5e109a4c514798ef72cf24efe71961b9108fcac"
+    },
+    "E4 six": {
+      "byte_identical_summary": true,
+      "sha256": "240712e27e91779f4642a8d4aa3d5785283a721d632227dee7064d2683aa0595"
+    },
+    "E4 eleven": {
+      "byte_identical_summary": true,
+      "sha256": "efc50ff12cef8d5cb3cf0f7d69d922aa7fb8af33a42978e7eb1e7b4ec7a2bfaf"
+    },
+    "E5 original": {
+      "byte_identical_summary": true,
+      "sha256": "6acf9a23b18a3470d0f5cb1996029b92b75a84d36ae410b1711207cd888bd6ce"
+    },
+    "E5 supplementary": {
+      "byte_identical_summary": true,
+      "sha256": "a957c53896eb06debb917852acc554fca41bbbdcc93c8bc8cfec5b99abbd1cc5"
+    },
+    "Mechanism and benchmark": {
+      "byte_identical_summary": true,
+      "sha256": "3274f8671c79e1c97826308448a52cccd3e02a575837fc5c5845fc7397425cad"
+    }
+  },
+  "execution_scope": "The single integrated invocation reached E5 output generation before the execution limit. The E5 summary was complete and matched exactly; supplementary E5 and raw mechanism/benchmark replay were then executed separately. The earlier steps in the integrated invocation completed their assertions. A single uninterrupted end-to-end invocation has not been verified. No new GPU execution.",
+  "verified_input_files_before_report": 18495,
+  "included_comparisons": 247808,
+  "mechanism_paths": 22,
+  "benchmark_pairs": 4352
+}

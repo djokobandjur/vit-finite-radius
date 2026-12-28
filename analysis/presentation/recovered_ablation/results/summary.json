@@ -1,0 +1,20 @@
+{
+  "training_n": 5615,
+  "variants": 13,
+  "evaluations": 65,
+  "reference_sha256": {
+    "ablation_all_panels.csv": "51b5c01f74e6633f57c193f10c7f36fe267139040ca9244e9f2969a6955213f3",
+    "rules_all_panels.csv": "545465ccca17ac1477970ac8d67deee2111bf922195665620057ad9b6b78aa91"
+  },
+  "checks": {
+    "ablation": {
+      "total": 312,
+      "match": 312
+    },
+    "rules": {
+      "total": 156,
+      "match": 156
+    }
+  },
+  "unmatched": []
+}

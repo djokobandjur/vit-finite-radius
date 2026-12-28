@@ -1,0 +1,7 @@
+# E4 GPU measurement replay evidence
+
+The original-layout runner was executed on NVIDIA H200 GPUs with PyTorch `2.8.0a0+5228986c39.nv25.06`. The 17 job reports and 139 replay cases are preserved byte-for-byte. The 556 historical JSON files were independently recovered from the two original E4 result archives, and the source archive/member identities are in `reference_index.json`. Worker logs are excluded. The pilot repeats one of the 139 cases and is not counted twice.
+
+Run `python verify.py` (Python 3.11+, standard library only, without `-O`) from any directory. This checks coverage, original and replay file identities, stage receipt hashes, stage and result numerical values, and status equality. Five historical REVIEW outcomes were reproduced; this is not a resolution of those numerical limitations. The comparison excludes timing, memory and chain receipt metadata from numerical equality, but verifies the receipts separately. All 21,127 compared floating-point values are numerically equal to the original JSON values. Repeated values in different stage files are counted as comparisons, not independent observations.
+
+This is targeted measurement replay including the adaptive procedure and reference integration, not full evaluation, perturbation regeneration, independent hardware replication or a portable GPU installation test. The original-layout runner is retained for provenance and requires the original experiment environment. The evidence checker does not independently attest to the physical execution environment.
