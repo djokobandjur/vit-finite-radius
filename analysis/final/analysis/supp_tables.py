@@ -300,6 +300,11 @@ def main():
         mean = [100 * t[t.group == k][c].sum() / t[t.group == k].comparisons.sum() for k in ("qkv", "mlp") for c in ("better_constant", "local_GGN", "one_slope", "two_slopes", "kept")]
         rows.append(" & ".join(["Mean", *(v for i in (0, 5) for v in ("%.1f" % mean[i], *("%.2f" % x for x in mean[i + 1:i + 4]), "%.1f" % mean[i + 4], "")), "%.1f" % q["local_GGN"][part], "%.1f" % q["slope"][part]]))
     write("weight_checkpoint", rows)
+    count = "{:,}".format
+    write("two_signs", [" & ".join(["%s, %s" % (name, part), *("%s (%s)" % (count(x[a]), count(x[a + ", both signs right"])) for a in ("local GGN wrong", "wrong")), count(x["kept"]), *(str(x["wrong among as many"][q]) for q in ("margin", "each", "no signs", "difference"))])
+                        for size, part in (("quarter", "1/4"), ("full", "1")) for group, name in (("qkv", "QKV"), ("mlp", "MLP")) for x in [W["two signs"][size][group]]]
+          + [r"\midrule", r"\multicolumn{8}{@{}l}{\itshape As many kept on every checkpoint}\\"]
+          + [" & ".join([name + ", 1", "", "", count(x["kept"]), *(str(x["as many on every checkpoint"][q]["wrong"]) for q in ("margin", "each", "no signs")), str(x["wrong among as many"]["difference"])]) for group, name in (("qkv", "QKV"), ("mlp", "MLP")) for x in [W["two signs"]["full"][group]]])
     write("weight_rise", rise)
 
     # the correction and the score of Zhang and Wang

@@ -219,8 +219,8 @@
      }
     },
     "exponent": {
-     "local_GGN": 2.001223839366616,
-     "slope": 2.9778989130933935
+     "local_GGN": 2.0012238393666144,
+     "slope": 2.9778989130933926
     }
    }
   },
@@ -443,8 +443,8 @@
      }
     },
     "exponent": {
-     "local_GGN": 2.0347253208560363,
-     "slope": 2.9912523478910895
+     "local_GGN": 2.0347253208560345,
+     "slope": 2.991252347891088
     }
    }
   }
@@ -675,8 +675,8 @@
       }
      },
      "exponent": {
-      "local_GGN": 2.033006570272969,
-      "slope": 2.9243018669058243
+      "local_GGN": 2.0330065702729683,
+      "slope": 2.924301866905824
      }
     }
    },
@@ -900,7 +900,7 @@
      },
      "exponent": {
       "local_GGN": 2.0890404426303855,
-      "slope": 2.9400349036725366
+      "slope": 2.940034903672536
      }
     }
    }
@@ -985,8 +985,8 @@
     }
    ],
    "exponents_from_a_sixteenth": {
-    "local_GGN": 2.0478039043553733,
-    "slope": 3.0071428373802394
+    "local_GGN": 2.0478039043553724,
+    "slope": 3.007142837380239
    },
    "growth": {
     "local GGN": [
@@ -1058,7 +1058,7 @@
    ],
    "exponents_from_a_sixteenth": {
     "local_GGN": 2.077147354876664,
-    "slope": 2.9929641064305996
+    "slope": 2.9929641064305987
    },
    "growth": {
     "local GGN": [
@@ -1094,6 +1094,176 @@
    "two_slopes": 29,
    "kept": 24399,
    "wrong_kept": 2
+  }
+ },
+ "two signs": {
+  "quarter": {
+   "qkv": {
+    "pairs": 24576,
+    "wrong": 49,
+    "wrong, both signs right": 41,
+    "both signs right": 24506,
+    "wrong above 0.001": 10,
+    "wrong above 0.001, both signs right": 6,
+    "local GGN wrong": 344,
+    "local GGN wrong, both signs right": 305,
+    "kept": 24457,
+    "wrong among as many": {
+     "margin": 46,
+     "each": 34,
+     "no signs": 20,
+     "difference": 3
+    }
+   },
+   "mlp": {
+    "pairs": 24576,
+    "wrong": 17,
+    "wrong, both signs right": 14,
+    "both signs right": 24522,
+    "wrong above 0.001": 4,
+    "wrong above 0.001, both signs right": 2,
+    "local GGN wrong": 225,
+    "local GGN wrong, both signs right": 202,
+    "kept": 24509,
+    "wrong among as many": {
+     "margin": 17,
+     "each": 14,
+     "no signs": 5,
+     "difference": 0
+    }
+   }
+  },
+  "full": {
+   "qkv": {
+    "pairs": 24576,
+    "wrong": 514,
+    "wrong, both signs right": 460,
+    "both signs right": 24176,
+    "wrong above 0.001": 323,
+    "wrong above 0.001, both signs right": 289,
+    "local GGN wrong": 1886,
+    "local GGN wrong, both signs right": 1649,
+    "kept": 23382,
+    "wrong among as many": {
+     "margin": 451,
+     "each": 400,
+     "no signs": 180,
+     "difference": 27
+    },
+    "points above the check": {
+     "margin": [
+      1.8133607048156701,
+      1.6445225654914406,
+      1.9828790997875219
+     ],
+     "each": [
+      1.595244204943974,
+      1.4420297137771478,
+      1.7446888212066765
+     ],
+     "no signs": [
+      0.6543494996150885,
+      0.5601869571514885,
+      0.7578741864901094
+     ]
+    },
+    "as many on every checkpoint": {
+     "margin": {
+      "wrong": 408,
+      "more than the check on": 12,
+      "fewer on": 0
+     },
+     "each": {
+      "wrong": 337,
+      "more than the check on": 12,
+      "fewer on": 0
+     },
+     "no signs": {
+      "wrong": 123,
+      "more than the check on": 9,
+      "fewer on": 1
+     }
+    },
+    "points above the check, one checkpoint left out, least": {
+     "margin": [
+      1.043582199337992,
+      "swinv2_tiny"
+     ],
+     "each": [
+      0.8826774549466716,
+      "swinv2_tiny"
+     ],
+     "no signs": [
+      0.2436557557925708,
+      "swinv2_tiny"
+     ]
+    }
+   },
+   "mlp": {
+    "pairs": 24576,
+    "wrong": 202,
+    "wrong, both signs right": 179,
+    "both signs right": 24262,
+    "wrong above 0.001": 103,
+    "wrong above 0.001, both signs right": 89,
+    "local GGN wrong": 736,
+    "local GGN wrong, both signs right": 610,
+    "kept": 24094,
+    "wrong among as many": {
+     "margin": 179,
+     "each": 168,
+     "no signs": 72,
+     "difference": 10
+    },
+    "points above the check": {
+     "margin": [
+      0.7014194405246119,
+      0.6007343465786991,
+      0.8078475247007771
+     ],
+     "each": [
+      0.655764920727152,
+      0.5639871402874497,
+      0.7640260019264006
+     ],
+     "no signs": [
+      0.25732547522204696,
+      0.19921951605020477,
+      0.3237320494728978
+     ]
+    },
+    "as many on every checkpoint": {
+     "margin": {
+      "wrong": 135,
+      "more than the check on": 12,
+      "fewer on": 0
+     },
+     "each": {
+      "wrong": 165,
+      "more than the check on": 12,
+      "fewer on": 0
+     },
+     "no signs": {
+      "wrong": 35,
+      "more than the check on": 8,
+      "fewer on": 1
+     }
+    },
+    "points above the check, one checkpoint left out, least": {
+     "margin": [
+      0.5179713539320782,
+      "beit_base"
+     ],
+     "each": [
+      0.5089631564723899,
+      "beit_base"
+     ],
+     "no signs": [
+      0.1085334418667752,
+      "swinv2_tiny"
+     ]
+    }
+   }
   }
  },
  "norm at the full targets over norm at a quarter": [

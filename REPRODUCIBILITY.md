@@ -74,8 +74,6 @@ to its historical counterpart.
 ## Final numerical replay
 See `analysis/final/README.md`. Run `python reproduce.py --mode final --out <new-external-directory>`. The legacy modes remain unchanged. The final snapshot preserves original E7/E8 plans, measurement code and frozen results; it does not claim fresh GPU replication. Manuscript checks are separate and private.
 
-## Final  validation
+## Final validation
 
-The final CPU replay completed 11 analytical and presentation invocations, including manuscript-specific checks confirming 1,145 of 1,145 printed values and rows. Four principal numerical JSON outputs contained 8,928 scalar leaves: 8,891 exact and 37 within floating-point tolerance (maximum absolute difference approximately 4.0e-15). All 33 LaTeX tables matched after accounting for line endings. Nine PDF figures were regenerated but were not pixel-identical.
-
-The integrated final mode completed eight programs and checks numerical JSON outputs and table text, not rendered PDF pixels. The manuscript-specific check is skipped without the private manuscript archive. No fresh GPU execution or independent hardware replication is implied.
+The final CPU replay executes eight analysis and presentation programs and regenerates 54 outputs. Numerical JSON and CSV outputs are compared within the stated tolerances. Generated LaTeX tables are compared after newline normalization. Nine PDF figures are regenerated and checked for a PDF header and end marker; visual equivalence is not tested. Manuscript-specific verification is performed separately using the private source package. No fresh GPU execution or independent hardware replication is implied.

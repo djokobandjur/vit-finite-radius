@@ -130,7 +130,8 @@ def further_rules(data, locked):
 def restoring(data, locked, splits=1000):
     """Which rule tells what a block gives back when it alone gets its old weights again? The locked program answers this for its own rules.
     Added here are the gradient at 1 (end), the GGN term without the gradient (term), the tests of the mean of the gradients at 1/2 and 1 (the rule k2), the loss above the best
-    choice, the shares of the mean loss without the unresolved images, and the agreement of the measured falls between halves of the images."""
+    choice, the shares of the mean loss without the unresolved images, the agreement of the measured falls between halves of the images,
+    and how well a block chosen on one half does on the other."""
     W, out, rng = draws(A8.SEED, A8.IMAGES), {}, np.random.default_rng(A8.SEED)
     centred = lambda v: A8.rankdata(v, axis=-1) - (v.shape[-1] + 1) / 2
     corr = lambda a, b: (centred(a) * centred(b)).sum(-1) / np.sqrt((centred(a) ** 2).sum(-1) * (centred(b) ** 2).sum(-1))
@@ -167,6 +168,12 @@ def restoring(data, locked, splits=1000):
             x["error_of_the_mean"], x["error_of_the_mean, resolved images"] = {r: off(r, everyone) for r in ("end", "term")}, {r: off(r, ok) for r in ("GGN", "m1", "end")}
             a, b = (np.einsum("si,kib->skb", w / w.sum(1, keepdims=True), fall) for w in (side, 1 - side))          # [split, checkpoint, block]
             x["measured_falls_of_two_halves"] = {"rank_correlation": float(corr(a, b).mean()), "same_best_block": 100 * float((a.argmax(-1) == b.argmax(-1)).mean())}
+            chosen = {}          # the block that comes first on one half of the images, judged by the measured falls on the other half
+            for r in ("GGN", "m1", "end", "k2", "fall"):
+                u = [np.einsum("si,kib->skb", w / w.sum(1, keepdims=True), fall if r == "fall" else s[r]).argmax(-1) for w in (side, 1 - side)]
+                q = [(100 * (f == t.argmax(-1)), t.max(-1) - np.take_along_axis(t, f[..., None], -1)[..., 0]) for f, t in zip(u, (b, a))]
+                chosen[r] = {"best_block_of_the_other_half": float(np.mean([v for v, _ in q])), "loss_above_the_best_choice": float(np.mean([v for _, v in q]))}
+            x["block_chosen_on_half_of_the_images"] = chosen
             x["mean_loss_falls_on"] = int((np.stack([d["change"][:, j] for d in D]).mean(1) < 0).sum())
             out[g + "/" + e] = x
     return out

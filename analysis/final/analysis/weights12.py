@@ -140,6 +140,49 @@ def between(s, x, S, X):
             "overlap": {"same_sign": float(100 * (np.sign(x.CE25) == np.sign(s.D)).mean()), "median_ratio": float((x.CE25.abs() / s.D.abs()).median())}}
 
 
+def two_signs(name, resample):
+    """Part of no plan. The slope at mid-ray and local GGN predict the change of the loss on each ray and, by their difference, the order of the two.
+    How often is the order wrong although both signs are right? And what is left of the wrong orders of m1 when as many pairs are kept as by the check,
+    chosen by the largest |m1| (margin), by the smaller of the two reliabilities |c_j / L_j(1/2)| of the single changes (each), by
+    (|c_S| + |c_F|) / |m1| (no signs) or by |c| / |m1| (difference, the check of the paper)?"""
+    t = midray.read(midray.ROOT / "data" / name)
+    t["model"] = pd.Categorical(t.model, list(NAMES))
+    out = {}
+    for g in GROUPS:
+        a, b = (t[(t.group == g) & (t.ray == r)].sort_values(["image_id", "model", "calibration"], kind="stable").reset_index(drop=True) for r in ("S1", "Full"))
+        assert (a[["image_id", "model", "calibration"]].astype(str).to_numpy() == b[["image_id", "model", "calibration"]].astype(str).to_numpy()).all() and len(a) == 24576
+        two = lambda f: np.stack([f(a).to_numpy(), f(b).to_numpy()])
+        D, m, p = two(lambda x: x.CE1 - x.CE0), two(lambda x: x.L50), two(lambda x: x.L0 + x.G0 / 2)
+        c = 4 / 3 * (two(lambda x: (x.L25 + x.L75) / 2) - m)
+        d, m1, whole, P0 = (v[1] - v[0] for v in (D, m, c, p))
+        no = lambda x, y: np.sign(x) != np.sign(y)
+        bad, keep, large = no(m1, d), np.abs(whole) < np.abs(m1), np.abs(d) > 1e-3
+        right, right0 = ~no(m, D).any(0), ~no(p, D).any(0)
+        score = {"margin": -np.abs(m1), "each": np.abs(c / m).max(0), "no signs": np.abs(c).sum(0) / np.abs(m1), "difference": np.abs(whole) / np.abs(m1)}
+        order, k = {q: np.argsort(v, kind="stable") for q, v in score.items()}, int(keep.sum())
+        assert (np.sort(order["difference"][:k]) == np.flatnonzero(keep)).all()
+        out[g] = {"pairs": len(d), "wrong": int(bad.sum()), "wrong, both signs right": int((bad & right).sum()), "both signs right": int(right.sum()), "wrong above 0.001": int((bad & large).sum()), "wrong above 0.001, both signs right": int((bad & right & large).sum()),
+                  "local GGN wrong": int(no(P0, d).sum()), "local GGN wrong, both signs right": int((no(P0, d) & right0).sum()), "kept": k, "wrong among as many": {q: int(bad[o[:k]].sum()) for q, o in order.items()}}
+        if resample:          # images are drawn again; in every draw each score keeps as many pairs as the check does
+            image, n = pd.factorize(a.image_id)[0], a.image_id.nunique()
+            rng, gain = np.random.default_rng(SEED), {q: [] for q in ("margin", "each", "no signs")}
+            K, E = (np.bincount(image, weights=v.astype(float), minlength=n) for v in (keep, keep & bad))
+            for _ in range(100):
+                w = rng.multinomial(n, np.full(n, 1 / n), size=100).astype(float)
+                size, base = w @ K, w @ E
+                for q, v in gain.items():
+                    u = w[:, image[order[q]]]
+                    room = np.clip(size[:, None] - (np.cumsum(u, axis=1) - u), 0, u)
+                    v.append(100 * (room @ bad[order[q]].astype(float) - base) / size)
+            out[g]["points above the check"] = {q: [100 * (out[g]["wrong among as many"][q] - int((keep & bad).sum())) / k, *map(float, np.percentile(np.concatenate(v), [2.5, 97.5]))] for q, v in gain.items()}
+            models = {z: (a.model == z).to_numpy() for z in a.model.cat.categories}
+            among = lambda q, v: int(bad[q][np.argsort(v[q], kind="stable")[:int((keep & q).sum())]].sum())          # wrong among as many as the check keeps in the part q of the pairs
+            own = [int((keep & bad & q).sum()) for q in models.values()]
+            out[g]["as many on every checkpoint"] = {n: {"wrong": sum(x), "more than the check on": sum(i > j for i, j in zip(x, own)), "fewer on": sum(i < j for i, j in zip(x, own))} for n in gain for x in [[among(q, score[n]) for q in models.values()]]}
+            out[g]["points above the check, one checkpoint left out, least"] = {n: min((100 * (among(~q, score[n]) - int((keep & bad & ~q).sum())) / int((keep & ~q).sum()), z) for z, q in models.items()) for n in gain}
+    return out
+
+
 def half():
     """Half the targets: measured with the follow-up, part of no plan."""
     d = midray.read(midray.ROOT / "data/E6_weights_half_contrasts.csv.gz")
@@ -164,6 +207,7 @@ def main():
     out["full"] = {"groups": {g: group(x[x.group == g].reset_index(drop=True)) for g in GROUPS}, "factor": 1.0, "rise": rises(f, x)}
     out["between"] = {g: between(*(v[v.group == g].reset_index(drop=True) for v in (d, x)), out["groups"][g], out["full"]["groups"][g]) for g in GROUPS}
     out["half"] = half()
+    out["two signs"] = {"quarter": two_signs("E6_weights_cases.csv.gz", False), "full": two_signs("E6_weights_full_cases.csv.gz", True)}
     scale = midray.read(midray.ROOT / "data/E6_weights_scales.csv").set_index(["factor", "model", "group"])
     ratio = (scale.loc[1.0] / scale.loc[.25]).to_numpy()
     out["norm at the full targets over norm at a quarter"] = [float(ratio.min()), float(ratio.max())]

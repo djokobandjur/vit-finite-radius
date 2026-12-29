@@ -53,7 +53,8 @@
     "analysis/tables/selector_checkpoint.tex",
     "analysis/tables/filters.tex",
     "analysis/tables/selectors.tex",
-    "analysis/tables/ablation.tex"
+    "analysis/tables/ablation.tex",
+    "analysis/tables/two_signs.tex"
   ],
   "figures": [
     "figures/fig1_midray.pdf",

@@ -3342,6 +3342,28 @@
      "rank_correlation": 0.13682983682983682,
      "same_best_block": 27.200000000000003
     },
+    "block_chosen_on_half_of_the_images": {
+     "GGN": {
+      "best_block_of_the_other_half": 26.720833333333335,
+      "loss_above_the_best_choice": 0.011637441133751111
+     },
+     "m1": {
+      "best_block_of_the_other_half": 25.008333333333333,
+      "loss_above_the_best_choice": 0.03546609858896707
+     },
+     "end": {
+      "best_block_of_the_other_half": 27.470833333333335,
+      "loss_above_the_best_choice": 0.007100424591231356
+     },
+     "k2": {
+      "best_block_of_the_other_half": 27.158333333333335,
+      "loss_above_the_best_choice": 0.006967703460919755
+     },
+     "fall": {
+      "best_block_of_the_other_half": 27.2,
+      "loss_above_the_best_choice": 0.006918950522788769
+     }
+    },
     "mean_loss_falls_on": 1
    }
   },
@@ -4654,6 +4676,28 @@
      "rank_correlation": 0.19808275058275057,
      "same_best_block": 27.591666666666665
     },
+    "block_chosen_on_half_of_the_images": {
+     "GGN": {
+      "best_block_of_the_other_half": 26.095833333333335,
+      "loss_above_the_best_choice": 0.003124936486738938
+     },
+     "m1": {
+      "best_block_of_the_other_half": 26.166666666666668,
+      "loss_above_the_best_choice": 0.0031148018480775972
+     },
+     "end": {
+      "best_block_of_the_other_half": 27.216666666666665,
+      "loss_above_the_best_choice": 0.003065209137282317
+     },
+     "k2": {
+      "best_block_of_the_other_half": 26.7,
+      "loss_above_the_best_choice": 0.003083024763446627
+     },
+     "fall": {
+      "best_block_of_the_other_half": 27.591666666666665,
+      "loss_above_the_best_choice": 0.002987027973553364
+     }
+    },
     "mean_loss_falls_on": 3
    }
   },
@@ -5965,6 +6009,28 @@
      "rank_correlation": 0.22238111888111886,
      "same_best_block": 28.558333333333337
     },
+    "block_chosen_on_half_of_the_images": {
+     "GGN": {
+      "best_block_of_the_other_half": 31.791666666666668,
+      "loss_above_the_best_choice": 0.016564413985688628
+     },
+     "m1": {
+      "best_block_of_the_other_half": 29.008333333333333,
+      "loss_above_the_best_choice": 0.01709402722894659
+     },
+     "end": {
+      "best_block_of_the_other_half": 29.941666666666666,
+      "loss_above_the_best_choice": 0.016001815027047513
+     },
+     "k2": {
+      "best_block_of_the_other_half": 31.133333333333333,
+      "loss_above_the_best_choice": 0.016001385759469917
+     },
+     "fall": {
+      "best_block_of_the_other_half": 28.558333333333334,
+      "loss_above_the_best_choice": 0.016114149094902327
+     }
+    },
     "mean_loss_falls_on": 0
    }
   },
@@ -7196,6 +7262,28 @@
     "measured_falls_of_two_halves": {
      "rank_correlation": 0.11871386946386946,
      "same_best_block": 10.658333333333333
+    },
+    "block_chosen_on_half_of_the_images": {
+     "GGN": {
+      "best_block_of_the_other_half": 10.591666666666667,
+      "loss_above_the_best_choice": 0.006188609355572116
+     },
+     "m1": {
+      "best_block_of_the_other_half": 9.4875,
+      "loss_above_the_best_choice": 0.00635851832589154
+     },
+     "end": {
+      "best_block_of_the_other_half": 12.804166666666667,
+      "loss_above_the_best_choice": 0.005944503913478768
+     },
+     "k2": {
+      "best_block_of_the_other_half": 11.879166666666666,
+      "loss_above_the_best_choice": 0.006123391093055929
+     },
+     "fall": {
+      "best_block_of_the_other_half": 10.658333333333333,
+      "loss_above_the_best_choice": 0.00621783989710985
+     }
     },
     "mean_loss_falls_on": 5
    }
