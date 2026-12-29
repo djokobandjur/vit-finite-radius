@@ -1,0 +1,6 @@
+Creative Commons Attribution 4.0 International
+
+SPDX-License-Identifier: CC-BY-4.0
+
+Official legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+Scope and third-party exclusions: see LICENSING.md.

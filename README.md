@@ -2,7 +2,20 @@
 
 Research code and numerical records for finite-radius positional and weight-space perturbations. The study compares local geometric predictors with finite-radius loss-slope predictors and investigates ordering reliability, mechanistic path decomposition and computational cost.
 
-## Quick start: archived numerical reproduction
+## Quick start: final v5.18 numerical reproduction
+
+Use Python 3.12 in a dedicated virtual environment. From the repository root:
+
+```sh
+python -m pip install -r analysis/final_v518/requirements-replay.txt
+python reproduce.py --mode verify --out ../verification
+python reproduce.py --mode final --out ../final-replay
+```
+
+Use new output directories outside the repository and never use Python -O.
+See `analysis/final_v518/README.md` for scope and expected outputs.
+
+## Earlier E2-E6 numerical reproduction
 
 Use Python 3.11 or newer, without `-O`. For verification, no additional libraries are required. For analysis, create a virtual environment and install the pinned analysis requirements and an appropriate CPU PyTorch build (tested with 2.10.0+cpu).
 
@@ -36,7 +49,7 @@ The targeted GPU replay on the original system comprised 76 jobs, 975 paired cas
 
 ## External inputs and execution
 
-See `portable/README.md` for staging and model binding. `portable/model_sources.csv` links model identities to upstream source pages or identifies locally trained checkpoints; exact byte hashes remain mandatory. `portable/runtime_profiles.json` records historical software versions. `portable/UPSTREAM.md` lists upstream runtime sources. For E6, `registry/E6_Archives.sha256` identifies the 24 external archives. `portable/e6_archives.py` verifies selected or all archives and supports GitHub Release retrieval when a release tag is available. No image pixels or full model checkpoint files are bundled.
+See `portable/README.md` for staging and model binding. `portable/model_sources.csv` links model identities to upstream source pages or identifies locally trained checkpoints; exact byte hashes remain mandatory. `portable/runtime_profiles.json` records historical software versions. `portable/UPSTREAM.md` lists upstream runtime sources. For E6, `registry/E6_Archives.sha256` identifies the 24 external archives. `portable/e6_archives.py` verifies selected or all archives and supports retrieval from GitHub Release v0.22. No image pixels or full model checkpoint files are bundled.
 
 See `REPRODUCIBILITY.md` for the limits of numerical regeneration, exact historical code recovery, and fresh GPU execution, and `LICENSING.md` for licensing status.
 
@@ -85,3 +98,7 @@ or independent hardware replication.
 
 ## Final v5.18 numerical replay (v0.23)
 See `analysis/final_v518/README.md`. Run `python reproduce.py --mode final --out <new-external-directory>`. The legacy modes remain unchanged. The final snapshot preserves original E7/E8 plans, measurement code and frozen results; it does not claim fresh GPU replication. Manuscript-specific checks require the original private archive.
+
+## Licensing
+
+Original research code: MIT. Original research data, results and documentation: CC BY 4.0. See `LICENSING.md` for scope and third-party exclusions.

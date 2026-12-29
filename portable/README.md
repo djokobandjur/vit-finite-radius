@@ -59,7 +59,9 @@ The one-image deit_P1 pilot used reconstructed runtime libraries and copied pinn
 
 ```sh
 python portable/e6_archives.py verify --directory /path/to/e6-archives
-python portable/e6_archives.py fetch --directory /path/to/e6-archives --tag ACTUAL_RELEASE_TAG --name FR_E6_augreg_vit_small_qkv.tar.gz
+python portable/e6_archives.py fetch --directory /path/to/e6-archives --tag v0.22 --name FR_E6_augreg_vit_small_qkv.tar.gz
 ```
 
 `fetch` uses an authenticated GitHub CLI session and checks both the expected size and SHA-256 before accepting an asset. Omit `--name` to select all archives. The release tag must be the actual published tag; the tool does not create a release or assume that assets are already online.
+
+All 24 E6 assets are hosted at https://github.com/djokobandjur/vit-finite-radius/releases/tag/v0.22. Their GitHub-reported SHA-256 digests match the original archive manifest.
