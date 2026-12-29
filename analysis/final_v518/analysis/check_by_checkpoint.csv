@@ -1,0 +1,119 @@
+panel,check,checkpoint,comparisons,kept,wrong_kept,wrong_all
+11/E2,one,BEiT-B,1024,293,50,402
+11/E2,one,BEiT v2-B,1024,970,4,26
+11/E2,one,Swin V2-T,1024,764,1,61
+11/E2,one,ViT-B RoPE,1024,831,4,100
+11/E2,one,Betwixt APE,1024,735,9,121
+11/E2,one,Betwixt RoPE,1024,925,3,53
+11/E2,one,Medium APE,1024,856,3,63
+11/E2,one,Medium RoPE,1024,949,1,28
+11/E2,one,Medium-D RoPE,1024,831,9,90
+11/E2,one,RelPos-B,1024,911,5,44
+11/E2,one,RelPos-M,1024,920,2,35
+11/E2,two,BEiT-B,1024,417,68,277
+11/E2,two,BEiT v2-B,1024,985,5,10
+11/E2,two,Swin V2-T,1024,952,1,7
+11/E2,two,ViT-B RoPE,1024,841,12,48
+11/E2,two,Betwixt APE,1024,766,13,83
+11/E2,two,Betwixt RoPE,1024,926,1,17
+11/E2,two,Medium APE,1024,889,4,33
+11/E2,two,Medium RoPE,1024,957,0,15
+11/E2,two,Medium-D RoPE,1024,868,13,57
+11/E2,two,RelPos-B,1024,935,3,16
+11/E2,two,RelPos-M,1024,938,2,14
+11/E2,far,BEiT-B,1024,475,54,189
+11/E2,far,BEiT v2-B,1024,986,6,13
+11/E2,far,Swin V2-T,1024,947,1,8
+11/E2,far,ViT-B RoPE,1024,851,9,30
+11/E2,far,Betwixt APE,1024,769,5,53
+11/E2,far,Betwixt RoPE,1024,918,1,11
+11/E2,far,Medium APE,1024,893,2,14
+11/E2,far,Medium RoPE,1024,959,1,8
+11/E2,far,Medium-D RoPE,1024,878,7,30
+11/E2,far,RelPos-B,1024,953,2,11
+11/E2,far,RelPos-M,1024,941,3,14
+11/E3,one,BEiT-B,1024,328,57,387
+11/E3,one,BEiT v2-B,1024,965,4,34
+11/E3,one,Swin V2-T,1024,752,0,59
+11/E3,one,ViT-B RoPE,1024,826,7,88
+11/E3,one,Betwixt APE,1024,764,8,104
+11/E3,one,Betwixt RoPE,1024,922,1,38
+11/E3,one,Medium APE,1024,871,4,67
+11/E3,one,Medium RoPE,1024,954,2,25
+11/E3,one,Medium-D RoPE,1024,820,7,87
+11/E3,one,RelPos-B,1024,887,1,44
+11/E3,one,RelPos-M,1024,923,3,39
+11/E3,two,BEiT-B,1024,423,64,273
+11/E3,two,BEiT v2-B,1024,971,4,22
+11/E3,two,Swin V2-T,1024,952,1,5
+11/E3,two,ViT-B RoPE,1024,858,7,51
+11/E3,two,Betwixt APE,1024,805,10,72
+11/E3,two,Betwixt RoPE,1024,933,1,23
+11/E3,two,Medium APE,1024,882,4,29
+11/E3,two,Medium RoPE,1024,960,2,7
+11/E3,two,Medium-D RoPE,1024,851,6,63
+11/E3,two,RelPos-B,1024,926,2,19
+11/E3,two,RelPos-M,1024,936,0,17
+11/E3,far,BEiT-B,1024,462,33,172
+11/E3,far,BEiT v2-B,1024,971,5,12
+11/E3,far,Swin V2-T,1024,950,0,4
+11/E3,far,ViT-B RoPE,1024,859,7,35
+11/E3,far,Betwixt APE,1024,817,8,45
+11/E3,far,Betwixt RoPE,1024,943,0,4
+11/E3,far,Medium APE,1024,890,3,28
+11/E3,far,Medium RoPE,1024,961,0,9
+11/E3,far,Medium-D RoPE,1024,852,4,37
+11/E3,far,RelPos-B,1024,937,2,11
+11/E3,far,RelPos-M,1024,948,0,12
+ext/E2,one,AugReg ViT-B,1024,890,6,50
+ext/E2,one,DeiT-B,1024,934,3,30
+ext/E2,one,DINOv2 ALiBi,1024,1014,1,5
+ext/E2,one,DINOv2 APE,1024,802,3,77
+ext/E2,one,MoCo v3 ViT-B,1024,938,3,47
+ext/E2,one,Swin-B,1024,989,0,5
+ext/E2,two,AugReg ViT-B,1024,910,2,30
+ext/E2,two,DeiT-B,1024,950,3,20
+ext/E2,two,DINOv2 ALiBi,1024,1018,0,1
+ext/E2,two,DINOv2 APE,1024,821,3,33
+ext/E2,two,MoCo v3 ViT-B,1024,949,1,14
+ext/E2,two,Swin-B,1024,1002,0,5
+ext/E2,far,AugReg ViT-B,1024,908,2,16
+ext/E2,far,DeiT-B,1024,956,0,8
+ext/E2,far,DINOv2 ALiBi,1024,1015,0,0
+ext/E2,far,DINOv2 APE,1024,842,1,14
+ext/E2,far,MoCo v3 ViT-B,1024,936,0,1
+ext/E2,far,Swin-B,1024,1005,0,3
+new/E4,one,RoPE-Axial-S,2048,1869,6,80
+new/E4,one,RoPE-Mixed-B,2048,1541,9,146
+new/E4,one,Swin-T-RPB,2048,2015,0,8
+new/E4,one,AugReg ViT-L,2048,1727,16,126
+new/E4,one,RelPos-S,2048,1866,3,82
+new/E4,one,AugReg ViT-S,2048,1884,6,50
+new/E4,two,RoPE-Axial-S,2048,1883,4,38
+new/E4,two,RoPE-Mixed-B,2048,1796,5,32
+new/E4,two,Swin-T-RPB,2048,2029,0,5
+new/E4,two,AugReg ViT-L,2048,1774,18,111
+new/E4,two,RelPos-S,2048,1902,4,29
+new/E4,two,AugReg ViT-S,2048,1907,2,37
+11/E4,one,BEiT-B,2048,633,113,779
+11/E4,one,BEiT v2-B,2048,1924,5,49
+11/E4,one,Swin V2-T,2048,1516,3,129
+11/E4,one,ViT-B RoPE,2048,1689,22,163
+11/E4,one,Betwixt APE,2048,1535,17,225
+11/E4,one,Betwixt RoPE,2048,1849,2,86
+11/E4,one,Medium APE,2048,1757,6,105
+11/E4,one,Medium RoPE,2048,1902,3,66
+11/E4,one,Medium-D RoPE,2048,1637,11,173
+11/E4,one,RelPos-B,2048,1778,2,96
+11/E4,one,RelPos-M,2048,1840,3,82
+11/E4,two,BEiT-B,2048,824,128,550
+11/E4,two,BEiT v2-B,2048,1930,7,36
+11/E4,two,Swin V2-T,2048,1888,6,22
+11/E4,two,ViT-B RoPE,2048,1734,22,103
+11/E4,two,Betwixt APE,2048,1591,21,138
+11/E4,two,Betwixt RoPE,2048,1872,4,38
+11/E4,two,Medium APE,2048,1777,4,51
+11/E4,two,Medium RoPE,2048,1914,2,26
+11/E4,two,Medium-D RoPE,2048,1681,10,109
+11/E4,two,RelPos-B,2048,1840,1,36
+11/E4,two,RelPos-M,2048,1872,2,29

@@ -1,0 +1,1538 @@
+[
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        28,
+        12211,
+        1
+      ],
+      "output": [
+        12288,
+        21,
+        12237,
+        1
+      ]
+    },
+    "images": 1024,
+    "job": "augreg_vit_small_mlp",
+    "methods": {
+      "clean": {
+        "median_error": 0.13562218001397888,
+        "n": 4096,
+        "spearman": 0.9758710527753498,
+        "top_absolute": 0.9072265625,
+        "top_positive": 0.917724609375
+      },
+      "ggn": {
+        "median_error": 0.08753347235334774,
+        "n": 4096,
+        "spearman": 0.9793607271634617,
+        "top_absolute": 0.91357421875,
+        "top_positive": 0.924072265625
+      },
+      "hessian": {
+        "median_error": 0.016569437428313273,
+        "n": 4096,
+        "spearman": 0.9932118662587414,
+        "top_absolute": 0.972900390625,
+        "top_positive": 0.977783203125
+      },
+      "ig5": {
+        "median_error": 0.00016110427857605173,
+        "n": 4096,
+        "spearman": 0.999964147180944,
+        "top_absolute": 0.999755859375,
+        "top_positive": 1.0
+      },
+      "m1": {
+        "median_error": 0.004148474440842249,
+        "n": 4096,
+        "spearman": 0.9985505217438811,
+        "top_absolute": 0.990478515625,
+        "top_positive": 0.992919921875
+      },
+      "m2": {
+        "median_error": 0.0010178593935722146,
+        "n": 4096,
+        "spearman": 0.9992505053540209,
+        "top_absolute": 0.9970703125,
+        "top_positive": 0.99853515625
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        63,
+        12158,
+        4
+      ],
+      "output": [
+        12288,
+        50,
+        12145,
+        4
+      ]
+    },
+    "images": 1024,
+    "job": "augreg_vit_small_qkv",
+    "methods": {
+      "clean": {
+        "median_error": 0.11764093005707484,
+        "n": 4096,
+        "spearman": 0.9734398901879373,
+        "top_absolute": 0.90380859375,
+        "top_positive": 0.922607421875
+      },
+      "ggn": {
+        "median_error": 0.0833917426402994,
+        "n": 4096,
+        "spearman": 0.9746776660839163,
+        "top_absolute": 0.90771484375,
+        "top_positive": 0.927978515625
+      },
+      "hessian": {
+        "median_error": 0.014657524163625403,
+        "n": 4096,
+        "spearman": 0.9859235003277973,
+        "top_absolute": 0.96142578125,
+        "top_positive": 0.965576171875
+      },
+      "ig5": {
+        "median_error": 0.00014228721395450006,
+        "n": 4096,
+        "spearman": 0.9998736614947552,
+        "top_absolute": 0.998779296875,
+        "top_positive": 0.999267578125
+      },
+      "m1": {
+        "median_error": 0.0036652426152566204,
+        "n": 4096,
+        "spearman": 0.9956822962194056,
+        "top_absolute": 0.98681640625,
+        "top_positive": 0.987548828125
+      },
+      "m2": {
+        "median_error": 0.000909395558821111,
+        "n": 4096,
+        "spearman": 0.9984856452141608,
+        "top_absolute": 0.9951171875,
+        "top_positive": 0.99462890625
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        64,
+        12138,
+        3
+      ],
+      "output": [
+        12288,
+        106,
+        12016,
+        3
+      ]
+    },
+    "images": 1024,
+    "job": "beit_base_mlp",
+    "methods": {
+      "clean": {
+        "median_error": 0.187968533394616,
+        "n": 4096,
+        "spearman": 0.9329023027753498,
+        "top_absolute": 0.899169921875,
+        "top_positive": 0.8662109375
+      },
+      "ggn": {
+        "median_error": 0.1750693509770631,
+        "n": 4096,
+        "spearman": 0.9336193591564685,
+        "top_absolute": 0.89599609375,
+        "top_positive": 0.864013671875
+      },
+      "hessian": {
+        "median_error": 0.08589923690533569,
+        "n": 4096,
+        "spearman": 0.9448412915209791,
+        "top_absolute": 0.93359375,
+        "top_positive": 0.890380859375
+      },
+      "ig5": {
+        "median_error": 0.0007525072401917557,
+        "n": 4096,
+        "spearman": 0.9992795290646853,
+        "top_absolute": 0.996337890625,
+        "top_positive": 0.997314453125
+      },
+      "m1": {
+        "median_error": 0.02476152844359243,
+        "n": 4096,
+        "spearman": 0.9859217930506994,
+        "top_absolute": 0.962646484375,
+        "top_positive": 0.959228515625
+      },
+      "m2": {
+        "median_error": 0.005184044997189705,
+        "n": 4096,
+        "spearman": 0.9946408571896854,
+        "top_absolute": 0.984130859375,
+        "top_positive": 0.986328125
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        96,
+        12026,
+        4
+      ],
+      "output": [
+        12288,
+        151,
+        11905,
+        11
+      ]
+    },
+    "images": 1024,
+    "job": "beit_base_qkv",
+    "methods": {
+      "clean": {
+        "median_error": 0.2863491312516777,
+        "n": 4096,
+        "spearman": 0.8921478911713288,
+        "top_absolute": 0.88720703125,
+        "top_positive": 0.791259765625
+      },
+      "ggn": {
+        "median_error": 0.27926366608032394,
+        "n": 4096,
+        "spearman": 0.8923971536276225,
+        "top_absolute": 0.89453125,
+        "top_positive": 0.791015625
+      },
+      "hessian": {
+        "median_error": 0.2242355487190134,
+        "n": 4096,
+        "spearman": 0.9141444493006994,
+        "top_absolute": 0.914306640625,
+        "top_positive": 0.83935546875
+      },
+      "ig5": {
+        "median_error": 0.00172283573897256,
+        "n": 4096,
+        "spearman": 0.9989927065122377,
+        "top_absolute": 0.99658203125,
+        "top_positive": 0.9951171875
+      },
+      "m1": {
+        "median_error": 0.05782129481585619,
+        "n": 4096,
+        "spearman": 0.9793948727054197,
+        "top_absolute": 0.965087890625,
+        "top_positive": 0.94921875
+      },
+      "m2": {
+        "median_error": 0.013783562442591008,
+        "n": 4096,
+        "spearman": 0.9926109047202798,
+        "top_absolute": 0.985595703125,
+        "top_positive": 0.980712890625
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        11592,
+        59,
+        11421,
+        3
+      ],
+      "output": [
+        11472,
+        78,
+        11260,
+        6
+      ]
+    },
+    "images": 1024,
+    "job": "beitv2_base_mlp",
+    "methods": {
+      "clean": {
+        "median_error": 0.18580318260335318,
+        "n": 3969,
+        "spearman": 0.9341328865138391,
+        "top_absolute": 0.8966994205089444,
+        "top_positive": 0.8526077097505669
+      },
+      "ggn": {
+        "median_error": 0.12767672186037682,
+        "n": 3969,
+        "spearman": 0.93459098221003,
+        "top_absolute": 0.8936759889140842,
+        "top_positive": 0.8528596623834719
+      },
+      "hessian": {
+        "median_error": 0.06784048840447679,
+        "n": 3969,
+        "spearman": 0.9376831281593188,
+        "top_absolute": 0.9231544469639708,
+        "top_positive": 0.8863693625598388
+      },
+      "ig5": {
+        "median_error": 0.0006648965919288071,
+        "n": 3969,
+        "spearman": 0.9988759036378085,
+        "top_absolute": 0.9967246157722348,
+        "top_positive": 0.9977324263038548
+      },
+      "m1": {
+        "median_error": 0.020059981352958677,
+        "n": 3969,
+        "spearman": 0.983559650226317,
+        "top_absolute": 0.9659863945578231,
+        "top_positive": 0.9622071050642479
+      },
+      "m2": {
+        "median_error": 0.00465264514065208,
+        "n": 3969,
+        "spearman": 0.9933981362552791,
+        "top_absolute": 0.9836230788611741,
+        "top_positive": 0.982615268329554
+      }
+    },
+    "rays": 4096,
+    "unresolved": 127
+  },
+  {
+    "contrasts": {
+      "layer": [
+        11736,
+        47,
+        11641,
+        3
+      ],
+      "output": [
+        10920,
+        79,
+        10706,
+        9
+      ]
+    },
+    "images": 1024,
+    "job": "beitv2_base_qkv",
+    "methods": {
+      "clean": {
+        "median_error": 0.3126416861618016,
+        "n": 3877,
+        "spearman": 0.91156921489653,
+        "top_absolute": 0.9767861748774825,
+        "top_positive": 0.848078411142636
+      },
+      "ggn": {
+        "median_error": 0.30898340190506385,
+        "n": 3877,
+        "spearman": 0.9111128747445489,
+        "top_absolute": 0.9762703120969822,
+        "top_positive": 0.8485942739231365
+      },
+      "hessian": {
+        "median_error": 0.16216504035861493,
+        "n": 3877,
+        "spearman": 0.9312730086524258,
+        "top_absolute": 0.9796234201702347,
+        "top_positive": 0.9004384833634254
+      },
+      "ig5": {
+        "median_error": 0.0016145573864946095,
+        "n": 3877,
+        "spearman": 0.996206785218908,
+        "top_absolute": 0.9984524116584989,
+        "top_positive": 0.9945834408047459
+      },
+      "m1": {
+        "median_error": 0.04850143233308979,
+        "n": 3877,
+        "spearman": 0.9774643720993993,
+        "top_absolute": 0.9876192932679907,
+        "top_positive": 0.9618261542429714
+      },
+      "m2": {
+        "median_error": 0.011368197503570711,
+        "n": 3877,
+        "spearman": 0.9899875723966517,
+        "top_absolute": 0.9938096466339954,
+        "top_positive": 0.9847820479752386
+      }
+    },
+    "rays": 4096,
+    "unresolved": 219
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        48,
+        12141,
+        3
+      ],
+      "output": [
+        12288,
+        36,
+        12167,
+        0
+      ]
+    },
+    "images": 1024,
+    "job": "deit_base_mlp",
+    "methods": {
+      "clean": {
+        "median_error": 0.13207584560088517,
+        "n": 4096,
+        "spearman": 0.9686731725305945,
+        "top_absolute": 0.92724609375,
+        "top_positive": 0.93017578125
+      },
+      "ggn": {
+        "median_error": 0.10359131322215161,
+        "n": 4096,
+        "spearman": 0.9711094569493008,
+        "top_absolute": 0.933349609375,
+        "top_positive": 0.935546875
+      },
+      "hessian": {
+        "median_error": 0.03483197447479211,
+        "n": 4096,
+        "spearman": 0.9797994973776225,
+        "top_absolute": 0.963623046875,
+        "top_positive": 0.96142578125
+      },
+      "ig5": {
+        "median_error": 0.00035307591024939474,
+        "n": 4096,
+        "spearman": 0.9998634178321678,
+        "top_absolute": 0.999267578125,
+        "top_positive": 0.99951171875
+      },
+      "m1": {
+        "median_error": 0.009991521473422485,
+        "n": 4096,
+        "spearman": 0.9954586429195805,
+        "top_absolute": 0.987548828125,
+        "top_positive": 0.988037109375
+      },
+      "m2": {
+        "median_error": 0.0025033400341062965,
+        "n": 4096,
+        "spearman": 0.998482230659965,
+        "top_absolute": 0.996337890625,
+        "top_positive": 0.9970703125
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        54,
+        12132,
+        2
+      ],
+      "output": [
+        12288,
+        98,
+        11999,
+        5
+      ]
+    },
+    "images": 1024,
+    "job": "deit_base_qkv",
+    "methods": {
+      "clean": {
+        "median_error": 0.08903390313545617,
+        "n": 4096,
+        "spearman": 0.9764583560970281,
+        "top_absolute": 0.899658203125,
+        "top_positive": 0.900146484375
+      },
+      "ggn": {
+        "median_error": 0.06795740986858748,
+        "n": 4096,
+        "spearman": 0.977175412478147,
+        "top_absolute": 0.901123046875,
+        "top_positive": 0.90185546875
+      },
+      "hessian": {
+        "median_error": 0.028096962480280097,
+        "n": 4096,
+        "spearman": 0.9753417968750001,
+        "top_absolute": 0.92578125,
+        "top_positive": 0.9326171875
+      },
+      "ig5": {
+        "median_error": 0.0002396765380189416,
+        "n": 4096,
+        "spearman": 0.9997848830856644,
+        "top_absolute": 0.99951171875,
+        "top_positive": 0.999267578125
+      },
+      "m1": {
+        "median_error": 0.007447040262668156,
+        "n": 4096,
+        "spearman": 0.9952520623907344,
+        "top_absolute": 0.9794921875,
+        "top_positive": 0.980224609375
+      },
+      "m2": {
+        "median_error": 0.0018241799816314378,
+        "n": 4096,
+        "spearman": 0.9985436926354896,
+        "top_absolute": 0.991943359375,
+        "top_positive": 0.99267578125
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        94,
+        12089,
+        0
+      ],
+      "output": [
+        12287,
+        13,
+        12250,
+        0
+      ]
+    },
+    "images": 1024,
+    "job": "dinov2_small_reg4_mlp",
+    "methods": {
+      "clean": {
+        "median_error": 0.18573763094503215,
+        "n": 4096,
+        "spearman": 0.9624023437500001,
+        "top_absolute": 0.849365234375,
+        "top_positive": 0.87548828125
+      },
+      "ggn": {
+        "median_error": 0.11525307733882384,
+        "n": 4096,
+        "spearman": 0.9675412478146854,
+        "top_absolute": 0.868408203125,
+        "top_positive": 0.888427734375
+      },
+      "hessian": {
+        "median_error": 0.029538885201741014,
+        "n": 4096,
+        "spearman": 0.9923616422639862,
+        "top_absolute": 0.9609375,
+        "top_positive": 0.970458984375
+      },
+      "ig5": {
+        "median_error": 0.00030621673622192,
+        "n": 4096,
+        "spearman": 0.9999573180725524,
+        "top_absolute": 0.99951171875,
+        "top_positive": 0.999755859375
+      },
+      "m1": {
+        "median_error": 0.007913019067488251,
+        "n": 4096,
+        "spearman": 0.9985146689248252,
+        "top_absolute": 0.98876953125,
+        "top_positive": 0.9921875
+      },
+      "m2": {
+        "median_error": 0.0019223455477978837,
+        "n": 4096,
+        "spearman": 0.9996483009178322,
+        "top_absolute": 0.9970703125,
+        "top_positive": 0.997802734375
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        129,
+        12044,
+        1
+      ],
+      "output": [
+        12288,
+        15,
+        12250,
+        0
+      ]
+    },
+    "images": 1024,
+    "job": "dinov2_small_reg4_qkv",
+    "methods": {
+      "clean": {
+        "median_error": 0.1850477435604288,
+        "n": 4096,
+        "spearman": 0.953910347465035,
+        "top_absolute": 0.876953125,
+        "top_positive": 0.892578125
+      },
+      "ggn": {
+        "median_error": 0.1241971561641027,
+        "n": 4096,
+        "spearman": 0.9627779447115387,
+        "top_absolute": 0.896484375,
+        "top_positive": 0.90625
+      },
+      "hessian": {
+        "median_error": 0.02846176956828268,
+        "n": 4096,
+        "spearman": 0.9923616422639862,
+        "top_absolute": 0.974853515625,
+        "top_positive": 0.975341796875
+      },
+      "ig5": {
+        "median_error": 0.0002958869669443492,
+        "n": 4096,
+        "spearman": 0.9999265870847902,
+        "top_absolute": 0.99951171875,
+        "top_positive": 0.999755859375
+      },
+      "m1": {
+        "median_error": 0.007538025387991724,
+        "n": 4096,
+        "spearman": 0.9985317416958044,
+        "top_absolute": 0.992919921875,
+        "top_positive": 0.994384765625
+      },
+      "m2": {
+        "median_error": 0.0018587023350583498,
+        "n": 4096,
+        "spearman": 0.9996602518575175,
+        "top_absolute": 0.9990234375,
+        "top_positive": 0.9990234375
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        170,
+        11795,
+        12
+      ],
+      "output": [
+        12288,
+        190,
+        11868,
+        8
+      ]
+    },
+    "images": 1024,
+    "job": "medium_reg1_mlp",
+    "methods": {
+      "clean": {
+        "median_error": 0.1285455815723793,
+        "n": 4096,
+        "spearman": 0.9737045181381121,
+        "top_absolute": 0.9658203125,
+        "top_positive": 0.9677734375
+      },
+      "ggn": {
+        "median_error": 0.05543832485513843,
+        "n": 4096,
+        "spearman": 0.975519353693182,
+        "top_absolute": 0.971435546875,
+        "top_positive": 0.9716796875
+      },
+      "hessian": {
+        "median_error": 0.03253020353267237,
+        "n": 4096,
+        "spearman": 0.9657793378496504,
+        "top_absolute": 0.9814453125,
+        "top_positive": 0.984375
+      },
+      "ig5": {
+        "median_error": 0.0002938615281618182,
+        "n": 4096,
+        "spearman": 0.9996551300262237,
+        "top_absolute": 0.999267578125,
+        "top_positive": 0.99951171875
+      },
+      "m1": {
+        "median_error": 0.009157982078068816,
+        "n": 4096,
+        "spearman": 0.9924965171547203,
+        "top_absolute": 0.994384765625,
+        "top_positive": 0.99462890625
+      },
+      "m2": {
+        "median_error": 0.002101337336970835,
+        "n": 4096,
+        "spearman": 0.9975842029064685,
+        "top_absolute": 0.998046875,
+        "top_positive": 0.998046875
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        295,
+        11532,
+        15
+      ],
+      "output": [
+        12288,
+        47,
+        12203,
+        0
+      ]
+    },
+    "images": 1024,
+    "job": "medium_reg1_qkv",
+    "methods": {
+      "clean": {
+        "median_error": 0.19377617028678487,
+        "n": 4096,
+        "spearman": 0.9580539089816436,
+        "top_absolute": 0.976318359375,
+        "top_positive": 0.9775390625
+      },
+      "ggn": {
+        "median_error": 0.060252936480661545,
+        "n": 4096,
+        "spearman": 0.9632901278409093,
+        "top_absolute": 0.983642578125,
+        "top_positive": 0.98486328125
+      },
+      "hessian": {
+        "median_error": 0.025185172786176446,
+        "n": 4096,
+        "spearman": 0.9815545782342658,
+        "top_absolute": 0.990234375,
+        "top_positive": 0.991455078125
+      },
+      "ig5": {
+        "median_error": 0.00023715234233957842,
+        "n": 4096,
+        "spearman": 0.9998890269886364,
+        "top_absolute": 1.0,
+        "top_positive": 1.0
+      },
+      "m1": {
+        "median_error": 0.0061259216395860225,
+        "n": 4096,
+        "spearman": 0.9955337631118881,
+        "top_absolute": 0.9970703125,
+        "top_positive": 0.998291015625
+      },
+      "m2": {
+        "median_error": 0.0015075297114204348,
+        "n": 4096,
+        "spearman": 0.9989329518138113,
+        "top_absolute": 1.0,
+        "top_positive": 0.999755859375
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        48,
+        12167,
+        2
+      ],
+      "output": [
+        12288,
+        32,
+        12219,
+        0
+      ]
+    },
+    "images": 1024,
+    "job": "moco_v3_base_mlp",
+    "methods": {
+      "clean": {
+        "median_error": 0.19474041845409054,
+        "n": 4096,
+        "spearman": 0.9552317799388114,
+        "top_absolute": 0.86376953125,
+        "top_positive": 0.883544921875
+      },
+      "ggn": {
+        "median_error": 0.130209034189465,
+        "n": 4096,
+        "spearman": 0.9599506938374127,
+        "top_absolute": 0.879150390625,
+        "top_positive": 0.8935546875
+      },
+      "hessian": {
+        "median_error": 0.03861876090581927,
+        "n": 4096,
+        "spearman": 0.9829989346590909,
+        "top_absolute": 0.94970703125,
+        "top_positive": 0.95703125
+      },
+      "ig5": {
+        "median_error": 0.00035673420545709734,
+        "n": 4096,
+        "spearman": 0.9999539035183567,
+        "top_absolute": 0.999755859375,
+        "top_positive": 0.999755859375
+      },
+      "m1": {
+        "median_error": 0.009020444762129796,
+        "n": 4096,
+        "spearman": 0.9982244318181819,
+        "top_absolute": 0.988525390625,
+        "top_positive": 0.990478515625
+      },
+      "m2": {
+        "median_error": 0.0022519725449617264,
+        "n": 4096,
+        "spearman": 0.9996722027972028,
+        "top_absolute": 0.998046875,
+        "top_positive": 0.998046875
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        24,
+        12249,
+        0
+      ],
+      "output": [
+        12288,
+        33,
+        12220,
+        0
+      ]
+    },
+    "images": 1024,
+    "job": "moco_v3_base_qkv",
+    "methods": {
+      "clean": {
+        "median_error": 0.1698251222184539,
+        "n": 4096,
+        "spearman": 0.9592968067089163,
+        "top_absolute": 0.875732421875,
+        "top_positive": 0.89501953125
+      },
+      "ggn": {
+        "median_error": 0.11442050626124602,
+        "n": 4096,
+        "spearman": 0.9638825529938813,
+        "top_absolute": 0.887451171875,
+        "top_positive": 0.908447265625
+      },
+      "hessian": {
+        "median_error": 0.02532353525812677,
+        "n": 4096,
+        "spearman": 0.9863161740603148,
+        "top_absolute": 0.9541015625,
+        "top_positive": 0.962890625
+      },
+      "ig5": {
+        "median_error": 0.0002463706145894168,
+        "n": 4096,
+        "spearman": 0.9999368307473776,
+        "top_absolute": 0.999755859375,
+        "top_positive": 0.999755859375
+      },
+      "m1": {
+        "median_error": 0.00605854984014287,
+        "n": 4096,
+        "spearman": 0.9985078398164335,
+        "top_absolute": 0.9912109375,
+        "top_positive": 0.99267578125
+      },
+      "m2": {
+        "median_error": 0.0015326305704029023,
+        "n": 4096,
+        "spearman": 0.9996465936407344,
+        "top_absolute": 0.99755859375,
+        "top_positive": 0.99755859375
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        107,
+        11978,
+        1
+      ],
+      "output": [
+        12288,
+        141,
+        11875,
+        5
+      ]
+    },
+    "images": 1024,
+    "job": "own_deit_P1_mlp",
+    "methods": {
+      "clean": {
+        "median_error": 0.11452271669355152,
+        "n": 4096,
+        "spearman": 0.9777712521853148,
+        "top_absolute": 0.958251953125,
+        "top_positive": 0.96240234375
+      },
+      "ggn": {
+        "median_error": 0.05352066983382124,
+        "n": 4096,
+        "spearman": 0.9785497705419581,
+        "top_absolute": 0.9599609375,
+        "top_positive": 0.965087890625
+      },
+      "hessian": {
+        "median_error": 0.030676026509662807,
+        "n": 4096,
+        "spearman": 0.9642922994973777,
+        "top_absolute": 0.944091796875,
+        "top_positive": 0.95849609375
+      },
+      "ig5": {
+        "median_error": 0.00032575165916775054,
+        "n": 4096,
+        "spearman": 0.9993051382211539,
+        "top_absolute": 0.998046875,
+        "top_positive": 0.998779296875
+      },
+      "m1": {
+        "median_error": 0.008403448117813673,
+        "n": 4096,
+        "spearman": 0.9932221099213288,
+        "top_absolute": 0.986328125,
+        "top_positive": 0.989990234375
+      },
+      "m2": {
+        "median_error": 0.0022236530608057735,
+        "n": 4096,
+        "spearman": 0.99644374180507,
+        "top_absolute": 0.9951171875,
+        "top_positive": 0.9970703125
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        195,
+        11782,
+        16
+      ],
+      "output": [
+        12288,
+        278,
+        11577,
+        17
+      ]
+    },
+    "images": 1024,
+    "job": "own_deit_P1_qkv",
+    "methods": {
+      "clean": {
+        "median_error": 0.10832500980825145,
+        "n": 4096,
+        "spearman": 0.9867976262019232,
+        "top_absolute": 0.98291015625,
+        "top_positive": 0.982666015625
+      },
+      "ggn": {
+        "median_error": 0.032858331691695455,
+        "n": 4096,
+        "spearman": 0.9878578452797204,
+        "top_absolute": 0.9873046875,
+        "top_positive": 0.98779296875
+      },
+      "hessian": {
+        "median_error": 0.012963644374397013,
+        "n": 4096,
+        "spearman": 0.9833745356206294,
+        "top_absolute": 0.990478515625,
+        "top_positive": 0.992431640625
+      },
+      "ig5": {
+        "median_error": 0.00013080868917578342,
+        "n": 4096,
+        "spearman": 0.9997968340253497,
+        "top_absolute": 0.999755859375,
+        "top_positive": 1.0
+      },
+      "m1": {
+        "median_error": 0.003464384017292794,
+        "n": 4096,
+        "spearman": 0.9967322716346154,
+        "top_absolute": 0.99755859375,
+        "top_positive": 0.997802734375
+      },
+      "m2": {
+        "median_error": 0.0009013932812881362,
+        "n": 4096,
+        "spearman": 0.9988031987543706,
+        "top_absolute": 0.999267578125,
+        "top_positive": 0.998779296875
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        237,
+        11690,
+        11
+      ],
+      "output": [
+        12288,
+        181,
+        11859,
+        13
+      ]
+    },
+    "images": 1024,
+    "job": "relpos_small_mlp",
+    "methods": {
+      "clean": {
+        "median_error": 0.14514632785278808,
+        "n": 4096,
+        "spearman": 0.9729294143356646,
+        "top_absolute": 0.970947265625,
+        "top_positive": 0.97607421875
+      },
+      "ggn": {
+        "median_error": 0.06606918855235175,
+        "n": 4096,
+        "spearman": 0.9741313374125875,
+        "top_absolute": 0.97900390625,
+        "top_positive": 0.978515625
+      },
+      "hessian": {
+        "median_error": 0.029480160410665264,
+        "n": 4096,
+        "spearman": 0.9697777808129372,
+        "top_absolute": 0.9833984375,
+        "top_positive": 0.983154296875
+      },
+      "ig5": {
+        "median_error": 0.0002837505815380792,
+        "n": 4096,
+        "spearman": 0.9996687882430071,
+        "top_absolute": 1.0,
+        "top_positive": 0.999755859375
+      },
+      "m1": {
+        "median_error": 0.008292599158129448,
+        "n": 4096,
+        "spearman": 0.9928738253933568,
+        "top_absolute": 0.994384765625,
+        "top_positive": 0.9951171875
+      },
+      "m2": {
+        "median_error": 0.001958533728691223,
+        "n": 4096,
+        "spearman": 0.9980588259396853,
+        "top_absolute": 0.999267578125,
+        "top_positive": 0.998779296875
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        176,
+        11899,
+        7
+      ],
+      "output": [
+        12288,
+        156,
+        11890,
+        11
+      ]
+    },
+    "images": 1024,
+    "job": "relpos_small_qkv",
+    "methods": {
+      "clean": {
+        "median_error": 0.1145968992443176,
+        "n": 4096,
+        "spearman": 0.9779573453889862,
+        "top_absolute": 0.984619140625,
+        "top_positive": 0.984619140625
+      },
+      "ggn": {
+        "median_error": 0.04305123950702682,
+        "n": 4096,
+        "spearman": 0.9789526879370631,
+        "top_absolute": 0.991943359375,
+        "top_positive": 0.986328125
+      },
+      "hessian": {
+        "median_error": 0.015823192836110205,
+        "n": 4096,
+        "spearman": 0.9776039390297204,
+        "top_absolute": 0.995849609375,
+        "top_positive": 0.991943359375
+      },
+      "ig5": {
+        "median_error": 0.00015361059630214505,
+        "n": 4096,
+        "spearman": 0.9998907342657342,
+        "top_absolute": 0.999755859375,
+        "top_positive": 1.0
+      },
+      "m1": {
+        "median_error": 0.004240139664978578,
+        "n": 4096,
+        "spearman": 0.9946971973339161,
+        "top_absolute": 0.99853515625,
+        "top_positive": 0.99755859375
+      },
+      "m2": {
+        "median_error": 0.0009960539330252465,
+        "n": 4096,
+        "spearman": 0.9988356370192308,
+        "top_absolute": 0.999267578125,
+        "top_positive": 0.999755859375
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        69,
+        12100,
+        3
+      ],
+      "output": [
+        12288,
+        33,
+        12181,
+        4
+      ]
+    },
+    "images": 1024,
+    "job": "rope_mixed_deit_base_mlp",
+    "methods": {
+      "clean": {
+        "median_error": 0.13014453654663843,
+        "n": 4096,
+        "spearman": 0.9782475824956295,
+        "top_absolute": 0.90869140625,
+        "top_positive": 0.92138671875
+      },
+      "ggn": {
+        "median_error": 0.06881995642546887,
+        "n": 4096,
+        "spearman": 0.979580965909091,
+        "top_absolute": 0.914306640625,
+        "top_positive": 0.92431640625
+      },
+      "hessian": {
+        "median_error": 0.03216927938689647,
+        "n": 4096,
+        "spearman": 0.9806872814685316,
+        "top_absolute": 0.955078125,
+        "top_positive": 0.960693359375
+      },
+      "ig5": {
+        "median_error": 0.0003305006948654175,
+        "n": 4096,
+        "spearman": 0.9997541520979021,
+        "top_absolute": 0.99951171875,
+        "top_positive": 0.999267578125
+      },
+      "m1": {
+        "median_error": 0.009076587294397528,
+        "n": 4096,
+        "spearman": 0.9948440231643357,
+        "top_absolute": 0.985595703125,
+        "top_positive": 0.98583984375
+      },
+      "m2": {
+        "median_error": 0.002255083670916031,
+        "n": 4096,
+        "spearman": 0.9983063811188811,
+        "top_absolute": 0.99609375,
+        "top_positive": 0.99755859375
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        217,
+        11676,
+        12
+      ],
+      "output": [
+        12288,
+        221,
+        11736,
+        19
+      ]
+    },
+    "images": 1024,
+    "job": "rope_mixed_deit_base_qkv",
+    "methods": {
+      "clean": {
+        "median_error": 0.11480533153727743,
+        "n": 4096,
+        "spearman": 0.9884485631555946,
+        "top_absolute": 0.986083984375,
+        "top_positive": 0.989013671875
+      },
+      "ggn": {
+        "median_error": 0.036927547817110384,
+        "n": 4096,
+        "spearman": 0.9893909801136365,
+        "top_absolute": 0.98828125,
+        "top_positive": 0.990966796875
+      },
+      "hessian": {
+        "median_error": 0.014490884797412666,
+        "n": 4096,
+        "spearman": 0.9858944766171329,
+        "top_absolute": 0.994384765625,
+        "top_positive": 0.990478515625
+      },
+      "ig5": {
+        "median_error": 0.00014425476008222287,
+        "n": 4096,
+        "spearman": 0.9998395159527973,
+        "top_absolute": 1.0,
+        "top_positive": 0.999755859375
+      },
+      "m1": {
+        "median_error": 0.003765921055717279,
+        "n": 4096,
+        "spearman": 0.9971710418487763,
+        "top_absolute": 0.999267578125,
+        "top_positive": 0.998046875
+      },
+      "m2": {
+        "median_error": 0.000986626728469068,
+        "n": 4096,
+        "spearman": 0.9989312445367133,
+        "top_absolute": 0.999755859375,
+        "top_positive": 0.9990234375
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        92,
+        12045,
+        4
+      ],
+      "output": [
+        12288,
+        75,
+        12124,
+        7
+      ]
+    },
+    "images": 1024,
+    "job": "swin_tiny_mlp",
+    "methods": {
+      "clean": {
+        "median_error": 0.09775598175076367,
+        "n": 4096,
+        "spearman": 0.9571831976617133,
+        "top_absolute": 0.9248046875,
+        "top_positive": 0.929931640625
+      },
+      "ggn": {
+        "median_error": 0.07077227088540167,
+        "n": 4096,
+        "spearman": 0.958395364401224,
+        "top_absolute": 0.930419921875,
+        "top_positive": 0.933837890625
+      },
+      "hessian": {
+        "median_error": 0.022929251270358962,
+        "n": 4096,
+        "spearman": 0.9589126693618881,
+        "top_absolute": 0.9482421875,
+        "top_positive": 0.9501953125
+      },
+      "ig5": {
+        "median_error": 0.00022386225852055123,
+        "n": 4096,
+        "spearman": 0.9995561079545454,
+        "top_absolute": 0.998291015625,
+        "top_positive": 0.998291015625
+      },
+      "m1": {
+        "median_error": 0.0061107529182445755,
+        "n": 4096,
+        "spearman": 0.9904751010708043,
+        "top_absolute": 0.983154296875,
+        "top_positive": 0.98388671875
+      },
+      "m2": {
+        "median_error": 0.001434694362156771,
+        "n": 4096,
+        "spearman": 0.9968842192963288,
+        "top_absolute": 0.991943359375,
+        "top_positive": 0.991943359375
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        161,
+        11909,
+        9
+      ],
+      "output": [
+        12288,
+        72,
+        12125,
+        8
+      ]
+    },
+    "images": 1024,
+    "job": "swin_tiny_qkv",
+    "methods": {
+      "clean": {
+        "median_error": 0.1214711410427533,
+        "n": 4096,
+        "spearman": 0.9734484265734267,
+        "top_absolute": 0.970703125,
+        "top_positive": 0.961669921875
+      },
+      "ggn": {
+        "median_error": 0.03753258277291824,
+        "n": 4096,
+        "spearman": 0.9763456758085666,
+        "top_absolute": 0.970458984375,
+        "top_positive": 0.963623046875
+      },
+      "hessian": {
+        "median_error": 0.016253323310488302,
+        "n": 4096,
+        "spearman": 0.9843220744099652,
+        "top_absolute": 0.988037109375,
+        "top_positive": 0.985107421875
+      },
+      "ig5": {
+        "median_error": 0.00016559071982458283,
+        "n": 4096,
+        "spearman": 0.999791712194056,
+        "top_absolute": 1.0,
+        "top_positive": 0.99951171875
+      },
+      "m1": {
+        "median_error": 0.004430276225769172,
+        "n": 4096,
+        "spearman": 0.9960800917832169,
+        "top_absolute": 0.995361328125,
+        "top_positive": 0.994873046875
+      },
+      "m2": {
+        "median_error": 0.001051178951371056,
+        "n": 4096,
+        "spearman": 0.9986444219842657,
+        "top_absolute": 0.99853515625,
+        "top_positive": 0.998046875
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        390,
+        11288,
+        16
+      ],
+      "output": [
+        12288,
+        46,
+        12170,
+        0
+      ]
+    },
+    "images": 1024,
+    "job": "swinv2_tiny_mlp",
+    "methods": {
+      "clean": {
+        "median_error": 0.228894503387584,
+        "n": 4096,
+        "spearman": 0.9394258085664338,
+        "top_absolute": 0.989990234375,
+        "top_positive": 0.978515625
+      },
+      "ggn": {
+        "median_error": 0.05162462896026434,
+        "n": 4096,
+        "spearman": 0.951451868444056,
+        "top_absolute": 0.995361328125,
+        "top_positive": 0.98828125
+      },
+      "hessian": {
+        "median_error": 0.03050098516793802,
+        "n": 4096,
+        "spearman": 0.9624791712194056,
+        "top_absolute": 0.99462890625,
+        "top_positive": 0.9931640625
+      },
+      "ig5": {
+        "median_error": 0.0002740220937556563,
+        "n": 4096,
+        "spearman": 0.9995065969187062,
+        "top_absolute": 1.0,
+        "top_positive": 1.0
+      },
+      "m1": {
+        "median_error": 0.007643645242347216,
+        "n": 4096,
+        "spearman": 0.991439712631119,
+        "top_absolute": 0.999267578125,
+        "top_positive": 0.99951171875
+      },
+      "m2": {
+        "median_error": 0.0017607833778588377,
+        "n": 4096,
+        "spearman": 0.9976354212194056,
+        "top_absolute": 0.999267578125,
+        "top_positive": 0.99951171875
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  },
+  {
+    "contrasts": {
+      "layer": [
+        12288,
+        686,
+        10528,
+        36
+      ],
+      "output": [
+        12288,
+        37,
+        12211,
+        0
+      ]
+    },
+    "images": 1024,
+    "job": "swinv2_tiny_qkv",
+    "methods": {
+      "clean": {
+        "median_error": 0.23615153388804064,
+        "n": 4096,
+        "spearman": 0.9318335473120631,
+        "top_absolute": 0.998779296875,
+        "top_positive": 0.96533203125
+      },
+      "ggn": {
+        "median_error": 0.06305171263296695,
+        "n": 4096,
+        "spearman": 0.960836770651224,
+        "top_absolute": 0.998779296875,
+        "top_positive": 0.9921875
+      },
+      "hessian": {
+        "median_error": 0.02836307789249137,
+        "n": 4096,
+        "spearman": 0.9641454736669582,
+        "top_absolute": 0.99853515625,
+        "top_positive": 0.990478515625
+      },
+      "ig5": {
+        "median_error": 0.0003624022736033844,
+        "n": 4096,
+        "spearman": 0.9998582960008742,
+        "top_absolute": 1.0,
+        "top_positive": 1.0
+      },
+      "m1": {
+        "median_error": 0.008352859067920729,
+        "n": 4096,
+        "spearman": 0.9904921738417833,
+        "top_absolute": 0.999755859375,
+        "top_positive": 0.995849609375
+      },
+      "m2": {
+        "median_error": 0.002091615476665029,
+        "n": 4096,
+        "spearman": 0.9978385871940559,
+        "top_absolute": 1.0,
+        "top_positive": 0.99951171875
+      }
+    },
+    "rays": 4096,
+    "unresolved": 0
+  }
+]

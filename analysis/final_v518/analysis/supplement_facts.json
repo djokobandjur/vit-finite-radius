@@ -1,0 +1,161 @@
+{
+ "later Full rays that had not settled, last change of the displacement in percent": [
+  [
+   "DeiT-L-APE",
+   2.0323309039060633
+  ],
+  [
+   "Swin-B-RoPE",
+   3.244115572989281
+  ],
+  [
+   "Own Swin-B, seed 6",
+   1.0113253990506854
+  ]
+ ],
+ "grid": {
+  "11/E2": {
+   "BEiT v2-B": 16,
+   "BEiT-B": 1024,
+   "Betwixt APE": 64,
+   "Betwixt RoPE": 32,
+   "Medium APE": 64,
+   "Medium RoPE": 32,
+   "Medium-D RoPE": 32,
+   "RelPos-B": 64,
+   "RelPos-M": 64,
+   "Swin V2-T": 128,
+   "ViT-B RoPE": 32
+  },
+  "11/E3": {
+   "BEiT v2-B": 16,
+   "BEiT-B": 1024,
+   "Betwixt APE": 64,
+   "Betwixt RoPE": 32,
+   "Medium APE": 32,
+   "Medium RoPE": 32,
+   "Medium-D RoPE": 32,
+   "RelPos-B": 64,
+   "RelPos-M": 64,
+   "Swin V2-T": 128,
+   "ViT-B RoPE": 32
+  },
+  "11/E4": {
+   "BEiT v2-B": 16,
+   "BEiT-B": 1024,
+   "Betwixt APE": 64,
+   "Betwixt RoPE": 32,
+   "Medium APE": 64,
+   "Medium RoPE": 32,
+   "Medium-D RoPE": 32,
+   "RelPos-B": 64,
+   "RelPos-M": 64,
+   "Swin V2-T": 128,
+   "ViT-B RoPE": 32
+  },
+  "ext/E2": {
+   "AugReg ViT-B": 32,
+   "DINOv2 ALiBi": 16,
+   "DINOv2 APE": 64,
+   "DeiT-B": 32,
+   "MoCo v3 ViT-B": 32,
+   "Swin-B": 32
+  },
+  "new/E4": {
+   "AugReg ViT-L": 16,
+   "AugReg ViT-S": 32,
+   "RelPos-S": 32,
+   "RoPE-Axial-S": 64,
+   "RoPE-Mixed-B": 64,
+   "Swin-T-RPB": 32
+  }
+ },
+ "residual 11/E2": [
+  0.5231470048957572,
+  0.04614856665989509,
+  0.6432637530347519,
+  -0.13029498379239962,
+  0.11766465494562492
+ ],
+ "residual 11/E3": [
+  0.5211742131100576,
+  0.08026397738221125,
+  0.6301983716391667,
+  -0.033607309716520636,
+  0.09290603925289213
+ ],
+ "residual 11/E4": [
+  0.5163435195199103,
+  0.02373311593122392,
+  0.5939314774658438,
+  -0.0825507816230002,
+  0.08537280169862672
+ ],
+ "residual ext/E2": [
+  0.8453852461531374,
+  0.4924967482613553,
+  0.9027659586461687,
+  -0.06906592921247208,
+  0.07727433538286338
+ ],
+ "residual new/E4": [
+  0.7003356568660455,
+  0.5358538105585385,
+  0.8248295941306251,
+  -0.06157469042372527,
+  0.04914886639945012
+ ],
+ "unresolved: n, local GGN wrong, slope wrong, resolved rates": [
+  [
+   "11/E2",
+   33,
+   16,
+   14,
+   14.42436114326418,
+   8.984061971329355
+  ],
+  [
+   "11/E3",
+   34,
+   21,
+   19,
+   14.772929652715938,
+   8.486197684772929
+  ],
+  [
+   "11/E4",
+   52,
+   22,
+   17,
+   14.597793201637302,
+   8.613632318917958
+  ],
+  [
+   "ext/E2",
+   0,
+   0,
+   0,
+   13.216145833333334,
+   3.4830729166666665
+  ],
+  [
+   "new/E4",
+   177,
+   68,
+   49,
+   13.01296342168277,
+   3.6578317232268183
+  ]
+ ],
+ "80 percent per checkpoint: kept, Sel-0, Sel-1/2, floor": [
+  9828.0,
+  689.0,
+  463.0,
+  390.0
+ ],
+ "adaptive rule, 11/E4: accepted, wrong, abstained": [
+  22450,
+  42,
+  26
+ ]
+}

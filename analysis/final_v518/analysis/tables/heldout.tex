@@ -1,0 +1,33 @@
+\multicolumn{4}{@{}l}{\emph{Family of 12 tests}}\\
+Swin-T-RoPE, F0 & raw & 13.87 [12.74, 15.01] & $7.10\times10^{-122}$\\
+Swin-T-RoPE, F1 & raw & 9.70 [8.64, 10.75] & $1.53\times10^{-70}$\\
+Swin-T-RoPE, F2 & raw & 18.78 [17.43, 20.15] & $2.41\times10^{-152}$\\
+Swin-T-RoPE, F3 & raw & 19.99 [18.69, 21.32] & $4.24\times10^{-185}$\\
+Swin-T-RoPE, F4 & raw & 16.50 [15.24, 17.78] & $3.18\times10^{-136}$\\
+Swin-T-RoPE, F0 & centered & 10.43 [9.55, 11.32] & $4.91\times10^{-113}$\\
+Swin-T-RoPE, F1 & centered & 6.99 [6.19, 7.78] & $3.42\times10^{-63}$\\
+Swin-T-RoPE, F2 & centered & 15.81 [14.67, 16.96] & $3.26\times10^{-153}$\\
+Swin-T-RoPE, F3 & centered & 14.96 [13.93, 15.99] & $6.11\times10^{-170}$\\
+Swin-T-RoPE, F4 & centered & 13.48 [12.44, 14.53] & $1.04\times10^{-134}$\\
+RoPE-Axial-S, F0 & raw & 0.08 [$-$0.02, 0.19] & 0.19\\
+RoPE-Axial-S, F0 & centered & 0.09 [$-$0.01, 0.19] & 0.19\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{DeiT-L factorial, family of 8 tests (significance at 0.05 after Holm correction)}}\\
+DeiT-L, axial RoPE & raw & 0.09 [$-$0.03, 0.22] & n.s.\\
+DeiT-L, axial RoPE & centered & 0.10 [$-$0.02, 0.21] & n.s.\\
+DeiT-L, axial RoPE and APE & raw & $-$0.22 [$-$0.46, 0.02] & n.s.\\
+DeiT-L, axial RoPE and APE & centered & $-$0.20 [$-$0.42, 0.02] & n.s.\\
+DeiT-L, mixed RoPE & raw & 13.60 [12.42, 14.77] & sig.\\
+DeiT-L, mixed RoPE & centered & 9.59 [8.62, 10.54] & sig.\\
+DeiT-L, mixed RoPE and APE & raw & 74.96 [73.32, 76.56] & sig.\\
+DeiT-L, mixed RoPE and APE & centered & 69.51 [67.99, 71.03] & sig.\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Non-rotary checkpoints, family of 8 tests}}\\
+DeiT-B & raw & 0.00 [$-$0.07, 0.08] & 1.00\\
+AugReg ViT-B & raw & 0.48 [0.31, 0.65] & $2.63\times10^{-7}$\\
+Swin-B & raw & 2.88 [2.67, 3.10] & $4.28\times10^{-152}$\\
+ViT-B with relative-position MLP & raw & $-$0.65 [$-$0.95, $-$0.35] & $8.90\times10^{-5}$\\
+MoCo v3 ViT-B & raw & $-$0.65 [$-$2.15, 0.97] & 1.00\\
+MoCo v3 ViT-S & raw & $-$0.10 [$-$0.21, 0.01] & 0.37\\
+DINOv2 ALiBi & raw & $-$0.47 [$-$0.56, $-$0.38] & $3.92\times10^{-26}$\\
+DINOv2 APE & raw & 0.54 [$-$1.54, 2.60] & 1.00\\

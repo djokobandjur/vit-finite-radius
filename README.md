@@ -81,3 +81,7 @@ against the bundled archive manifest.
 
 These checks do not constitute fresh GPU measurements
 or independent hardware replication.
+
+
+## Final v5.18 numerical replay (v0.23)
+See `analysis/final_v518/README.md`. Run `python reproduce.py --mode final --out <new-external-directory>`. The legacy modes remain unchanged. The final snapshot preserves original E7/E8 plans, measurement code and frozen results; it does not claim fresh GPU replication. Manuscript-specific checks require the original private archive.

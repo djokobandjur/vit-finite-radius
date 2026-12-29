@@ -1,0 +1,46 @@
+BEiT-B & \texttt{beit\_base\_patch16\_224.in22k\_ft\_in22k\_in1k} & relative-position bias & 105,408 & \texttt{045f8d321781}$^*$\\
+BEiT v2-B & \texttt{beitv2\_base\_patch16\_224.in1k\_ft\_in1k} & relative-position bias & 105,408 & \texttt{f2a8bd0cdb68}$^*$\\
+Swin V2-T & \texttt{swinv2\_tiny\_window8\_256.ms\_in1k} & relative-position bias & 31,050 & \texttt{c47f52b4556f}$^*$\\
+RelPos-B & \texttt{vit\_relpos\_base\_patch16\_224.sw\_in1k} & relative-position bias & 104,976 & \texttt{5089d69014c6}$^*$\\
+RelPos-M & \texttt{vit\_relpos\_medium\_patch16\_224.sw\_in1k} & relative-position bias & 69,984 & \texttt{84860839614d}$^*$\\
+ViT-B RoPE & \texttt{vit\_base\_patch16\_rope\_reg1\_gap\_256.sbb\_in1k} & rotary phase scales & 2 & \texttt{80b312781474}$^*$\\
+Medium RoPE & \texttt{vit\_medium\_patch16\_rope\_reg1\_gap\_256.sbb\_in1k} & rotary phase scales & 2 & \texttt{a7418535e21a}$^*$\\
+Medium-D RoPE & \texttt{vit\_mediumd\_patch16\_rope\_reg1\_gap\_256.sbb\_in1k} & rotary phase scales & 2 & \texttt{def8b495e375}$^*$\\
+Betwixt RoPE & \texttt{vit\_betwixt\_patch16\_rope\_reg4\_gap\_256.sbb\_in1k} & rotary phase scales & 2 & \texttt{9b637d5f99e1}$^*$\\
+Medium APE & \texttt{vit\_medium\_patch16\_reg1\_gap\_256.sbb\_in1k} & position embedding & 131,072 & \texttt{174643dd773f}$^*$\\
+Betwixt APE & \texttt{vit\_betwixt\_patch16\_reg4\_gap\_256.sbb\_in1k} & position embedding & 163,840 & \texttt{e6fb40cf6b9f}$^*$\\
+\midrule
+AugReg ViT-B & \texttt{vit\_base\_patch16\_224.augreg\_in1k} & position embedding & 151,296 & \texttt{678a1ce471be}$^*$\\
+DeiT-B & \texttt{deit\_base\_patch16\_224.fb\_in1k} & position embedding & 151,296 & \texttt{cd2da27b74ed}$^*$\\
+Swin-B & \texttt{swin\_base\_patch4\_window7\_224.ms\_in1k} & relative-position bias & 63,544 & \texttt{6544e4649808}$^*$\\
+MoCo v3 ViT-B & MoCo v3 ViT-B, 300 epochs, linear head & position embedding (sinusoidal) & 151,296 & \texttt{9f583fb48560}\\
+DINOv2 APE & \texttt{dinov2\_vits14\_reg4\_pretrain} & position embedding & 525,696 & \texttt{f433177089a6}$^*$\\
+DINOv2 ALiBi & \texttt{alibi\_dv2\_vits14\_reg4} & ALiBi slopes & 72 & \texttt{fbea36b47b55}$^*$\\
+\midrule
+AugReg ViT-S & \texttt{vit\_small\_patch16\_224.augreg\_in1k} & position embedding & 75,648 & \texttt{c20a91d93f47}$^*$\\
+AugReg ViT-L & \texttt{vit\_large\_patch16\_224.augreg\_in21k\_ft\_in1k} & position embedding & 201,728 & \texttt{109390825a5b}$^*$\\
+RelPos-S & \texttt{vit\_relpos\_small\_patch16\_224.sw\_in1k} & relative-position bias & 52,488 & \texttt{9f654e79425b}$^*$\\
+Swin-T-RPB & \texttt{swin\_tiny\_patch4\_window7\_224.ms\_in1k} & relative-position bias & 23,322 & \texttt{fb01861f7931}$^*$\\
+RoPE-Axial-S & \texttt{rope\_axial\_deit\_small\_patch16\_LS} & rotary phase scales & 2 & \texttt{baf490724098}$^*$\\
+RoPE-Mixed-B & \texttt{rope\_mixed\_deit\_base\_patch16\_LS} & rotary frequencies & 9,216 & \texttt{207849ddddb3}$^*$\\
+\midrule
+DeiT-L-APE & \texttt{deit\_large\_patch16\_LS} & position embedding & 200,704 & \texttt{0b496efd7c1f}$^*$\\
+RoPE-Axial-L & \texttt{rope\_axial\_deit\_large\_patch16\_LS} & rotary phase scales & 2 & \texttt{75309083eaeb}$^*$\\
+RoPE-Axial-L+APE & \texttt{rope\_axial\_ape\_deit\_large\_patch16\_LS} & rotary phase scales & 2 & \texttt{5a9a22934261}$^*$\\
+RoPE-Mixed-L & \texttt{rope\_mixed\_deit\_large\_patch16\_LS} & rotary frequencies & 24,576 & \texttt{595764dc713c}$^*$\\
+RoPE-Mixed-B+APE & \texttt{rope\_mixed\_ape\_deit\_base\_patch16\_LS} & position embedding & 150,528 & \texttt{67dbbc6460f1}$^*$\\
+Swin-B-RoPE & \texttt{swin\_rope\_mixed\_base\_patch4\_window7\_224} & rotary frequencies & 12,032 & \texttt{4d3b19ee1500}$^*$\\
+\midrule
+Own DeiT-B, seed 1 & \texttt{deit-rope-mixed-ape-base-seed-1} & rotary frequencies & 9,216 & \texttt{f38972d2b7d5}$^*$\\
+Own DeiT-B, seed 2 & \texttt{deit-rope-mixed-ape-base-seed-2} & rotary frequencies & 9,216 & \texttt{3a3def57d1a6}$^*$\\
+Own DeiT-B, seed 3 & \texttt{deit-rope-mixed-ape-base-seed-3} & rotary frequencies & 9,216 & \texttt{1c6e4a338d56}$^*$\\
+Own DeiT-B, seed 4 & \texttt{deit-rope-mixed-ape-base-seed-4} & rotary frequencies & 9,216 & \texttt{ec455ec71bab}$^*$\\
+Own DeiT-B, seed 5 & \texttt{deit-rope-mixed-ape-base-seed-5} & rotary frequencies & 9,216 & \texttt{3c256b4ce997}$^*$\\
+Own DeiT-B, seed 6 & \texttt{deit-rope-mixed-ape-base-seed-6} & rotary frequencies & 9,216 & \texttt{45f261aa6bbf}$^*$\\
+\midrule
+Own Swin-B, seed 1 & \texttt{swin-rope-mixed-base-seed-1} & rotary frequencies & 12,032 & \texttt{cc5e2ae343d2}$^*$\\
+Own Swin-B, seed 2 & \texttt{swin-rope-mixed-base-seed-2} & rotary frequencies & 12,032 & \texttt{267a8c7e3f22}$^*$\\
+Own Swin-B, seed 3 & \texttt{swin-rope-mixed-base-seed-3} & rotary frequencies & 12,032 & \texttt{fd72709c3b46}$^*$\\
+Own Swin-B, seed 4 & \texttt{swin-rope-mixed-base-seed-4} & rotary frequencies & 12,032 & \texttt{ebd91dfb6f64}$^*$\\
+Own Swin-B, seed 5 & \texttt{swin-rope-mixed-base-seed-5} & rotary frequencies & 12,032 & \texttt{bbd923c043a2}$^*$\\
+Own Swin-B, seed 6 & \texttt{swin-rope-mixed-base-seed-6} & rotary frequencies & 12,032 & \texttt{60bae278ea7d}$^*$\\

@@ -1,0 +1,37 @@
+panel,check,checkpoint,comparisons,kept,wrong_kept,wrong_all
+later/E5,one,DeiT-L-APE,2048,1781,12,118
+later/E5,one,RoPE-Axial-L,2048,1631,19,168
+later/E5,one,RoPE-Axial-L+APE,2048,1693,6,140
+later/E5,one,RoPE-Mixed-L,2048,1217,4,325
+later/E5,one,RoPE-Mixed-B+APE,2048,1594,16,193
+later/E5,one,Swin-B-RoPE,2048,2038,0,4
+later/E5,one,"Own DeiT-B, seed 1",2048,1645,13,187
+later/E5,one,"Own DeiT-B, seed 2",2048,674,70,581
+later/E5,one,"Own DeiT-B, seed 3",2048,855,12,284
+later/E5,one,"Own DeiT-B, seed 4",2048,1294,55,349
+later/E5,one,"Own DeiT-B, seed 5",2048,1789,32,146
+later/E5,one,"Own DeiT-B, seed 6",2048,1179,27,301
+later/E5,one,"Own Swin-B, seed 1",2048,2031,0,8
+later/E5,one,"Own Swin-B, seed 2",2048,2018,0,14
+later/E5,one,"Own Swin-B, seed 3",2048,2033,0,4
+later/E5,one,"Own Swin-B, seed 4",2048,2032,0,6
+later/E5,one,"Own Swin-B, seed 5",2048,1970,1,25
+later/E5,one,"Own Swin-B, seed 6",2048,2029,0,4
+later/E5,two,DeiT-L-APE,2048,1824,10,55
+later/E5,two,RoPE-Axial-L,2048,1712,17,99
+later/E5,two,RoPE-Axial-L+APE,2048,1741,9,74
+later/E5,two,RoPE-Mixed-L,2048,1566,0,39
+later/E5,two,RoPE-Mixed-B+APE,2048,1675,14,102
+later/E5,two,Swin-B-RoPE,2048,2041,0,0
+later/E5,two,"Own DeiT-B, seed 1",2048,1755,1,48
+later/E5,two,"Own DeiT-B, seed 2",2048,1399,40,146
+later/E5,two,"Own DeiT-B, seed 3",2048,1594,7,66
+later/E5,two,"Own DeiT-B, seed 4",2048,1657,14,92
+later/E5,two,"Own DeiT-B, seed 5",2048,1870,0,54
+later/E5,two,"Own DeiT-B, seed 6",2048,1680,17,93
+later/E5,two,"Own Swin-B, seed 1",2048,2035,0,4
+later/E5,two,"Own Swin-B, seed 2",2048,2026,0,1
+later/E5,two,"Own Swin-B, seed 3",2048,2040,1,2
+later/E5,two,"Own Swin-B, seed 4",2048,2034,0,0
+later/E5,two,"Own Swin-B, seed 5",2048,1985,0,15
+later/E5,two,"Own Swin-B, seed 6",2048,2034,0,3

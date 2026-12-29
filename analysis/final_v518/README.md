@@ -1,0 +1,3 @@
+# Final numerical source snapshot (v5.18)
+Original analysis, data, figures, locked-test code and results are preserved byte-for-byte. Manuscript and supplement sources and PDFs are intentionally not distributed here. ORIGINAL_SHA256SUMS records the complete upstream inventory, including omitted files; SHA256SUMS verifies the distributed snapshot.
+Run the root reproduce.py with --mode final --out an external new directory. Optional --manuscript-zip supplies the original private source archive for check_numbers.py; without it that manuscript-specific check is skipped explicitly. No GPU execution is performed. Original locked results are retained; the final mode regenerates analytical summaries, tables and figures, not new held-out measurements.

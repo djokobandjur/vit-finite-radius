@@ -16,9 +16,13 @@ F = P / 'followup'
 
 
 def main():
+    if '--mode' in sys.argv and sys.argv[sys.argv.index('--mode')+1] == 'final':
+        args = sys.argv[1:]; i = args.index('--mode'); del args[i:i+2]
+        subprocess.run([sys.executable, '-B', str(ROOT/'analysis/final_v518/replay_final.py'), *args], check=True)
+        return
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--out', type=Path, required=True)
-    ap.add_argument('--mode', choices=['verify', 'locked', 'analysis', 'all'], default='verify')
+    ap.add_argument('--mode', choices=['verify', 'locked', 'analysis', 'all', 'final'], default='verify')
     args = ap.parse_args()
     if sys.flags.optimize:
         ap.error('Do not use Python -O')

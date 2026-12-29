@@ -69,3 +69,7 @@ No fresh GPU execution was performed during these
 Windows checks. Successful replay does not imply that
 every regenerated presentation value is byte-identical
 to its historical counterpart.
+
+
+## Final v5.18 numerical replay (v0.23)
+See `analysis/final_v518/README.md`. Run `python reproduce.py --mode final --out <new-external-directory>`. The legacy modes remain unchanged. The final snapshot preserves original E7/E8 plans, measurement code and frozen results; it does not claim fresh GPU replication. Manuscript-specific checks require the original private archive.
