@@ -10,7 +10,7 @@ Output: parts12_numbers.json and parts12_by_checkpoint.csv next to this file.
 
 The numbers of the two tests are computed again from these tables and compared with the results of the locked programs. Three rules
 are added: Simpson's rule as in loss-change allocation (LCA) and m1 + c (m1c), both with three gradients, and the gradient at 1 alone
-(end). For the edits the program also asks which rule tells best what a restored block gives back. The error of a rule is the sum over the blocks of |estimate - share| relative to the sum of |share|, in percent.
+(end). A fourth one, for the edits only, is the GGN term without the gradient (term). For the edits the program also asks which rule tells best what a restored block gives back. The error of a rule is the sum over the blocks of |estimate - share| relative to the sum of |share|, in percent.
 """
 import json
 import sys
@@ -21,8 +21,8 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-for f in ("E7", "E8"):
-    sys.path.insert(0, str(ROOT / "locked_test" / f))
+for f in (ROOT / "locked_test/E7", ROOT / "locked_test/E8", HERE):
+    sys.path.insert(0, str(f))
 import e7_analysis as A7  # noqa: E402
 import e8_analysis as A8  # noqa: E402
 import result_from_table  # noqa: E402
@@ -106,8 +106,9 @@ def plan_of_the_run(x):
 
 
 def further_rules(data, locked):
-    """Not part of the locked programs: three more rules on the edits, with the resamples of the locked analysis. LCA is Simpson's rule at
-    0, 1/2 and 1, as loss-change allocation takes it, m1c is m1 + c, and end is the gradient at 1, which is 2 k2 - m1."""
+    """Not part of the locked programs: four more rules on the edits, with the resamples of the locked analysis. LCA is Simpson's rule at
+    0, 1/2 and 1, as loss-change allocation takes it, m1c is m1 + c, end is the gradient at 1, which is 2 k2 - m1, and term is local GGN
+    without its gradient, the quadratic model of criteria that take the gradient of a trained network to be zero."""
     W, out = draws(A8.SEED, A8.IMAGES), {}
     assert A7.DRAWS == A8.DRAWS
     for g in GROUPS:
@@ -115,20 +116,20 @@ def further_rules(data, locked):
         for j, e in enumerate(A8.EDITS):
             c, ok = np.stack([d["c"][:, j] for d in D]), np.stack([d["ok"][:, j] for d in D])
             s = {r: np.stack([d["est"][r][:, j] for d in D]) for r in ("start", "GGN", "m1", "m2", "k2")}
-            s.update(LCA=(s["start"] + 3 * s["m1"] + 2 * s["k2"]) / 6, m1c=(4 * s["m2"] - s["m1"]) / 3, end=2 * s["k2"] - s["m1"])
+            s.update(LCA=(s["start"] + 3 * s["m1"] + 2 * s["k2"]) / 6, m1c=(4 * s["m2"] - s["m1"]) / 3, end=2 * s["k2"] - s["m1"], term=s["GGN"] - s["start"])
             err = {r: 100 * np.abs(v - c).sum(-1) / np.abs(c).sum(-1) for r, v in s.items()}
             im = np.broadcast_to(np.arange(A8.IMAGES)[None, :], ok.shape)
-            med = {r: [float(np.median(err[r][ok])), *map(float, np.percentile(A8.weighted_median(err[r][ok], im[ok], W), [2.5, 97.5]))] for r in ("m1", "LCA", "m1c", "end")}
+            med = {r: [float(np.median(err[r][ok])), *map(float, np.percentile(A8.weighted_median(err[r][ok], im[ok], W), [2.5, 97.5]))] for r in ("m1", "LCA", "m1c", "end", "term")}
             assert close(med.pop("m1"), locked[g + "/" + e]["main"]["median_error"]["m1"], 1e-3)
             by = {m: {r: float(np.median(v[k][ok[k]])) for r, v in err.items()} for k, m in enumerate(MODELS)}
             out[g + "/" + e] = {"median_error": med, "by_checkpoint": {m: {r: by[m][r] for r in ("LCA", "m1c", "end")} for m in MODELS},
-                                "tests": {a + " against " + b: ratio(by, a, b) for a, b in (("m1", "LCA"), ("m2", "LCA"), ("LCA", "GGN"), ("m1", "end"))}}
+                                "tests": {a + " against " + b: ratio(by, a, b) for a, b in (("m1", "LCA"), ("m2", "LCA"), ("LCA", "GGN"), ("m1", "end"), ("GGN", "term"))}}
     return out
 
 
 def restoring(data, locked, splits=1000):
     """Which rule tells what a block gives back when it alone gets its old weights again? The locked program answers this for its own rules.
-    Added here are the gradient at 1 (end), the tests of the mean of the gradients at 1/2 and 1 (the rule k2), the loss above the best
+    Added here are the gradient at 1 (end), the GGN term without the gradient (term), the tests of the mean of the gradients at 1/2 and 1 (the rule k2), the loss above the best
     choice, the shares of the mean loss without the unresolved images, and the agreement of the measured falls between halves of the images."""
     W, out, rng = draws(A8.SEED, A8.IMAGES), {}, np.random.default_rng(A8.SEED)
     centred = lambda v: A8.rankdata(v, axis=-1) - (v.shape[-1] + 1) / 2
@@ -142,11 +143,11 @@ def restoring(data, locked, splits=1000):
         for j, e in enumerate(A8.EDITS):
             c, ok, fall = (np.stack([d[k][:, j] for d in D]) for k in ("c", "ok", "gain"))
             s = {r: np.stack([d["est"][r][:, j] for d in D]) for r in ("start", "GGN", "Hessian", "m1", "m2", "k2", "k5")}
-            s["end"], s["exact"] = 2 * s["k2"] - s["m1"], c
+            s["end"], s["term"], s["exact"] = 2 * s["k2"] - s["m1"], s["GGN"] - s["start"], c
             rho, first = {r: corr(v, fall) for r, v in s.items()}, {r: v.argmax(-1) for r, v in s.items()}          # [checkpoint, image]
             old, x = locked[g + "/" + e]["main"], {}
             for r in s:          # the locked numbers for its rules
-                if r != "end":
+                if r not in ("end", "term"):
                     assert close(rho[r].mean(), old["restoring_one_block"]["rank_correlation"][r][0]) and close(100 * (first[r] == fall.argmax(-1)).mean(), old["restoring_one_block"]["best_block_named"][r][0], 1e-3), r
             x["rank_correlation"] = {"end": [float(rho["end"].mean()), *pct((W @ rho["end"].sum(0)) / (len(D) * W.sum(1)))]}
             hit = (first["end"] == fall.argmax(-1)).astype(float)
@@ -159,11 +160,11 @@ def restoring(data, locked, splits=1000):
             best = fall.max(-1)
             x["loss_above_the_best_choice"] = {r: float((best - np.take_along_axis(fall, f[..., None], -1)[..., 0]).mean()) for r, f in first.items()}
             drop, mean = fall.mean(1), {r: v.mean(1) for r, v in s.items()}
-            x["one_block_for_the_model"] = {"end": {"rank_correlation": float(corr(mean["end"], drop).mean()), "best_block_named_on": int((mean["end"].argmax(1) == drop.argmax(1)).sum()), "part_of_the_best_drop": float(np.mean([drop[k][mean["end"][k].argmax()] / drop[k].max() for k in range(len(D))]))}}
+            x["one_block_for_the_model"] = {r: {"rank_correlation": float(corr(mean[r], drop).mean()), "best_block_named_on": int((mean[r].argmax(1) == drop.argmax(1)).sum()), "part_of_the_best_drop": float(np.mean([drop[k][mean[r][k].argmax()] / drop[k].max() for k in range(len(D))]))} for r in ("end", "term")}
             off = lambda r, use: float(np.median([100 * np.abs(s[r][k][use[k]].mean(0) - c[k][use[k]].mean(0)).sum() / np.abs(c[k][use[k]].mean(0)).sum() for k in range(len(D))]))
             everyone = np.ones_like(ok)
             assert all(close(off(r, everyone), old["error_of_the_mean"][r], 1e-3) for r in ("GGN", "m1"))
-            x["error_of_the_mean"], x["error_of_the_mean, resolved images"] = {"end": off("end", everyone)}, {r: off(r, ok) for r in ("GGN", "m1", "end")}
+            x["error_of_the_mean"], x["error_of_the_mean, resolved images"] = {r: off(r, everyone) for r in ("end", "term")}, {r: off(r, ok) for r in ("GGN", "m1", "end")}
             a, b = (np.einsum("si,kib->skb", w / w.sum(1, keepdims=True), fall) for w in (side, 1 - side))          # [split, checkpoint, block]
             x["measured_falls_of_two_halves"] = {"rank_correlation": float(corr(a, b).mean()), "same_best_block": 100 * float((a.argmax(-1) == b.argmax(-1)).mean())}
             x["mean_loss_falls_on"] = int((np.stack([d["change"][:, j] for d in D]).mean(1) < 0).sum())

@@ -16,10 +16,6 @@ F = P / 'followup'
 
 
 def main():
-    if '--mode' in sys.argv and sys.argv[sys.argv.index('--mode')+1] == 'final':
-        args = sys.argv[1:]; i = args.index('--mode'); del args[i:i+2]
-        subprocess.run([sys.executable, '-B', str(ROOT/'analysis/final_v518/replay_final.py'), *args], check=True)
-        return
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--out', type=Path, required=True)
     ap.add_argument('--mode', choices=['verify', 'locked', 'analysis', 'all', 'final'], default='verify')
@@ -29,6 +25,13 @@ def main():
     out = args.out.resolve()
     if out == ROOT or ROOT in out.parents:
         ap.error('Choose an output directory outside the repository')
+    if args.mode == 'final':
+        runner = ROOT / 'analysis/final/replay_final.py'
+        cmd = [sys.executable, '-B', str(runner),
+               '--out', str(out)]
+        subprocess.run(cmd, check=True)
+        return
+
     out.mkdir(parents=True, exist_ok=False)
     env = dict(os.environ, OPENBLAS_NUM_THREADS='1', MKL_NUM_THREADS='1',
                OMP_NUM_THREADS='1', PYTHONDONTWRITEBYTECODE='1', MPLBACKEND='Agg')

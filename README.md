@@ -2,18 +2,18 @@
 
 Research code and numerical records for finite-radius positional and weight-space perturbations. The study compares local geometric predictors with finite-radius loss-slope predictors and investigates ordering reliability, mechanistic path decomposition and computational cost.
 
-## Quick start: final v5.18 numerical reproduction
+## Quick start: final numerical reproduction
 
 Use Python 3.12 in a dedicated virtual environment. From the repository root:
 
 ```sh
-python -m pip install -r analysis/final_v518/requirements-replay.txt
+python -m pip install -r analysis/final/requirements-replay.txt
 python reproduce.py --mode verify --out ../verification
 python reproduce.py --mode final --out ../final-replay
 ```
 
 Use new output directories outside the repository and never use Python -O.
-See `analysis/final_v518/README.md` for scope and expected outputs.
+See `analysis/final/README.md` for scope and expected outputs.
 
 ## Earlier E2-E6 numerical reproduction
 
@@ -96,8 +96,8 @@ These checks do not constitute fresh GPU measurements
 or independent hardware replication.
 
 
-## Final v5.18 numerical replay (v0.23)
-See `analysis/final_v518/README.md`. Run `python reproduce.py --mode final --out <new-external-directory>`. The legacy modes remain unchanged. The final snapshot preserves original E7/E8 plans, measurement code and frozen results; it does not claim fresh GPU replication. Manuscript-specific checks require the original private archive.
+## Final numerical replay
+See `analysis/final/README.md`. Run `python reproduce.py --mode final --out <new-external-directory>`. The legacy modes remain unchanged. The final snapshot preserves original E7/E8 plans, measurement code and frozen results; it does not claim fresh GPU replication. Manuscript checks are separate and private.
 
 ## Licensing
 

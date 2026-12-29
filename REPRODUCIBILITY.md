@@ -71,10 +71,10 @@ every regenerated presentation value is byte-identical
 to its historical counterpart.
 
 
-## Final v5.18 numerical replay (v0.23)
-See `analysis/final_v518/README.md`. Run `python reproduce.py --mode final --out <new-external-directory>`. The legacy modes remain unchanged. The final snapshot preserves original E7/E8 plans, measurement code and frozen results; it does not claim fresh GPU replication. Manuscript-specific checks require the original private archive.
+## Final numerical replay
+See `analysis/final/README.md`. Run `python reproduce.py --mode final --out <new-external-directory>`. The legacy modes remain unchanged. The final snapshot preserves original E7/E8 plans, measurement code and frozen results; it does not claim fresh GPU replication. Manuscript checks are separate and private.
 
-## Final v5.18 validation
+## Final  validation
 
 The final CPU replay completed 11 analytical and presentation invocations, including manuscript-specific checks confirming 1,145 of 1,145 printed values and rows. Four principal numerical JSON outputs contained 8,928 scalar leaves: 8,891 exact and 37 within floating-point tolerance (maximum absolute difference approximately 4.0e-15). All 33 LaTeX tables matched after accounting for line endings. Nine PDF figures were regenerated but were not pixel-identical.
 

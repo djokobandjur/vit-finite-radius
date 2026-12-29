@@ -1,0 +1,71 @@
+{
+  "midray": [
+    "analysis/by_checkpoint.csv",
+    "analysis/check_by_checkpoint.csv",
+    "analysis/ablation.csv",
+    "analysis/midray_numbers.json"
+  ],
+  "later18": [
+    "analysis/later18_by_checkpoint.csv",
+    "analysis/later18_check_by_checkpoint.csv",
+    "analysis/later18_numbers.json"
+  ],
+  "weights12": [
+    "analysis/weights12_by_checkpoint.csv",
+    "analysis/weights12_full_by_checkpoint.csv",
+    "analysis/weights12_numbers.json"
+  ],
+  "parts12": [
+    "analysis/parts12_by_checkpoint.csv",
+    "analysis/parts12_numbers.json"
+  ],
+  "extra_rules": [
+    "analysis/extra_numbers.json",
+    "analysis/tables/repairs.tex",
+    "analysis/tables/loss_rules.tex",
+    "analysis/tables/path_sums.tex"
+  ],
+  "supp_tables": [
+    "analysis/supplement_facts.json",
+    "analysis/tables/parts_rules.tex",
+    "analysis/tables/parts_use.tex",
+    "analysis/tables/parts_checkpoint.tex",
+    "analysis/tables/registry.tex",
+    "analysis/tables/rays.tex",
+    "analysis/tables/rules.tex",
+    "analysis/tables/by_checkpoint.tex",
+    "analysis/tables/position.tex",
+    "analysis/tables/radius.tex",
+    "analysis/tables/size.tex",
+    "analysis/tables/residual.tex",
+    "analysis/tables/recalibration.tex",
+    "analysis/tables/leaveout.tex",
+    "analysis/tables/check_variants.tex",
+    "analysis/tables/check_scores.tex",
+    "analysis/tables/check_checkpoint.tex",
+    "analysis/tables/later_rules.tex",
+    "analysis/tables/later_checkpoint.tex",
+    "analysis/tables/weight_rules.tex",
+    "analysis/tables/weight_checkpoint.tex",
+    "analysis/tables/weight_rise.tex",
+    "analysis/tables/second_order.tex",
+    "analysis/tables/weights.tex",
+    "analysis/tables/selector_checkpoint.tex",
+    "analysis/tables/filters.tex",
+    "analysis/tables/selectors.tex",
+    "analysis/tables/ablation.tex"
+  ],
+  "figures": [
+    "figures/fig1_midray.pdf",
+    "figures/fig2_residual.pdf",
+    "figures/fig3_radius.pdf",
+    "figures/fig4_checkpoints.pdf",
+    "figures/fig5_selection.pdf",
+    "figures/figS2_weights.pdf"
+  ],
+  "supp_figures": [
+    "figures/figS1_cloud.pdf",
+    "figures/figS3_coverage.pdf",
+    "figures/figS4_diagnosis.pdf"
+  ]
+}
